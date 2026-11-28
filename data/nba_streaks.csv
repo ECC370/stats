@@ -35,7 +35,7 @@ Naz Reid,C,CHA,BKN,,REB,4+,27,1.0,8.1
 Day'Ron Sharpe,C,BKN,CHA,,REB,4+,25,1.0,7.3
 Day'Ron Sharpe,C,BKN,CHA,,RA,5+,25,1.0,11.0
 Isaiah Hartenstein,C,OKC,MIL,,PRA,10+,25,1.0,22.6
-Josh Giddey,G,CHI,IND,,PRA,15+,25,1.0,27.5
+Josh Giddey,G,CHI,IND,Questionable,PRA,15+,25,1.0,27.5
 Andrew Nembhard,G,IND,CHI,,PA,15+,24,1.0,24.1
 Day'Ron Sharpe,C,BKN,CHA,,PR,10+,23,1.0,16.7
 Tyrese Maxey,G,PHI,HOU,,AST,4+,22,1.0,5.7
@@ -45,12 +45,12 @@ VJ Edgecombe,G,PHI,HOU,,REB,3+,22,1.0,6.2
 VJ Edgecombe,G,PHI,HOU,,RA,5+,22,1.0,10.6
 Wendell Carter Jr.,C,ORL,WSH,,PRA,10+,22,1.0,22.5
 Andrew Nembhard,G,IND,CHI,,AST,3+,21,1.0,8.4
-Anthony Davis,F,WSH,ORL,,REB,4+,21,1.0,10.4
+Anthony Davis,F,WSH,ORL,Out,REB,4+,21,1.0,10.4
 Franz Wagner,F,ORL,WSH,,PA,20+,19,0.95,31.3
 Kyshawn George,F,WSH,ORL,,RA,5+,19,0.95,8.9
 Shai Gilgeous-Alexander,G,OKC,MIL,,REB,2+,19,0.95,4.1
-Steven Adams,C,HOU,PHI,Questionable,REB,2+,19,0.95,7.5
-Anthony Black,G,ORL,WSH,Questionable,REB,2+,18,0.95,4.7
+Steven Adams,C,HOU,PHI,Out,REB,2+,19,0.95,7.5
+Anthony Black,G,ORL,WSH,Out,REB,2+,18,0.95,4.7
 Julius Randle,F,BKN,CHA,,PRA,20+,18,0.95,32.6
 Julius Randle,F,BKN,CHA,,PR,15+,18,0.95,27.9
 Tari Eason,F,HOU,PHI,,REB,2+,18,0.95,6.0
@@ -58,8 +58,8 @@ Wendell Carter Jr.,C,ORL,WSH,,REB,3+,18,0.95,8.6
 Wendell Carter Jr.,C,ORL,WSH,,PR,10+,18,0.95,21.2
 Ajay Mitchell,G,OKC,MIL,,PRA,10+,17,0.95,24.3
 Ajay Mitchell,G,OKC,MIL,,PA,10+,17,0.9,20.7
-Anthony Black,G,ORL,WSH,Questionable,PTS,5+,17,0.95,14.8
-Anthony Black,G,ORL,WSH,Questionable,PRA,10+,17,0.9,24.2
+Anthony Black,G,ORL,WSH,Out,PTS,5+,17,0.95,14.8
+Anthony Black,G,ORL,WSH,Out,PRA,10+,17,0.9,24.2
 Ajay Mitchell,G,OKC,MIL,,PTS,5+,16,0.85,18.0
 Brayden Burries,G,MIL,OKC,,REB,3+,16,0.9,6.1
 Fred VanVleet,G,HOU,PHI,,PTS,5+,16,1.0,13.8
@@ -69,7 +69,7 @@ Jared McCain,G,OKC,MIL,,PTS,5+,16,0.9,14.9
 Jared McCain,G,OKC,MIL,,PRA,10+,16,0.9,20.3
 Jared McCain,G,OKC,MIL,,PR,10+,16,0.9,18.6
 Aday Mara,C,OKC,MIL,Out,REB,3+,15,0.94,7.4
-Anthony Davis,F,WSH,ORL,,PRA,25+,15,0.95,38.1
+Anthony Davis,F,WSH,ORL,Out,PRA,25+,15,0.95,38.1
 Danny Wolf,F,BKN,CHA,,THREES,1+,15,0.95,1.9
 Tristan da Silva,F,ORL,WSH,,PTS,5+,15,0.85,14.2
 AJ Dybantsa,F,WSH,ORL,,RA,5+,14,0.93,10.8
@@ -94,13 +94,13 @@ Myles Turner,C,MIL,OKC,,RA,5+,13,0.9,10.0
 Tristan da Silva,F,ORL,WSH,,THREES,2+,13,0.75,3.4
 Wendell Carter Jr.,C,ORL,WSH,,PTS,5+,13,0.95,12.2
 Andrew Nembhard,G,IND,CHI,,RA,5+,12,0.95,10.3
-Anthony Black,G,ORL,WSH,Questionable,AST,2+,12,0.7,5.5
-Anthony Black,G,ORL,WSH,Questionable,RA,5+,12,0.75,10.9
+Anthony Black,G,ORL,WSH,Out,AST,2+,12,0.7,5.5
+Anthony Black,G,ORL,WSH,Out,RA,5+,12,0.75,10.9
 Desmond Bane,G,ORL,WSH,,PTS,15+,12,0.9,20.1
 Desmond Bane,G,ORL,WSH,,THREES,3+,12,0.9,4.8
 Jalen Suggs,G,ORL,WSH,,RA,5+,12,0.95,9.2
 Jared McCain,G,OKC,MIL,,THREES,1+,12,0.8,2.6
-Kyle Kuzma,F,MIL,OKC,,PR,10+,12,0.9,18.2
+Kyle Kuzma,F,MIL,OKC,Out,PR,10+,12,0.9,18.2
 Moussa Diabate,F,CHA,BKN,,PTS,5+,12,0.8,10.2
 Naz Reid,C,CHA,BKN,,PTS,10+,12,0.95,18.0
 Naz Reid,C,CHA,BKN,,PRA,20+,12,0.9,28.7
@@ -125,7 +125,7 @@ Matas Buzelis,F,CHI,IND,,PA,10+,11,0.95,19.0
 Micah Peavy,G,OKC,MIL,,REB,2+,11,0.85,4.3
 Naz Reid,C,CHA,BKN,,AST,2+,11,0.75,2.7
 Naz Reid,C,CHA,BKN,,PA,15+,11,0.85,21.3
-Ryan Kalkbrenner,C,CHA,BKN,Questionable,REB,2+,11,0.95,5.4
+Ryan Kalkbrenner,C,CHA,BKN,,REB,2+,11,0.95,5.4
 Alperen Sengun,C,HOU,PHI,,THREES,1+,10,0.75,1.2
 Amen Thompson,G,HOU,PHI,,REB,4+,10,0.85,7.7
 Caleb Wilson,F,CHI,IND,Out,PTS,5+,10,1.0,18.9
@@ -138,8 +138,8 @@ Franz Wagner,F,ORL,WSH,,REB,5+,10,0.9,7.6
 Isaiah Hartenstein,C,OKC,MIL,,REB,8+,10,0.75,11.9
 Isaiah Hartenstein,C,OKC,MIL,,PR,10+,10,0.9,21.1
 Ivica Zubac,C,IND,CHI,,PRA,10+,10,0.9,24.2
-Jaime Jaquez Jr.,F,MIL,OKC,,THREES,1+,10,0.9,1.7
-Josh Giddey,G,CHI,IND,,REB,2+,10,0.9,7.8
+Jaime Jaquez Jr.,F,MIL,OKC,Out,THREES,1+,10,0.9,1.7
+Josh Giddey,G,CHI,IND,Questionable,REB,2+,10,0.9,7.8
 Kel'el Ware,C,MIL,OKC,,PTS,5+,10,0.8,9.1
 Kel'el Ware,C,MIL,OKC,,REB,3+,10,0.95,6.6
 Kel'el Ware,C,MIL,OKC,,PRA,10+,10,0.85,17.0
@@ -165,14 +165,14 @@ Isaac Okoro,F,CHI,IND,,PRA,10+,8,0.65,17.9
 Isaac Okoro,F,CHI,IND,,PR,10+,8,0.6,15.6
 Isaac Okoro,F,CHI,IND,,PA,10+,8,0.6,13.6
 Ivica Zubac,C,IND,CHI,,RA,5+,8,0.9,12.8
-Josh Giddey,G,CHI,IND,,RA,10+,8,0.8,19.0
+Josh Giddey,G,CHI,IND,Questionable,RA,10+,8,0.8,19.0
 Julius Randle,F,BKN,CHA,,PTS,15+,8,0.85,24.2
 Julius Randle,F,BKN,CHA,,PA,20+,8,0.75,28.4
 Kelly Oubre Jr.,G,IND,CHI,,REB,3+,8,0.7,4.6
 Kenrich Williams,G,OKC,MIL,,PTS,5+,8,0.65,11.2
 Kenrich Williams,G,OKC,MIL,,PRA,10+,8,0.75,18.0
 Kenrich Williams,G,OKC,MIL,,PA,10+,8,0.6,13.5
-Kyle Kuzma,F,MIL,OKC,,PA,10+,8,0.8,16.5
+Kyle Kuzma,F,MIL,OKC,Out,PA,10+,8,0.8,16.5
 Kyshawn George,F,WSH,ORL,,PA,15+,8,0.9,22.0
 Noah Clowney,F,BKN,CHA,,REB,2+,8,0.9,3.5
 VJ Edgecombe,G,PHI,HOU,,PRA,20+,8,0.85,27.2
@@ -207,10 +207,10 @@ Joel Embiid,C,PHI,HOU,Out,PTS,10+,7,0.95,22.4
 Joel Embiid,C,PHI,HOU,Out,PR,20+,7,0.85,30.9
 Joel Embiid,C,PHI,HOU,Out,PA,15+,7,0.95,26.6
 Kenrich Williams,G,OKC,MIL,,STL,1+,7,0.4,2.0
-Kyle Kuzma,F,MIL,OKC,,PTS,10+,7,0.65,15.4
-Kyle Kuzma,F,MIL,OKC,,REB,3+,7,0.85,4.4
-Kyle Kuzma,F,MIL,OKC,,PRA,15+,7,0.7,21.9
-Kyle Kuzma,F,MIL,OKC,,RA,5+,7,0.9,6.4
+Kyle Kuzma,F,MIL,OKC,Out,PTS,10+,7,0.65,15.4
+Kyle Kuzma,F,MIL,OKC,Out,REB,3+,7,0.85,4.4
+Kyle Kuzma,F,MIL,OKC,Out,PRA,15+,7,0.7,21.9
+Kyle Kuzma,F,MIL,OKC,Out,RA,5+,7,0.9,6.4
 Marcus Smart,G,HOU,PHI,,REB,2+,7,0.95,2.3
 Myles Turner,C,MIL,OKC,,REB,5+,7,0.85,8.3
 Myles Turner,C,MIL,OKC,,PRA,10+,7,0.8,20.4
@@ -223,9 +223,9 @@ Tre Jones,G,CHI,IND,,AST,4+,7,0.55,6.3
 Tre Jones,G,CHI,IND,,PRA,15+,7,0.75,21.1
 Tre Jones,G,CHI,IND,,PR,10+,7,0.8,14.9
 Tre Jones,G,CHI,IND,,PA,10+,7,0.8,19.0
-Tyler Herro,G,MIL,OKC,,REB,2+,7,0.9,4.7
-Tyler Herro,G,MIL,OKC,,AST,3+,7,0.8,4.9
-Tyler Herro,G,MIL,OKC,,RA,5+,7,0.85,9.6
+Tyler Herro,G,MIL,OKC,Out,REB,2+,7,0.9,4.7
+Tyler Herro,G,MIL,OKC,Out,AST,3+,7,0.8,4.9
+Tyler Herro,G,MIL,OKC,Out,RA,5+,7,0.85,9.6
 Wendell Carter Jr.,C,ORL,WSH,,PA,10+,7,0.8,12.3
 AJ Dybantsa,F,WSH,ORL,,PTS,15+,6,0.73,19.3
 AJ Dybantsa,F,WSH,ORL,,PR,20+,6,0.8,28.2
@@ -234,7 +234,7 @@ Alex Caruso,G,OKC,MIL,,PTS,5+,6,0.9,8.5
 Bennett Stirtz,G,OKC,MIL,,AST,2+,6,0.53,2.7
 Christian Anderson,G,CHA,BKN,,AST,2+,6,0.69,2.8
 Coby White,G,CHA,BKN,,PR,15+,6,0.65,20.3
-Dean Wade,F,PHI,HOU,Questionable,REB,2+,6,0.85,6.3
+Dean Wade,F,PHI,HOU,Out,REB,2+,6,0.85,6.3
 Desmond Bane,G,ORL,WSH,,AST,3+,6,0.55,4.0
 Franz Wagner,F,ORL,WSH,,AST,6+,6,0.7,8.5
 Franz Wagner,F,ORL,WSH,,RA,10+,6,0.75,16.3
@@ -244,8 +244,8 @@ Jabari Smith Jr.,F,HOU,PHI,,PRA,15+,6,0.9,22.2
 Jabari Smith Jr.,F,HOU,PHI,,PR,15+,6,0.9,19.8
 Jabari Smith Jr.,F,HOU,PHI,,PA,10+,6,0.9,16.5
 Jabari Smith Jr.,F,HOU,PHI,,RA,5+,6,0.9,8.0
-Josh Giddey,G,CHI,IND,,AST,7+,6,0.7,10.7
-Kyle Kuzma,F,MIL,OKC,,THREES,2+,6,0.5,2.5
+Josh Giddey,G,CHI,IND,Questionable,AST,7+,6,0.7,10.7
+Kyle Kuzma,F,MIL,OKC,Out,THREES,2+,6,0.5,2.5
 Kyshawn George,F,WSH,ORL,,REB,2+,6,0.9,4.8
 LeBron James,F,PHI,HOU,Out,PRA,30+,6,0.8,35.0
 LeBron James,F,PHI,HOU,Out,PA,25+,6,0.6,28.5
@@ -264,9 +264,9 @@ AJ Dybantsa,F,WSH,ORL,,PRA,25+,5,0.6,34.0
 AJ Dybantsa,F,WSH,ORL,,PA,20+,5,0.6,24.8
 Alex Caruso,G,OKC,MIL,,STL,1+,5,0.75,2.2
 Amen Thompson,G,HOU,PHI,,PTS,15+,5,0.75,20.2
-Anthony Davis,F,WSH,ORL,,PTS,20+,5,0.75,27.8
-Anthony Davis,F,WSH,ORL,,PR,25+,5,0.85,37.6
-Anthony Davis,F,WSH,ORL,,PA,20+,5,0.9,29.2
+Anthony Davis,F,WSH,ORL,Out,PTS,20+,5,0.75,27.8
+Anthony Davis,F,WSH,ORL,Out,PR,25+,5,0.85,37.6
+Anthony Davis,F,WSH,ORL,Out,PA,20+,5,0.9,29.2
 Bennett Stirtz,G,OKC,MIL,,PTS,5+,5,0.79,11.2
 Bennett Stirtz,G,OKC,MIL,,THREES,1+,5,0.79,2.6
 Bilal Coulibaly,G,WSH,ORL,,REB,3+,5,0.75,4.8
@@ -276,10 +276,10 @@ Buddy Hield,G,CHI,IND,,PA,10+,5,0.5,19.4
 Danny Wolf,F,BKN,CHA,,PTS,5+,5,0.95,9.4
 Fred VanVleet,G,HOU,PHI,,AST,4+,5,0.81,6.2
 Fred VanVleet,G,HOU,PHI,,STL,1+,5,0.69,1.0
-Grayson Allen,G,CHA,BKN,Out,REB,2+,5,0.9,3.4
-Grayson Allen,G,CHA,BKN,Out,AST,3+,5,0.5,4.6
-Grayson Allen,G,CHA,BKN,Out,RA,5+,5,0.75,8.0
-Grayson Allen,G,CHA,BKN,Out,STL,1+,5,0.55,1.4
+Grayson Allen,G,CHA,BKN,,REB,2+,5,0.9,3.4
+Grayson Allen,G,CHA,BKN,,AST,3+,5,0.5,4.6
+Grayson Allen,G,CHA,BKN,,RA,5+,5,0.75,8.0
+Grayson Allen,G,CHA,BKN,,STL,1+,5,0.55,1.4
 Isaiah Hartenstein,C,OKC,MIL,,AST,3+,5,0.75,4.6
 Jabari Smith Jr.,F,HOU,PHI,,PTS,10+,5,0.8,15.2
 Jalen Suggs,G,ORL,WSH,,REB,3+,5,0.8,5.4
@@ -315,9 +315,9 @@ Trae Young,G,WSH,ORL,,THREES,1+,5,0.85,2.2
 Trae Young,G,WSH,ORL,,PRA,20+,5,0.9,25.0
 Trae Young,G,WSH,ORL,,PR,10+,5,0.9,15.4
 Trae Young,G,WSH,ORL,,PA,15+,5,0.9,23.2
-Tyler Herro,G,MIL,OKC,,PTS,15+,5,0.8,29.8
-Tyler Herro,G,MIL,OKC,,THREES,2+,5,0.75,4.0
-Tyler Herro,G,MIL,OKC,,PRA,25+,5,0.7,40.4
-Tyler Herro,G,MIL,OKC,,PR,20+,5,0.7,35.0
-Tyler Herro,G,MIL,OKC,,PA,20+,5,0.75,35.2
+Tyler Herro,G,MIL,OKC,Out,PTS,15+,5,0.8,29.8
+Tyler Herro,G,MIL,OKC,Out,THREES,2+,5,0.75,4.0
+Tyler Herro,G,MIL,OKC,Out,PRA,25+,5,0.7,40.4
+Tyler Herro,G,MIL,OKC,Out,PR,20+,5,0.7,35.0
+Tyler Herro,G,MIL,OKC,Out,PA,20+,5,0.75,35.2
 VJ Edgecombe,G,PHI,HOU,,AST,5+,5,0.55,6.2

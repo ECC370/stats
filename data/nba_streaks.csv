@@ -35,7 +35,7 @@ Naz Reid,C,CHA,BKN,,REB,4+,27,1.0,8.1
 Day'Ron Sharpe,C,BKN,CHA,,REB,4+,25,1.0,7.3
 Day'Ron Sharpe,C,BKN,CHA,,RA,5+,25,1.0,11.0
 Isaiah Hartenstein,C,OKC,MIL,,PRA,10+,25,1.0,22.6
-Josh Giddey,G,CHI,IND,Questionable,PRA,15+,25,1.0,27.5
+Josh Giddey,G,CHI,IND,Out,PRA,15+,25,1.0,27.5
 Andrew Nembhard,G,IND,CHI,,PA,15+,24,1.0,24.1
 Day'Ron Sharpe,C,BKN,CHA,,PR,10+,23,1.0,16.7
 Tyrese Maxey,G,PHI,HOU,,AST,4+,22,1.0,5.7
@@ -101,7 +101,7 @@ Desmond Bane,G,ORL,WSH,,THREES,3+,12,0.9,4.8
 Jalen Suggs,G,ORL,WSH,,RA,5+,12,0.95,9.2
 Jared McCain,G,OKC,MIL,,THREES,1+,12,0.8,2.6
 Kyle Kuzma,F,MIL,OKC,Out,PR,10+,12,0.9,18.2
-Moussa Diabate,F,CHA,BKN,,PTS,5+,12,0.8,10.2
+Moussa Diabate,F,CHA,BKN,Questionable,PTS,5+,12,0.8,10.2
 Naz Reid,C,CHA,BKN,,PTS,10+,12,0.95,18.0
 Naz Reid,C,CHA,BKN,,PRA,20+,12,0.9,28.7
 Nolan Traore,G,BKN,CHA,Out,AST,2+,12,0.85,3.2
@@ -139,7 +139,7 @@ Isaiah Hartenstein,C,OKC,MIL,,REB,8+,10,0.75,11.9
 Isaiah Hartenstein,C,OKC,MIL,,PR,10+,10,0.9,21.1
 Ivica Zubac,C,IND,CHI,,PRA,10+,10,0.9,24.2
 Jaime Jaquez Jr.,F,MIL,OKC,Out,THREES,1+,10,0.9,1.7
-Josh Giddey,G,CHI,IND,Questionable,REB,2+,10,0.9,7.8
+Josh Giddey,G,CHI,IND,Out,REB,2+,10,0.9,7.8
 Kel'el Ware,C,MIL,OKC,,PTS,5+,10,0.8,9.1
 Kel'el Ware,C,MIL,OKC,,REB,3+,10,0.95,6.6
 Kel'el Ware,C,MIL,OKC,,PRA,10+,10,0.85,17.0
@@ -148,11 +148,11 @@ Sion James,G,CHA,BKN,,PRA,10+,10,0.85,14.6
 Alperen Sengun,C,HOU,PHI,,REB,7+,9,0.9,9.9
 Caleb Wilson,F,CHI,IND,Out,REB,5+,9,0.9,6.4
 Caleb Wilson,F,CHI,IND,Out,RA,5+,9,0.9,8.6
-Jalen Smith,F,CHI,IND,Questionable,THREES,1+,9,0.8,2.4
+Jalen Smith,F,CHI,IND,,THREES,1+,9,0.8,2.4
 Kelly Oubre Jr.,G,IND,CHI,,PTS,5+,9,0.85,15.2
 Kelly Oubre Jr.,G,IND,CHI,,PRA,10+,9,0.85,20.3
 Kelly Oubre Jr.,G,IND,CHI,,PR,10+,9,0.85,19.6
-Moussa Diabate,F,CHA,BKN,,AST,2+,9,0.85,2.2
+Moussa Diabate,F,CHA,BKN,Questionable,AST,2+,9,0.85,2.2
 Naz Reid,C,CHA,BKN,,PR,20+,9,0.8,28.0
 Tari Eason,F,HOU,PHI,,PTS,5+,9,0.9,11.0
 Ajay Mitchell,G,OKC,MIL,,REB,2+,8,0.85,3.5
@@ -165,7 +165,7 @@ Isaac Okoro,F,CHI,IND,,PRA,10+,8,0.65,17.9
 Isaac Okoro,F,CHI,IND,,PR,10+,8,0.6,15.6
 Isaac Okoro,F,CHI,IND,,PA,10+,8,0.6,13.6
 Ivica Zubac,C,IND,CHI,,RA,5+,8,0.9,12.8
-Josh Giddey,G,CHI,IND,Questionable,RA,10+,8,0.8,19.0
+Josh Giddey,G,CHI,IND,Out,RA,10+,8,0.8,19.0
 Julius Randle,F,BKN,CHA,,PTS,15+,8,0.85,24.2
 Julius Randle,F,BKN,CHA,,PA,20+,8,0.75,28.4
 Kelly Oubre Jr.,G,IND,CHI,,REB,3+,8,0.7,4.6
@@ -197,12 +197,12 @@ Coby White,G,CHA,BKN,,PA,15+,7,0.7,21.1
 Desmond Bane,G,ORL,WSH,,STL,1+,7,0.8,1.7
 Fred VanVleet,G,HOU,PHI,,RA,5+,7,0.94,8.1
 Goga Bitadze,C,ORL,WSH,,REB,3+,7,0.75,5.1
-Jalen Smith,F,CHI,IND,Questionable,PTS,10+,7,0.8,17.6
-Jalen Smith,F,CHI,IND,Questionable,REB,4+,7,0.85,7.3
-Jalen Smith,F,CHI,IND,Questionable,PRA,20+,7,0.6,27.6
-Jalen Smith,F,CHI,IND,Questionable,PR,15+,7,0.8,24.9
-Jalen Smith,F,CHI,IND,Questionable,PA,15+,7,0.65,20.3
-Jalen Smith,F,CHI,IND,Questionable,RA,5+,7,0.8,10.0
+Jalen Smith,F,CHI,IND,,PTS,10+,7,0.8,17.6
+Jalen Smith,F,CHI,IND,,REB,4+,7,0.85,7.3
+Jalen Smith,F,CHI,IND,,PRA,20+,7,0.6,27.6
+Jalen Smith,F,CHI,IND,,PR,15+,7,0.8,24.9
+Jalen Smith,F,CHI,IND,,PA,15+,7,0.65,20.3
+Jalen Smith,F,CHI,IND,,RA,5+,7,0.8,10.0
 Joel Embiid,C,PHI,HOU,Out,PTS,10+,7,0.95,22.4
 Joel Embiid,C,PHI,HOU,Out,PR,20+,7,0.85,30.9
 Joel Embiid,C,PHI,HOU,Out,PA,15+,7,0.95,26.6
@@ -244,15 +244,15 @@ Jabari Smith Jr.,F,HOU,PHI,,PRA,15+,6,0.9,22.2
 Jabari Smith Jr.,F,HOU,PHI,,PR,15+,6,0.9,19.8
 Jabari Smith Jr.,F,HOU,PHI,,PA,10+,6,0.9,16.5
 Jabari Smith Jr.,F,HOU,PHI,,RA,5+,6,0.9,8.0
-Josh Giddey,G,CHI,IND,Questionable,AST,7+,6,0.7,10.7
+Josh Giddey,G,CHI,IND,Out,AST,7+,6,0.7,10.7
 Kyle Kuzma,F,MIL,OKC,Out,THREES,2+,6,0.5,2.5
 Kyshawn George,F,WSH,ORL,,REB,2+,6,0.9,4.8
 LeBron James,F,PHI,HOU,Out,PRA,30+,6,0.8,35.0
 LeBron James,F,PHI,HOU,Out,PA,25+,6,0.6,28.5
-Moussa Diabate,F,CHA,BKN,,REB,10+,6,0.45,13.3
-Moussa Diabate,F,CHA,BKN,,PRA,20+,6,0.6,27.0
-Moussa Diabate,F,CHA,BKN,,PR,20+,6,0.5,24.8
-Moussa Diabate,F,CHA,BKN,,RA,10+,6,0.8,15.5
+Moussa Diabate,F,CHA,BKN,Questionable,REB,10+,6,0.45,13.3
+Moussa Diabate,F,CHA,BKN,Questionable,PRA,20+,6,0.6,27.0
+Moussa Diabate,F,CHA,BKN,Questionable,PR,20+,6,0.5,24.8
+Moussa Diabate,F,CHA,BKN,Questionable,RA,10+,6,0.8,15.5
 Shai Gilgeous-Alexander,G,OKC,MIL,,THREES,1+,6,0.85,2.7
 Shai Gilgeous-Alexander,G,OKC,MIL,,PRA,40+,6,0.6,45.5
 Shai Gilgeous-Alexander,G,OKC,MIL,,PA,35+,6,0.6,41.8

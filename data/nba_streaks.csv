@@ -30,7 +30,7 @@ Darius Garland,G,LAC,GS,,AST,2+,47,1.0,6.7
 Darius Garland,G,LAC,GS,,PRA,15+,47,1.0,29.1
 Devin Vassell,G,SA,BOS,,PRA,10+,42,1.0,19.9
 Ace Bailey,G,UTAH,PHX,,PTS,5+,41,1.0,16.0
-Deni Avdija,F,POR,NO,,REB,3+,41,1.0,6.4
+Deni Avdija,F,POR,NO,Questionable,REB,3+,41,1.0,6.4
 Jalen Brunson,G,NY,ATL,,PTS,15+,41,1.0,27.0
 Scottie Barnes,F,TOR,DEN,,AST,2+,41,1.0,6.8
 Jalen Johnson,F,ATL,NY,,PRA,20+,39,1.0,36.1
@@ -124,7 +124,7 @@ Davion Mitchell,G,MIA,CLE,,PA,15+,19,0.95,26.1
 Immanuel Quickley,G,TOR,DEN,,RA,5+,19,0.95,9.9
 Kris Dunn,G,LAC,GS,,REB,2+,19,0.95,4.1
 Nikola Jokic,C,DEN,TOR,,AST,5+,19,0.95,9.6
-Rudy Gobert,C,MIN,SAC,Questionable,RA,5+,19,0.95,11.9
+Rudy Gobert,C,MIN,SAC,,RA,5+,19,0.95,11.9
 Aaron Wiggins,G,ATL,NY,,PRA,10+,18,0.9,19.6
 Aaron Wiggins,G,ATL,NY,,PR,10+,18,0.9,17.2
 Anthony Black,G,ORL,DET,,REB,2+,18,0.95,4.7
@@ -342,7 +342,7 @@ Collin Sexton,G,LAL,MEM,,PA,10+,9,0.85,15.9
 De'Andre Hunter,F,SAC,MIN,,THREES,1+,9,0.85,2.2
 De'Andre Hunter,F,SAC,MIN,,PA,10+,9,0.75,20.0
 Dyson Daniels,G,ATL,NY,,STL,2+,9,0.7,3.4
-Gui Santos,F,GS,LAC,Questionable,REB,2+,9,0.95,4.4
+Gui Santos,F,GS,LAC,,REB,2+,9,0.95,4.4
 Jalen Brunson,G,NY,ATL,,AST,5+,9,0.7,6.9
 Jaxson Hayes,C,UTAH,PHX,,PTS,5+,9,0.8,11.0
 Jordan Goodwin,G,PHX,UTAH,,PRA,10+,9,0.85,16.9
@@ -367,11 +367,11 @@ Bobby Portis,F,MIA,CLE,,PTS,5+,8,0.8,8.2
 Cameron Boozer,F,MEM,LAL,Out,PR,20+,8,0.88,25.2
 Christian Braun,G,DEN,TOR,,THREES,1+,8,0.8,2.1
 Darius Garland,G,LAC,GS,,THREES,2+,8,0.75,2.8
-Deni Avdija,F,POR,NO,,PTS,20+,8,0.85,27.9
-Deni Avdija,F,POR,NO,,AST,4+,8,0.8,6.0
-Deni Avdija,F,POR,NO,,PRA,30+,8,0.9,40.6
-Deni Avdija,F,POR,NO,,PR,25+,8,0.95,34.6
-Deni Avdija,F,POR,NO,,PA,25+,8,0.9,33.9
+Deni Avdija,F,POR,NO,Questionable,PTS,20+,8,0.85,27.9
+Deni Avdija,F,POR,NO,Questionable,AST,4+,8,0.8,6.0
+Deni Avdija,F,POR,NO,Questionable,PRA,30+,8,0.9,40.6
+Deni Avdija,F,POR,NO,Questionable,PR,25+,8,0.95,34.6
+Deni Avdija,F,POR,NO,Questionable,PA,25+,8,0.9,33.9
 Derik Queen,C,NO,POR,,REB,5+,8,0.8,8.1
 Derik Queen,C,NO,POR,,PRA,10+,8,0.95,21.5
 Derik Queen,C,NO,POR,,PR,10+,8,0.95,19.9

@@ -28,7 +28,7 @@ Alex Sarr,C,WSH,CHA,,REB,2+,37,1.0,6.8
 Dylan Harper,G,SA,MIL,Out,PTS,5+,36,1.0,16.4
 Dylan Harper,G,SA,MIL,Out,RA,5+,35,1.0,9.4
 Jamal Murray,G,DEN,DET,Questionable,PR,15+,35,1.0,30.6
-Zach LaVine,G,SAC,NO,Questionable,PA,10+,35,1.0,21.7
+Zach LaVine,G,SAC,NO,Out,PA,10+,35,1.0,21.7
 Zion Williamson,F,NO,SAC,,PA,15+,35,1.0,23.6
 Victor Wembanyama,F,SA,MIL,Out,BLK,1+,34,1.0,3.6
 Day'Ron Sharpe,C,BKN,OKC,,PRA,10+,33,1.0,20.8
@@ -115,7 +115,7 @@ Walker Kessler,C,LAL,HOU,,PTS,10+,16,0.9,13.1
 Walker Kessler,C,LAL,HOU,,PRA,20+,16,0.9,26.8
 Walker Kessler,C,LAL,HOU,,PR,20+,16,0.9,24.8
 Walker Kessler,C,LAL,HOU,,PA,10+,16,0.9,15.0
-Zach LaVine,G,SAC,NO,Questionable,PTS,10+,16,0.95,20.3
+Zach LaVine,G,SAC,NO,Out,PTS,10+,16,0.95,20.3
 AJ Dybantsa,F,WSH,CHA,,RA,5+,15,0.94,10.7
 Aday Mara,C,OKC,BKN,Out,REB,3+,15,0.94,7.4
 Anthony Davis,F,WSH,CHA,,PRA,25+,15,0.95,38.1
@@ -194,9 +194,9 @@ Naz Reid,C,CHA,WSH,,PR,20+,10,0.8,28.3
 Neemias Queta,C,BOS,DAL,,REB,5+,10,0.85,9.4
 Neemias Queta,C,BOS,DAL,,RA,5+,10,0.95,11.9
 Tari Eason,F,HOU,LAL,,PTS,5+,10,0.9,11.4
-Zach LaVine,G,SAC,NO,Questionable,REB,3+,10,0.8,4.3
-Zach LaVine,G,SAC,NO,Questionable,PRA,15+,10,0.85,25.0
-Zach LaVine,G,SAC,NO,Questionable,PR,15+,10,0.85,22.7
+Zach LaVine,G,SAC,NO,Out,REB,3+,10,0.8,4.3
+Zach LaVine,G,SAC,NO,Out,PRA,15+,10,0.85,25.0
+Zach LaVine,G,SAC,NO,Out,PR,15+,10,0.85,22.7
 Ajay Mitchell,G,OKC,BKN,,REB,2+,9,0.85,3.6
 Alex Sarr,C,WSH,CHA,,THREES,1+,9,0.75,1.9
 Ausar Thompson,G,DET,DEN,,REB,6+,9,0.9,8.3
@@ -377,7 +377,7 @@ Victor Wembanyama,F,SA,MIL,Out,PR,40+,6,0.6,51.0
 Walter Clayton Jr.,G,DAL,BOS,,PTS,5+,6,0.75,10.0
 Walter Clayton Jr.,G,DAL,BOS,,THREES,1+,6,0.8,1.8
 Zaccharie Risacher,F,DAL,BOS,,REB,3+,6,0.85,5.8
-Zach LaVine,G,SAC,NO,Questionable,THREES,2+,6,0.7,2.8
+Zach LaVine,G,SAC,NO,Out,THREES,2+,6,0.7,2.8
 AJ Dybantsa,F,WSH,CHA,,REB,6+,5,0.75,9.4
 Ajay Mitchell,G,OKC,BKN,,THREES,1+,5,0.55,1.8
 Anthony Davis,F,WSH,CHA,,PTS,20+,5,0.75,27.8

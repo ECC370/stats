@@ -40,10 +40,10 @@ Luka Doncic,G,LAL,NO,,THREES,1+,41,1.0,4.7
 P.J. Washington,F,DAL,ORL,,PRA,10+,41,1.0,22.1
 P.J. Washington,F,DAL,ORL,,PR,10+,41,1.0,20.6
 Ausar Thompson,G,DET,MEM,,RA,5+,40,1.0,12.1
+Jaden McDaniels,F,MIN,LAC,,PTS,5+,40,1.0,17.3
+Jaden McDaniels,F,MIN,LAC,,PRA,10+,40,1.0,26.1
 Jalen Johnson,F,ATL,IND,,PTS,10+,40,1.0,20.9
 Devin Booker,G,PHX,SAC,,AST,2+,39,1.0,5.6
-Jaden McDaniels,F,MIN,LAC,,PTS,5+,39,1.0,17.3
-Jaden McDaniels,F,MIN,LAC,,PRA,10+,39,1.0,26.1
 Luka Doncic,G,LAL,NO,,RA,10+,39,1.0,14.8
 Domantas Sabonis,F,SAC,PHX,,RA,5+,38,1.0,17.0
 Dylan Harper,G,SA,TOR,,PTS,5+,36,1.0,16.4
@@ -73,6 +73,9 @@ Desmond Bane,G,ORL,DAL,,PTS,5+,28,1.0,18.4
 Day'Ron Sharpe,C,BKN,OKC,,REB,4+,27,1.0,7.4
 Day'Ron Sharpe,C,BKN,OKC,,RA,5+,27,1.0,11.1
 Isaiah Hartenstein,C,OKC,BKN,,PRA,10+,27,1.0,22.4
+Ayo Dosunmu,G,MIN,LAC,,PTS,5+,26,1.0,17.6
+Ayo Dosunmu,G,MIN,LAC,,PRA,10+,26,1.0,26.0
+Ayo Dosunmu,G,MIN,LAC,,PR,10+,26,1.0,22.1
 Devin Vassell,G,SA,TOR,,REB,2+,26,1.0,4.5
 Dylan Harper,G,SA,TOR,,PR,10+,26,1.0,22.7
 Jalen Brunson,G,NY,MIL,,PRA,25+,26,1.0,36.1
@@ -102,6 +105,7 @@ Dejounte Murray,G,NO,LAL,Out,PTS,5+,23,1.0,15.4
 Dejounte Murray,G,NO,LAL,Out,REB,2+,23,1.0,5.0
 Dejounte Murray,G,NO,LAL,Out,PRA,10+,23,1.0,26.1
 Oso Ighodaro,F,PHX,SAC,,REB,2+,23,1.0,5.6
+Jaden McDaniels,F,MIN,LAC,,REB,3+,22,1.0,6.3
 Karl-Anthony Towns,C,NY,MIL,,REB,10+,22,1.0,13.0
 Karl-Anthony Towns,C,NY,MIL,,RA,10+,22,1.0,17.0
 Miles Bridges,F,PHX,SAC,,PR,10+,22,1.0,21.8
@@ -112,9 +116,9 @@ Aaron Wiggins,G,ATL,IND,,THREES,1+,21,1.0,2.7
 Cam Spencer,G,MEM,DET,,PTS,5+,21,1.0,12.8
 Franz Wagner,F,ORL,DAL,,PA,20+,21,1.0,31.5
 Immanuel Quickley,G,TOR,SA,,RA,5+,21,1.0,10.2
-Jaden McDaniels,F,MIN,LAC,,REB,3+,21,1.0,6.3
 Kris Dunn,G,LAC,MIN,,REB,2+,21,1.0,4.1
 Nikola Jokic,C,DEN,PHI,,AST,4+,21,1.0,9.1
+Rudy Gobert,C,MIN,LAC,,RA,5+,21,1.0,12.1
 Aaron Wiggins,G,ATL,IND,,PRA,10+,20,1.0,19.4
 Aaron Wiggins,G,ATL,IND,,PR,10+,20,1.0,17.0
 Darius Acuff Jr.,G,SAC,PHX,,PTS,10+,20,1.0,25.1
@@ -131,7 +135,6 @@ Karl-Anthony Towns,C,NY,MIL,,PR,20+,20,1.0,34.8
 Karl-Anthony Towns,C,NY,MIL,,PA,15+,20,1.0,25.8
 Karl-Anthony Towns,C,NY,MIL,,DBL_DBL,1+,20,1.0,1.0
 Nickeil Alexander-Walker,G,ATL,IND,,REB,2+,20,1.0,3.4
-Rudy Gobert,C,MIN,LAC,,RA,5+,20,1.0,12.0
 Anthony Black,G,ORL,DAL,,REB,2+,19,0.95,4.6
 Daniss Jenkins,G,DET,MEM,,PRA,10+,19,0.95,22.2
 Darius Acuff Jr.,G,SAC,PHX,,AST,4+,19,0.95,7.4
@@ -186,7 +189,6 @@ Luka Doncic,G,LAL,NO,,PTS,25+,17,0.9,37.1
 Paul George,F,BOS,CHA,,REB,3+,17,0.95,5.2
 Paul George,F,BOS,CHA,,PR,10+,17,0.95,24.4
 RJ Barrett,F,TOR,SA,Out,AST,2+,17,0.95,4.4
-Terrence Shannon Jr.,G,MIN,LAC,,RA,5+,17,0.85,6.8
 Tristan da Silva,F,ORL,DAL,,PTS,5+,17,0.9,14.4
 Victor Wembanyama,F,SA,TOR,,RA,10+,17,0.95,16.1
 Walker Kessler,C,LAL,NO,,PTS,10+,17,0.95,12.9
@@ -267,7 +269,7 @@ Nickeil Alexander-Walker,G,ATL,IND,,PR,15+,13,0.9,25.3
 Ryan Kalkbrenner,C,CHA,BOS,,REB,2+,13,0.95,5.4
 Aaron Wiggins,G,ATL,IND,,PA,10+,12,0.95,16.3
 Allen Graves,F,TOR,SA,,REB,2+,12,0.8,4.4
-Ayo Dosunmu,G,MIN,LAC,,REB,2+,12,0.9,3.7
+Bones Hyland,G,MIN,LAC,,PTS,5+,12,0.85,12.6
 Cam Spencer,G,MEM,DET,,PRA,15+,12,0.9,24.2
 Cam Spencer,G,MEM,DET,,PR,10+,12,0.9,18.0
 Cedric Coward,F,MEM,DET,,PTS,10+,12,0.95,18.7
@@ -291,10 +293,11 @@ Naz Reid,C,CHA,BOS,,THREES,1+,12,0.95,2.3
 Nikola Jokic,C,DEN,PHI,,THREES,1+,12,0.85,1.5
 Nolan Traore,G,BKN,OKC,Out,AST,2+,12,0.85,3.2
 P.J. Washington,F,DAL,ORL,,PTS,5+,12,0.95,13.2
+Terrence Shannon Jr.,G,MIN,LAC,,PTS,5+,12,0.95,13.7
+Terrence Shannon Jr.,G,MIN,LAC,,PRA,10+,12,0.95,20.2
 Ty Jerome,G,MEM,DET,,PA,15+,12,0.95,25.9
 Zaccharie Risacher,F,DAL,ORL,,REB,2+,12,0.95,4.8
 Aday Mara,C,OKC,BKN,,PR,10+,11,0.75,20.4
-Bones Hyland,G,MIN,LAC,,PTS,5+,11,0.8,12.3
 Cam Spencer,G,MEM,DET,,AST,4+,11,0.85,6.5
 Dyson Daniels,G,ATL,IND,,STL,2+,11,0.8,3.2
 Jalen Brunson,G,NY,MIL,,AST,3+,11,0.95,6.5
@@ -307,8 +310,7 @@ Neemias Queta,C,BOS,CHA,,RA,5+,11,0.95,11.5
 OG Anunoby,F,NY,MIL,,PTS,10+,11,0.95,15.8
 RJ Barrett,F,TOR,SA,Out,REB,3+,11,0.95,6.8
 RJ Barrett,F,TOR,SA,Out,RA,5+,11,0.95,11.5
-Terrence Shannon Jr.,G,MIN,LAC,,PTS,5+,11,0.9,13.4
-Terrence Shannon Jr.,G,MIN,LAC,,PRA,10+,11,0.9,20.2
+Terrence Shannon Jr.,G,MIN,LAC,,PA,10+,11,0.9,17.8
 Austin Reaves,G,LAL,NO,,PA,20+,10,0.85,28.0
 Derik Queen,C,NO,LAL,,REB,4+,10,0.9,8.1
 Derik Queen,C,NO,LAL,,PRA,10+,10,0.95,22.1
@@ -317,10 +319,15 @@ Derik Queen,C,NO,LAL,,RA,5+,10,0.9,9.8
 Desmond Bane,G,ORL,DAL,,AST,2+,10,0.8,3.7
 Egor Demin,G,BKN,OKC,,PTS,5+,10,0.75,12.7
 Immanuel Quickley,G,TOR,SA,,PR,15+,10,0.8,21.8
+Jaden McDaniels,F,MIN,LAC,,STL,1+,10,0.75,1.9
 Jaime Jaquez Jr.,F,MIL,NY,Questionable,THREES,1+,10,0.9,1.7
 Jake LaRavia,F,LAL,NO,,REB,3+,10,0.7,5.5
 Jayson Tatum,F,BOS,CHA,,REB,6+,10,0.8,7.8
 Jerami Grant,F,MEM,DET,Out,THREES,1+,10,0.9,1.9
+Jonathan Kuminga,F,MIN,LAC,,PTS,5+,10,0.95,15.2
+Jonathan Kuminga,F,MIN,LAC,,PRA,10+,10,0.9,23.4
+Jonathan Kuminga,F,MIN,LAC,,PR,10+,10,0.9,20.7
+Jonathan Kuminga,F,MIN,LAC,,RA,5+,10,0.9,8.2
 Julian Champagnie,F,SA,TOR,Questionable,RA,5+,10,0.85,7.5
 Julius Randle,F,BKN,OKC,,PA,20+,10,0.85,28.2
 Kelly Oubre Jr.,G,IND,ATL,,REB,3+,10,0.7,4.5
@@ -333,7 +340,7 @@ Mikal Bridges,G,NY,MIL,,PRA,10+,10,0.8,20.4
 Moussa Diabate,F,CHA,BOS,,AST,2+,10,0.85,2.6
 Noah Clowney,F,BKN,OKC,,REB,2+,10,0.9,3.4
 Saddiq Bey,G,NO,LAL,,REB,3+,10,0.85,6.1
-Terrence Shannon Jr.,G,MIN,LAC,,PA,10+,10,0.85,17.7
+Terrence Shannon Jr.,G,MIN,LAC,,PR,10+,10,0.85,18.6
 VJ Edgecombe,G,PHI,DEN,,PRA,20+,10,0.9,26.6
 VJ Edgecombe,G,PHI,DEN,,PA,15+,10,0.8,20.6
 Zach LaVine,G,SAC,PHX,Out,REB,3+,10,0.8,4.3
@@ -361,13 +368,8 @@ Domantas Sabonis,F,SAC,PHX,,PR,10+,9,0.95,28.9
 Dylan Harper,G,SA,TOR,,AST,2+,9,0.95,4.3
 Immanuel Quickley,G,TOR,SA,,THREES,2+,9,0.8,3.0
 Immanuel Quickley,G,TOR,SA,,PRA,20+,9,0.8,31.1
-Jaden McDaniels,F,MIN,LAC,,STL,1+,9,0.7,1.9
 Jamal Murray,G,DEN,PHI,,RA,5+,9,0.95,9.3
 Jevon Carter,G,ORL,DAL,,THREES,1+,9,0.65,2.0
-Jonathan Kuminga,F,MIN,LAC,,PTS,5+,9,0.95,14.7
-Jonathan Kuminga,F,MIN,LAC,,PRA,10+,9,0.9,22.6
-Jonathan Kuminga,F,MIN,LAC,,PR,10+,9,0.9,20.0
-Jonathan Kuminga,F,MIN,LAC,,RA,5+,9,0.85,7.9
 Khaman Maluach,C,PHX,SAC,,PRA,10+,9,0.85,13.2
 Khaman Maluach,C,PHX,SAC,,PR,10+,9,0.85,13.1
 Kyle Kuzma,F,MIL,NY,,PA,10+,9,0.8,16.9
@@ -387,15 +389,13 @@ RJ Barrett,F,TOR,SA,Out,PRA,20+,9,0.95,33.2
 RJ Barrett,F,TOR,SA,Out,PR,15+,9,0.95,28.7
 RJ Barrett,F,TOR,SA,Out,PA,15+,9,0.95,26.2
 Shai Gilgeous-Alexander,G,OKC,BKN,,PTS,30+,9,0.7,34.9
-Terrence Shannon Jr.,G,MIN,LAC,,PR,10+,9,0.8,18.7
+Terrence Shannon Jr.,G,MIN,LAC,,AST,2+,9,0.8,3.7
+Trey Lyles,F,MIN,LAC,,REB,3+,9,0.75,5.6
 Trey Murphy III,F,NO,LAL,Questionable,REB,2+,9,0.95,5.1
 Trey Murphy III,F,NO,LAL,Questionable,PA,10+,9,0.95,21.8
 Victor Wembanyama,F,SA,TOR,,STL,1+,9,0.85,1.9
 Wendell Carter Jr.,C,ORL,DAL,,PA,10+,9,0.8,13.3
 Aaron Nesmith,G,IND,ATL,,REB,2+,8,0.85,5.1
 Alex Caruso,G,OKC,BKN,,PTS,5+,8,0.9,10.0
-Ayo Dosunmu,G,MIN,LAC,,AST,2+,8,0.8,4.5
-Ayo Dosunmu,G,MIN,LAC,,THREES,1+,8,0.9,3.5
+Bones Hyland,G,MIN,LAC,,THREES,1+,8,0.8,2.5
 Cameron Boozer,F,MEM,DET,Out,PR,20+,8,0.88,25.2
-Christian Anderson,G,CHA,BOS,,AST,2+,8,0.72,3.9
-Coby White,G,CHA,BOS,,PR,15+,8,0.65,24.5

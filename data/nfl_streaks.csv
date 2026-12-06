@@ -252,10 +252,10 @@ Dallas Goedert,TE,PHI,ARI,Out,REC_YDS,5+,7,0.95,39.1
 Deshaun Watson,QB,CLE,CIN,,PASS_YDS,150+,7,0.9,257.3
 George Pickens,WR,DAL,SEA,,TGT,4+,7,0.9,10.1
 Ja'Marr Chase,WR,CIN,CLE,,TGT,5+,7,0.9,10.4
-Jadarian Price,RB,SEA,DAL,DNP,RUSH_YDS,15+,7,1.0,33.6
-Jadarian Price,RB,SEA,DAL,DNP,REC,1+,7,1.0,1.7
-Jadarian Price,RB,SEA,DAL,DNP,REC_YDS,5+,7,1.0,14.0
-Jadarian Price,RB,SEA,DAL,DNP,RR_YDS,20+,7,1.0,47.6
+Jadarian Price,RB,SEA,DAL,Out,RUSH_YDS,15+,7,1.0,33.6
+Jadarian Price,RB,SEA,DAL,Out,REC,1+,7,1.0,1.7
+Jadarian Price,RB,SEA,DAL,Out,REC_YDS,5+,7,1.0,14.0
+Jadarian Price,RB,SEA,DAL,Out,RR_YDS,20+,7,1.0,47.6
 Jahmyr Gibbs,RB,DET,ATL,,RUSH_YDS,70+,7,0.6,135.7
 Jahmyr Gibbs,RB,DET,ATL,,RUSH_ATT,20+,7,0.5,23.3
 James Cook,RB,BUF,NE,,RUSH_YDS,80+,7,0.75,108.0
@@ -371,9 +371,9 @@ Gunnar Helm,TE,TEN,WAS,,REC,2+,5,0.75,3.4
 Gunnar Helm,TE,TEN,WAS,,REC_YDS,10+,5,0.75,32.4
 Gunnar Helm,TE,TEN,WAS,,TGT,3+,5,0.7,4.8
 Gunnar Helm,TE,TEN,WAS,,RR_YDS,10+,5,0.75,32.4
-Harold Fannin Jr.,TE,CLE,CIN,Questionable,REC,2+,5,0.9,6.2
-Harold Fannin Jr.,TE,CLE,CIN,Questionable,REC_YDS,40+,5,0.65,86.0
-Harold Fannin Jr.,TE,CLE,CIN,Questionable,RR_YDS,40+,5,0.65,85.4
+Harold Fannin Jr.,TE,CLE,CIN,Limited,REC,2+,5,0.9,6.2
+Harold Fannin Jr.,TE,CLE,CIN,Limited,REC_YDS,40+,5,0.65,86.0
+Harold Fannin Jr.,TE,CLE,CIN,Limited,RR_YDS,40+,5,0.65,85.4
 Jahmyr Gibbs,RB,DET,ATL,,TDS,1+,5,0.75,1.8
 Javonte Williams,RB,DAL,SEA,,REC,1+,5,0.85,2.4
 Jayden Daniels,QB,WAS,TEN,,RUSH_YDS,15+,5,0.94,29.8

@@ -1,9 +1,4 @@
 Team,Pos,Player,Status,Injury,Practice
-MIN,CB,Isaiah Rodgers,Out,Thigh,Did Not Participate In Practice
-MIN,LB,Andrew Van Ginkel,Out,Shoulder,Did Not Participate In Practice
-MIN,WR,Myles Price,Out,Groin,Did Not Participate In Practice
-MIN,LB,Blake Cashman,Questionable,Back,Full Participation in Practice
-NE,QB,Drake Maye,Out,Fibula,Did Not Participate In Practice
 BAL,DT,Calais Campbell,DNP,,Did Not Participate In Practice
 BAL,LB,Trey Hendrickson,DNP,,Did Not Participate In Practice
 BAL,WR,Rashod Bateman,DNP,,Did Not Participate In Practice
@@ -152,3 +147,8 @@ GB,LB,Micah Parsons,Limited,,Limited Participation in Practice
 GB,RB,Josh Jacobs,Limited,,Limited Participation in Practice
 GB,WR,Christian Watson,Limited,,Limited Participation in Practice
 GB,WR,Matthew Golden,Limited,,Limited Participation in Practice
+MIN,CB,Isaiah Rodgers,Out,Thigh,Did Not Participate In Practice
+MIN,LB,Andrew Van Ginkel,Out,Shoulder,Did Not Participate In Practice
+MIN,WR,Myles Price,Out,Groin,Did Not Participate In Practice
+MIN,LB,Blake Cashman,Questionable,Back,Full Participation in Practice
+NE,QB,Drake Maye,Out,Fibula,Did Not Participate In Practice

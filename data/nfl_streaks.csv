@@ -1,6 +1,6 @@
 Player,Pos,Team,Opp,Status,Stat,Line,Streak,L20 hit,Avg in streak
-Jaxon Smith-Njigba,WR,SEA,NYG,DNP,REC,2+,32,1.0,7.0
-Jaxon Smith-Njigba,WR,SEA,NYG,DNP,TGT,3+,32,1.0,9.7
+Jaxon Smith-Njigba,WR,SEA,NYG,,REC,2+,32,1.0,7.0
+Jaxon Smith-Njigba,WR,SEA,NYG,,TGT,3+,32,1.0,9.7
 Kyren Williams,RB,LA,SF,Limited,RUSH_YDS,10+,32,1.0,66.0
 Kyren Williams,RB,LA,SF,Limited,RR_YDS,15+,32,1.0,85.9
 Matthew Stafford,QB,LA,SF,,PASS_YDS,125+,32,1.0,266.6
@@ -140,8 +140,8 @@ Mike Evans,WR,SF,LA,DNP,RR_YDS,30+,13,0.94,65.4
 George Kittle,TE,SF,LA,,REC,2+,12,0.95,4.3
 George Kittle,TE,SF,LA,,TGT,3+,12,0.95,6.5
 Jacory Croskey-Merritt,RB,WAS,HOU,,RUSH_ATT,8+,12,0.9,13.0
-Jaxon Smith-Njigba,WR,SEA,NYG,DNP,REC_YDS,30+,12,0.9,114.8
-Jaxon Smith-Njigba,WR,SEA,NYG,DNP,RR_YDS,30+,12,0.9,117.2
+Jaxon Smith-Njigba,WR,SEA,NYG,,REC_YDS,30+,12,0.9,114.8
+Jaxon Smith-Njigba,WR,SEA,NYG,,RR_YDS,30+,12,0.9,117.2
 Jaylen Waddle,WR,DEN,NYJ,,REC,1+,12,0.95,3.6
 Kaelon Black,RB,SF,LA,,RUSH_YDS,5+,12,1.0,32.9
 Makai Lemon,WR,PHI,IND,,REC,1+,12,1.0,3.8
@@ -380,9 +380,9 @@ Christian McCaffrey,RB,SF,LA,,RUSH_ATT,12+,5,0.7,14.2
 Darren Waller,TE,CAR,NO,Limited,TGT,3+,5,0.75,4.6
 Deebo Samuel Sr.,WR,SF,LA,Limited,REC,2+,5,0.95,3.8
 Deebo Samuel Sr.,WR,SF,LA,Limited,TGT,3+,5,0.95,4.8
-Emanuel Wilson,RB,SEA,NYG,DNP,RUSH_YDS,50+,5,0.45,76.2
-Emanuel Wilson,RB,SEA,NYG,DNP,RUSH_ATT,12+,5,0.45,18.6
-Emanuel Wilson,RB,SEA,NYG,DNP,RR_YDS,50+,5,0.45,92.2
+Emanuel Wilson,RB,SEA,NYG,Limited,RUSH_YDS,50+,5,0.45,76.2
+Emanuel Wilson,RB,SEA,NYG,Limited,RUSH_ATT,12+,5,0.45,18.6
+Emanuel Wilson,RB,SEA,NYG,Limited,RR_YDS,50+,5,0.45,92.2
 Isaiah Likely,TE,NYG,SEA,,REC_YDS,30+,5,0.6,60.4
 Isaiah Likely,TE,NYG,SEA,,RR_YDS,30+,5,0.6,60.4
 Jakobi Meyers,WR,JAX,PIT,Limited,REC,3+,5,0.75,5.2

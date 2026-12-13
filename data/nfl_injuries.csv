@@ -113,11 +113,11 @@ LV,CB,Darrell Luter Jr.,Out,Hamstring,Did Not Participate In Practice
 LV,DT,JJ Pegues,Out,Elbow,Did Not Participate In Practice
 LV,TE,Brock Bowers,Questionable,Ankle,Limited Participation in Practice
 NYG,CB,Korie Black,Questionable,Groin,Full Participation in Practice
-NYG,RB,Tyrone Tracy Jr.,Questionable,Hamstring,Limited Participation in Practice
 NYG,LB,Von Miller,DNP,,Did Not Participate In Practice
 NYG,WR,Malik Nabers,DNP,,Did Not Participate In Practice
 NYG,LB,Abdul Carter,Limited,,Limited Participation in Practice
 NYG,RB,Cam Skattebo,Limited,,Limited Participation in Practice
+NYG,RB,Tyrone Tracy Jr.,Limited,,Limited Participation in Practice
 SEA,CB,Nehemiah Pritchett,Out,Hamstring,Did Not Participate In Practice
 SEA,T,Abraham Lucas,Out,Ankle,Did Not Participate In Practice
 SEA,DT,Jarran Reed,Doubtful,Toe,Did Not Participate In Practice
@@ -148,20 +148,14 @@ GB,LB,Lukas Van Ness,Limited,,Limited Participation in Practice
 GB,LB,Micah Parsons,Limited,,Limited Participation in Practice
 GB,WR,Christian Watson,Limited,,Limited Participation in Practice
 GB,WR,Matthew Golden,Limited,,Limited Participation in Practice
-JAX,LB,Foyesade Oluokun,DNP,,Did Not Participate In Practice
+JAX,WR,Parker Washington,Out,Shoulder,Limited Participation in Practice
+JAX,RB,Bhayshul Tuten,Questionable,Ankle,Limited Participation in Practice
 JAX,LB,Dennis Gardeck,Limited,,Limited Participation in Practice
-JAX,RB,Bhayshul Tuten,Limited,,Limited Participation in Practice
 JAX,S,Antonio Johnson,Limited,,Limited Participation in Practice
-JAX,T,Cole Van Lanen,Limited,,Limited Participation in Practice
-JAX,TE,Quintin Morris,Limited,,Limited Participation in Practice
-JAX,WR,Jakobi Meyers,Limited,,Limited Participation in Practice
-JAX,WR,Parker Washington,Limited,,Limited Participation in Practice
-PIT,CB,Brandin Echols,DNP,,Did Not Participate In Practice
-PIT,DT,Cameron Heyward,DNP,,Did Not Participate In Practice
-PIT,LB,Jack Sawyer,DNP,,Did Not Participate In Practice
-PIT,LB,T.J. Watt,DNP,,Did Not Participate In Practice
-PIT,CB,Jalen Ramsey,Limited,,Limited Participation in Practice
-PIT,TE,Robert Tonyan,Limited,,Limited Participation in Practice
+PIT,CB,Brandin Echols,Out,Quadricep,Did Not Participate In Practice
+PIT,CB,Donte Kent,Out,Knee,Full Participation in Practice
+PIT,LB,Jack Sawyer,Out,Knee,Did Not Participate In Practice
+PIT,RB,Rico Dowdle,Questionable,Concussion,Did Not Participate In Practice
 MIN,CB,Isaiah Rodgers,Out,Thigh,Did Not Participate In Practice
 MIN,LB,Andrew Van Ginkel,Out,Shoulder,Did Not Participate In Practice
 MIN,WR,Myles Price,Out,Groin,Did Not Participate In Practice

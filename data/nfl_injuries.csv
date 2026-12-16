@@ -1,4 +1,5 @@
 Team,Pos,Player,Status,Injury,Practice
+LAC,FB,Scott Matlock,DNP,,Did Not Participate In Practice
 LAC,LB,Daiyan Henley,DNP,,Did Not Participate In Practice
 LAC,RB,Kimani Vidal,DNP,,Did Not Participate In Practice
 LAC,S,Derwin James,Limited,,Limited Participation in Practice
@@ -6,7 +7,6 @@ LAC,T,Travis Burke,Limited,,Limited Participation in Practice
 LAC,TE,David Njoku,Limited,,Limited Participation in Practice
 LAC,WR,Tre Harris,Limited,,Limited Participation in Practice
 SF,CB,Deommodore Lenoir,DNP,,Did Not Participate In Practice
-SF,WR,Mike Evans,DNP,,Did Not Participate In Practice
 SF,CB,Upton Stout,Limited,,Limited Participation in Practice
 SF,G,Dominick Puni,Limited,,Limited Participation in Practice
 SF,LB,Dre Greenlaw,Limited,,Limited Participation in Practice
@@ -15,6 +15,7 @@ SF,LB,Luke Gifford,Limited,,Limited Participation in Practice
 SF,QB,Mac Jones,Limited,,Limited Participation in Practice
 SF,S,Siran Neal,Limited,,Limited Participation in Practice
 SF,WR,Deebo Samuel Sr.,Limited,,Limited Participation in Practice
+SF,WR,Mike Evans,Limited,,Limited Participation in Practice
 PHI,C,Drew Kendall,DNP,,Did Not Participate In Practice
 PHI,CB,Kelee Ringo,DNP,,Did Not Participate In Practice
 PHI,CB,Riq Woolen,DNP,,Did Not Participate In Practice
@@ -25,6 +26,17 @@ PHI,DT,Jalen Carter,Limited,,Limited Participation in Practice
 PHI,LB,Jeremiah Trotter Jr.,Limited,,Limited Participation in Practice
 PHI,LB,Jihaad Campbell,Limited,,Limited Participation in Practice
 PHI,TE,Dallas Goedert,Limited,,Limited Participation in Practice
+SEA,CB,Nehemiah Pritchett,DNP,,Did Not Participate In Practice
+SEA,G,Quenton Nelson,DNP,,Did Not Participate In Practice
+SEA,LB,DeMarcus Lawrence,DNP,,Did Not Participate In Practice
+SEA,RB,Zach Charbonnet,DNP,,Did Not Participate In Practice
+SEA,S,Ty Okada,DNP,,Did Not Participate In Practice
+SEA,WR,Jaxon Smith-Njigba,DNP,,Did Not Participate In Practice
+SEA,WR,Rashid Shaheed,DNP,,Did Not Participate In Practice
+SEA,DT,Jarran Reed,Limited,,Limited Participation in Practice
+SEA,LB,Ernest Jones,Limited,,Limited Participation in Practice
+SEA,T,Abraham Lucas,Limited,,Limited Participation in Practice
+SEA,WR,Irvin Charles,Limited,,Limited Participation in Practice
 BUF,TE,Keleki Latu,DNP,,Did Not Participate In Practice
 BUF,LB,Greg Rousseau,Limited,,Limited Participation in Practice
 CHI,CB,Clark Phillips III,DNP,,Did Not Participate In Practice

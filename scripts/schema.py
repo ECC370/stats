@@ -30,7 +30,7 @@ PLAYER_COLS = ["player", "team", "pos"]
 
 DROP_COLS = ["STL+BLK", "game_id"]   # kept in memory, not written (saves file size)
 MAX_PART_BYTES = 900_000   # Google Sheets IMPORTDATA refuses big files
-NBA_PARTS = 4
+NBA_PARTS = 6
 NFL_PARTS = 2
 
 

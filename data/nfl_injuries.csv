@@ -26,170 +26,158 @@ CHI,TE,Colston Loveland,Out,Knee,Did Not Participate In Practice
 CHI,DE,Austin Booker,Questionable,Oblique,Limited Participation in Practice
 CHI,S,Coby Bryant,Questionable,Knee,Limited Participation in Practice
 CHI,TE,Hayden Large,Questionable,Abdomen,Full Participation in Practice
-CAR,G,Damien Lewis,DNP,,Did Not Participate In Practice
-CAR,LB,Devin Lloyd,DNP,,Did Not Participate In Practice
-CAR,LB,Patrick Jones II,DNP,,Did Not Participate In Practice
-CAR,TE,Darren Waller,DNP,,Did Not Participate In Practice
-CAR,TE,Feleipe Franks,DNP,,Did Not Participate In Practice
-CAR,CB,Jaycee Horn,Limited,,Limited Participation in Practice
+CAR,LB,Devin Lloyd,Out,Groin,Did Not Participate In Practice
+CAR,LB,Patrick Jones II,Out,Ankle,Did Not Participate In Practice
+CAR,TE,Feleipe Franks,Out,Wrist,Did Not Participate In Practice
+CAR,TE,Darren Waller,Doubtful,Knee,Did Not Participate In Practice
+CAR,CB,Jaycee Horn,Questionable,Quadricep,Limited Participation in Practice
+CAR,G,Damien Lewis,Questionable,Ankle,Limited Participation in Practice
+CAR,T,Ikem Ekwonu,Questionable,Knee,Limited Participation in Practice
 CAR,DT,Derrick Brown,Limited,,Limited Participation in Practice
-CAR,T,Ikem Ekwonu,Limited,,Limited Participation in Practice
-CIN,DT,Jonathan Allen,DNP,,Did Not Participate In Practice
-CIN,DT,B.J. Hill,Limited,,Limited Participation in Practice
+CIN,LB,Oren Burks,Doubtful,Groin,Full Participation in Practice
+CIN,RB,Samaje Perine,Questionable,Hip,Did Not Participate In Practice
+CIN,DT,B.J. Hill,DNP,,Did Not Participate In Practice
+CIN,DT,Dexter Lawrence,DNP,,Did Not Participate In Practice
+CIN,DT,Jonathan Allen,Limited,,Limited Participation in Practice
 CIN,QB,Joe Burrow,Limited,,Limited Participation in Practice
-CIN,RB,Samaje Perine,Limited,,Limited Participation in Practice
-GB,CB,Brandon Cisse,DNP,,Did Not Participate In Practice
-GB,DT,Karl Brooks,DNP,,Did Not Participate In Practice
-GB,LB,Lukas Van Ness,DNP,,Did Not Participate In Practice
-GB,RB,Josh Jacobs,DNP,,Did Not Participate In Practice
-GB,DT,Warren Brinson,Limited,,Limited Participation in Practice
-GB,G,Aaron Banks,Limited,,Limited Participation in Practice
+GB,CB,Brandon Cisse,Out,Ankle,Did Not Participate In Practice
+GB,DT,Karl Brooks,Out,Knee,Did Not Participate In Practice
+GB,DT,Warren Brinson,Out,Groin,Limited Participation in Practice
+GB,LB,Collin Oliver,Out,Calf,Full Participation in Practice
+GB,CB,Kamal Hadden,Questionable,Hamstring,Limited Participation in Practice
+GB,G,Aaron Banks,Questionable,Elbow,Limited Participation in Practice
+GB,WR,Skyy Moore,Questionable,Rib,Limited Participation in Practice
+GB,LB,Lukas Van Ness,Limited,,Limited Participation in Practice
 GB,LB,Micah Parsons,Limited,,Limited Participation in Practice
-GB,WR,Skyy Moore,Limited,,Limited Participation in Practice
+GB,RB,Josh Jacobs,Limited,,Limited Participation in Practice
+MIA,S,Dante Trader Jr.,Doubtful,Groin,Did Not Participate In Practice
+MIA,LB,Trey Moore,Questionable,Ankle,Limited Participation in Practice
+MIA,QB,Malik Willis,Questionable,Groin,Limited Participation in Practice
+MIA,RB,Ollie Gordon II,Questionable,Ankle,Limited Participation in Practice
+MIA,S,Zayne Anderson,Questionable,Neck,Full Participation in Practice
 MIA,LB,Jordyn Brooks,DNP,,Did Not Participate In Practice
-MIA,S,Dante Trader Jr.,DNP,,Did Not Participate In Practice
-MIA,LB,Trey Moore,Limited,,Limited Participation in Practice
-MIA,QB,Malik Willis,Limited,,Limited Participation in Practice
-MIA,RB,Ollie Gordon II,Limited,,Limited Participation in Practice
-MIA,TE,Greg Dulcich,Limited,,Limited Participation in Practice
-MIA,TE,Will Kacmarek,Limited,,Limited Participation in Practice
-HOU,G,Ed Ingram,DNP,,Did Not Participate In Practice
-HOU,TE,Marlin Klein,DNP,,Did Not Participate In Practice
-HOU,DE,Logan Hall,Limited,,Limited Participation in Practice
-HOU,DT,Christian Barmore,Limited,,Limited Participation in Practice
-HOU,DT,Naquan Jones,Limited,,Limited Participation in Practice
-HOU,LB,Henry To'oTo'o,Limited,,Limited Participation in Practice
-HOU,LB,Jake Hansen,Limited,,Limited Participation in Practice
-HOU,T,Aireontae Ersery,Limited,,Limited Participation in Practice
-HOU,T,Trent Brown,Limited,,Limited Participation in Practice
-HOU,WR,Tank Dell,Limited,,Limited Participation in Practice
-HOU,WR,Xavier Hutchinson,Limited,,Limited Participation in Practice
-JAX,LB,Jalen McLeod,DNP,,Did Not Participate In Practice
-JAX,QB,Trevor Lawrence,DNP,,Did Not Participate In Practice
-JAX,LB,Dennis Gardeck,Limited,,Limited Participation in Practice
+HOU,G,Ed Ingram,Out,Ankle,Did Not Participate In Practice
+HOU,TE,Marlin Klein,Out,Concussion,Did Not Participate In Practice
+HOU,DE,Logan Hall,Questionable,Knee,Limited Participation in Practice
+HOU,DT,Christian Barmore,Questionable,Knee,Limited Participation in Practice
+HOU,LB,Henry To'oTo'o,Questionable,Hand,Did Not Participate In Practice
+HOU,LB,Jake Hansen,Questionable,Back,Full Participation in Practice
+HOU,T,Aireontae Ersery,Questionable,Groin,Full Participation in Practice
+HOU,T,Trent Brown,Questionable,Finger,Full Participation in Practice
+JAX,LB,Jalen McLeod,Out,Concussion,Did Not Participate In Practice
+JAX,QB,Trevor Lawrence,Out,Concussion,Did Not Participate In Practice
+JAX,S,Kaevon Merriweather,Questionable,Foot,Limited Participation in Practice
 JAX,RB,Bhayshul Tuten,Limited,,Limited Participation in Practice
 JAX,S,Antonio Johnson,Limited,,Limited Participation in Practice
-JAX,S,Kaevon Merriweather,Limited,,Limited Participation in Practice
-CLE,DT,Mike Hall Jr.,DNP,,Did Not Participate In Practice
-CLE,RB,Quinshon Judkins,DNP,,Did Not Participate In Practice
-CLE,WR,Denzel Boston,DNP,,Did Not Participate In Practice
-CLE,C,Elgton Jenkins,Limited,,Limited Participation in Practice
-CLE,DT,Maliek Collins,Limited,,Limited Participation in Practice
-CLE,T,Tytus Howard,Limited,,Limited Participation in Practice
-CLE,TE,Harold Fannin Jr.,Limited,,Limited Participation in Practice
+CLE,DT,Mike Hall Jr.,Out,Concussion,Did Not Participate In Practice
+CLE,RB,Quinshon Judkins,Out,Concussion,Did Not Participate In Practice
+CLE,WR,Denzel Boston,Questionable,Concussion,Limited Participation in Practice
+NYG,T,Francis Mauigoa,Out,Shoulder,Did Not Participate In Practice
+NYG,WR,Darnell Mooney,Out,Knee,Did Not Participate In Practice
+NYG,CB,Korie Black,Questionable,Groin,Full Participation in Practice
 NYG,C,Bryan Hudson,DNP,,Did Not Participate In Practice
-NYG,T,Francis Mauigoa,DNP,,Did Not Participate In Practice
-NYG,WR,Darnell Mooney,DNP,,Did Not Participate In Practice
-NYG,S,Jevon Holland,Limited,,Limited Participation in Practice
+NYG,DT,Darius Alexander,DNP,,Did Not Participate In Practice
 NYG,T,Jermaine Eluemunor,Limited,,Limited Participation in Practice
-NYG,WR,Xavier Gipson,Limited,,Limited Participation in Practice
-BAL,CB,Keyon Martin,DNP,,Did Not Participate In Practice
-BAL,CB,Nate Wiggins,DNP,,Did Not Participate In Practice
-BAL,DT,Nnamdi Madubuike,DNP,,Did Not Participate In Practice
-BAL,LB,Mike Green,DNP,,Did Not Participate In Practice
-BAL,LB,Trey Hendrickson,DNP,,Did Not Participate In Practice
-BAL,WR,Devontez Walker,DNP,,Did Not Participate In Practice
-BAL,WR,Zay Flowers,Limited,,Limited Participation in Practice
-PIT,CB,Sean Murphy-Bunting,DNP,,Did Not Participate In Practice
-PIT,DT,Cameron Heyward,DNP,,Did Not Participate In Practice
-PIT,C,Zach Frazier,Limited,,Limited Participation in Practice
-PIT,K,Chris Boswell,Limited,,Limited Participation in Practice
-PIT,LB,Jack Sawyer,Limited,,Limited Participation in Practice
-PIT,LB,Patrick Queen,Limited,,Limited Participation in Practice
-PIT,LB,T.J. Watt,Limited,,Limited Participation in Practice
-NO,CB,Martin Emerson,DNP,,Did Not Participate In Practice
-NO,LB,Isaiah Stalbird,DNP,,Did Not Participate In Practice
-NO,LB,Kaden Elliss,DNP,,Did Not Participate In Practice
-NO,LB,Pete Werner,DNP,,Did Not Participate In Practice
-NO,QB,Tyler Shough,DNP,,Did Not Participate In Practice
-NO,RB,Alvin Kamara,DNP,,Did Not Participate In Practice
-NO,WR,Barion Brown,DNP,,Did Not Participate In Practice
-NO,K,Charlie Smyth,Limited,,Limited Participation in Practice
-NO,T,Kelvin Banks Jr.,Limited,,Limited Participation in Practice
-TB,LB,Alex Anzalone,DNP,,Did Not Participate In Practice
-TB,RB,Bucky Irving,DNP,,Did Not Participate In Practice
-TB,S,Antoine Winfield Jr.,DNP,,Did Not Participate In Practice
-TB,T,Justin Skule,DNP,,Did Not Participate In Practice
-TB,WR,Chris Godwin Jr.,DNP,,Did Not Participate In Practice
-TB,S,Tykee Smith,Limited,,Limited Participation in Practice
+BAL,CB,Keyon Martin,Out,Concussion,Did Not Participate In Practice
+BAL,CB,Nate Wiggins,Out,Concussion,Did Not Participate In Practice
+BAL,LB,Trey Hendrickson,Out,Elbow,Did Not Participate In Practice
+BAL,WR,Devontez Walker,Out,Knee,Did Not Participate In Practice
+BAL,CB,Bilhal Kone,Questionable,Quadricep,Full Participation in Practice
+BAL,K,Tyler Loop,Questionable,Groin,Full Participation in Practice
+BAL,LB,Mike Green,Questionable,Foot,Limited Participation in Practice
+BAL,DT,Calais Campbell,DNP,,Did Not Participate In Practice
+BAL,T,Ronnie Stanley,DNP,,Did Not Participate In Practice
+BAL,DT,Nnamdi Madubuike,Limited,,Limited Participation in Practice
+PIT,CB,Donte Kent,Out,Knee,Full Participation in Practice
+PIT,CB,Sean Murphy-Bunting,Out,Quadricep,Did Not Participate In Practice
+PIT,LB,Jack Sawyer,Out,Knee,Limited Participation in Practice
+PIT,K,Chris Boswell,Questionable,Back,Limited Participation in Practice
+PIT,CB,Jalen Ramsey,Limited,,Limited Participation in Practice
+NO,CB,Martin Emerson,Out,Shin,Did Not Participate In Practice
+NO,LB,Pete Werner,Out,Hamstring,Did Not Participate In Practice
+NO,QB,Tyler Shough,Out,Shoulder,Did Not Participate In Practice
+NO,WR,Barion Brown,Out,Knee,Did Not Participate In Practice
+NO,LB,Isaiah Stalbird,Questionable,Illness,Limited Participation in Practice
+NO,LB,Kaden Elliss,Questionable,Hamstring,Limited Participation in Practice
+TB,RB,Bucky Irving,Out,Ankle,Did Not Participate In Practice
+TB,S,Antoine Winfield Jr.,Out,Ankle,Did Not Participate In Practice
+TB,T,Justin Skule,Out,Calf,Did Not Participate In Practice
+TB,LB,Alex Anzalone,Questionable,Ankle,Full Participation in Practice
+IND,DE,Arden Key,Out,Ankle,Did Not Participate In Practice
+IND,TE,Andrew Ogletree,Out,Knee,Did Not Participate In Practice
+IND,TE,Will Mallory,Out,Hamstring,Did Not Participate In Practice
+IND,CB,Johnathan Edwards,Questionable,Illness,Did Not Participate In Practice
+IND,CB,Justin Walley,Questionable,Hip,Did Not Participate In Practice
+IND,DE,Micheal Clemons,Questionable,Toe,Full Participation in Practice
 IND,CB,Sauce Gardner,DNP,,Did Not Participate In Practice
-IND,DE,Arden Key,DNP,,Did Not Participate In Practice
-IND,DT,Grover Stewart,DNP,,Did Not Participate In Practice
-IND,TE,Andrew Ogletree,DNP,,Did Not Participate In Practice
-IND,TE,Will Mallory,DNP,,Did Not Participate In Practice
-TEN,DE,Truman Jones,DNP,,Did Not Participate In Practice
-TEN,G,Peter Skoronski,Limited,,Limited Participation in Practice
-TEN,LB,James Williams,Limited,,Limited Participation in Practice
-TEN,P,Tommy Townsend,Limited,,Limited Participation in Practice
-TEN,T,Dan Moore Jr.,Limited,,Limited Participation in Practice
-TEN,T,JC Latham,Limited,,Limited Participation in Practice
-ATL,CB,Billy Bowman Jr.,DNP,,Did Not Participate In Practice
-ATL,T,Jawaan Taylor,DNP,,Did Not Participate In Practice
-ATL,CB,C.J. Henderson,Limited,,Limited Participation in Practice
-ATL,DE,Cameron Thomas,Limited,,Limited Participation in Practice
-ATL,DE,Zach Harrison,Limited,,Limited Participation in Practice
+TEN,DE,Truman Jones,Out,Hamstring,Did Not Participate In Practice
+TEN,G,Jackson Slater,Questionable,Foot,Full Participation in Practice
+TEN,G,Peter Skoronski,Questionable,Hamstring,Full Participation in Practice
+TEN,LB,James Williams,Questionable,Groin,Full Participation in Practice
+TEN,P,Tommy Townsend,Questionable,Knee,Limited Participation in Practice
+TEN,T,JC Latham,Questionable,Shoulder,Full Participation in Practice
+ATL,CB,Billy Bowman Jr.,Out,Hamstring,Did Not Participate In Practice
+ATL,DT,LaCale London,Questionable,Hip,Limited Participation in Practice
+ATL,LB,Josh Woods,Questionable,Back,Limited Participation in Practice
+ATL,RB,Brian Robinson,Questionable,Hamstring,Limited Participation in Practice
+ATL,S,DeMarcco Hellams,Questionable,Foot,Did Not Participate In Practice
+ATL,DE,Samson Ebukam,Limited,,Limited Participation in Practice
 ATL,DT,Brandon Dorlus,Limited,,Limited Participation in Practice
 ATL,DT,Gervon Dexter Sr.,Limited,,Limited Participation in Practice
-ATL,DT,LaCale London,Limited,,Limited Participation in Practice
-ATL,LB,Josh Woods,Limited,,Limited Participation in Practice
-ATL,LB,Kendal Daniels,Limited,,Limited Participation in Practice
-ATL,RB,Brian Robinson,Limited,,Limited Participation in Practice
-ATL,S,DeMarcco Hellams,Limited,,Limited Participation in Practice
-ATL,S,Sydney Brown,Limited,,Limited Participation in Practice
+ATL,T,Jake Matthews,Limited,,Limited Participation in Practice
 ATL,TE,Kyle Pitts,Limited,,Limited Participation in Practice
-ATL,WR,Zachariah Branch,Limited,,Limited Participation in Practice
-WAS,DE,Charles Omenihu,DNP,,Did Not Participate In Practice
+WAS,DE,Charles Omenihu,Out,Calf,Did Not Participate In Practice
+WAS,WR,Dyami Brown,Out,Knee,Did Not Participate In Practice
+WAS,G,Sam Cosmi,Questionable,Ankle,Limited Participation in Practice
+WAS,WR,Antonio Williams,Questionable,Knee,Full Participation in Practice
 WAS,DT,Tim Settle,DNP,,Did Not Participate In Practice
-WAS,G,Sam Cosmi,DNP,,Did Not Participate In Practice
-WAS,WR,Antonio Williams,DNP,,Did Not Participate In Practice
-WAS,WR,Dyami Brown,DNP,,Did Not Participate In Practice
 WAS,WR,Stefon Diggs,DNP,,Did Not Participate In Practice
-WAS,C,Lucas Patrick,Limited,,Limited Participation in Practice
-WAS,CB,Amik Robertson,Limited,,Limited Participation in Practice
+WAS,DE,Deatrich Wise,Limited,,Limited Participation in Practice
 WAS,LB,Jordan Magee,Limited,,Limited Participation in Practice
-WAS,LB,K'Lavon Chaisson,Limited,,Limited Participation in Practice
-WAS,TE,Colson Yankoff,Limited,,Limited Participation in Practice
-ARI,CB,Max Melton,Limited,,Limited Participation in Practice
-ARI,G,Jon Gaines II,Limited,,Limited Participation in Practice
-ARI,LB,Cody Simon,Limited,,Limited Participation in Practice
-ARI,LB,Eku Leota,Limited,,Limited Participation in Practice
-ARI,QB,Carson Beck,Limited,,Limited Participation in Practice
-ARI,RB,Bam Knight,Limited,,Limited Participation in Practice
-ARI,RB,Jeremiyah Love,Limited,,Limited Participation in Practice
-ARI,S,Wydett Williams Jr.,Limited,,Limited Participation in Practice
-NYJ,DE,Tyler Baron,Limited,,Limited Participation in Practice
-NYJ,DT,Harrison Phillips,Limited,,Limited Participation in Practice
-DAL,WR,KaVontae Turpin,DNP,,Did Not Participate In Practice
-DAL,TE,Jake Ferguson,Limited,,Limited Participation in Practice
-DAL,WR,Jonathan Mingo,Limited,,Limited Participation in Practice
-LA,CB,Josh Wallace,DNP,,Did Not Participate In Practice
-LA,LB,Myles Garrett,DNP,,Did Not Participate In Practice
-LA,LB,Omar Speights,DNP,,Did Not Participate In Practice
+ARI,QB,Carson Beck,Questionable,Back,Limited Participation in Practice
+ARI,RB,Jeremiyah Love,Questionable,Ankle,Limited Participation in Practice
+ARI,S,Wydett Williams Jr.,Questionable,Knee,Did Not Participate In Practice
+ARI,TE,Teagan Quitoriano,Questionable,Hamstring,Limited Participation in Practice
+NYJ,DE,Tyler Baron,Out,Knee,Limited Participation in Practice
+NYJ,G,Anez Cooper,Out,Shoulder,Full Participation in Practice
+NYJ,LB,Marcelino McCrary-Ball,Questionable,Ankle,Full Participation in Practice
+NYJ,T,Max Mitchell,Questionable,Concussion,Full Participation in Practice
+DAL,TE,Jake Ferguson,Questionable,Knee,Limited Participation in Practice
+DAL,WR,KaVontae Turpin,Questionable,Toe,Limited Participation in Practice
+LA,CB,Josh Wallace,Out,Hamstring,Did Not Participate In Practice
+LA,LB,Omar Speights,Out,Knee,Did Not Participate In Practice
+LA,LB,Myles Garrett,Questionable,Knee,Limited Participation in Practice
+LA,DT,Aaron Donald,DNP,,Did Not Participate In Practice
+LA,LB,Byron Young,DNP,,Did Not Participate In Practice
+LA,TE,Tyler Higbee,DNP,,Did Not Participate In Practice
 LA,CB,Trent McDuffie,Limited,,Limited Participation in Practice
-DEN,LB,Jonathon Cooper,DNP,,Did Not Participate In Practice
-LV,C,Trey Zuhn III,DNP,,Did Not Participate In Practice
-LV,CB,Darrell Luter Jr.,Limited,,Limited Participation in Practice
-LV,FB,Connor Heyward,Limited,,Limited Participation in Practice
-LV,G,Spencer Burford,Limited,,Limited Participation in Practice
+DEN,LB,Jonathon Cooper,Out,Ankle,Did Not Participate In Practice
+DEN,T,Garett Bolles,DNP,,Did Not Participate In Practice
+LV,C,Trey Zuhn III,Questionable,Illness,Did Not Participate In Practice
+LV,CB,Darrell Luter Jr.,Questionable,Hamstring,Full Participation in Practice
+LV,DT,JJ Pegues,Questionable,Elbow,Full Participation in Practice
+LV,WR,Jack Bech,Questionable,Concussion,Did Not Participate In Practice
 LV,TE,Brock Bowers,Limited,,Limited Participation in Practice
-LV,WR,Jack Bech,Limited,,Limited Participation in Practice
-LV,WR,Jalen Nailor,Limited,,Limited Participation in Practice
-DET,DE,Tyler Lacy,DNP,,Did Not Participate In Practice
-DET,RB,Sione Vaki,DNP,,Did Not Participate In Practice
-DET,T,Blake Miller,DNP,,Did Not Participate In Practice
-DET,T,Devin Cochran,DNP,,Did Not Participate In Practice
-DET,C,Seth McLaughlin,Limited,,Limited Participation in Practice
-DET,CB,Ennis Rakestraw Jr.,Limited,,Limited Participation in Practice
-DET,RB,Isiah Pacheco,Limited,,Limited Participation in Practice
+DET,DE,Tyler Lacy,Out,Shoulder,Did Not Participate In Practice
+DET,RB,Isiah Pacheco,Out,Ankle,Did Not Participate In Practice
+DET,RB,Sione Vaki,Out,Concussion,Did Not Participate In Practice
+DET,S,Thomas Harper,Out,Ankle,Full Participation in Practice
+DET,T,Blake Miller,Out,Knee,Did Not Participate In Practice
+DET,T,Devin Cochran,Out,Knee,Did Not Participate In Practice
+DET,T,Giovanni Manu,Out,Achilles,Full Participation in Practice
+DET,CB,Ennis Rakestraw Jr.,Questionable,Shoulder,Limited Participation in Practice
+DET,WR,DeAndre Carter,Questionable,Abdomen,Limited Participation in Practice
 DET,RB,Jahmyr Gibbs,Limited,,Limited Participation in Practice
-DET,WR,DeAndre Carter,Limited,,Limited Participation in Practice
+MIN,TE,T.J. Hockenson,Questionable,Chest,Limited Participation in Practice
 MIN,T,Brian O'Neill,DNP,,Did Not Participate In Practice
-MIN,TE,T.J. Hockenson,Limited,,Limited Participation in Practice
+MIN,T,Christian Darrisaw,DNP,,Did Not Participate In Practice
+MIN,LB,Kyle Van Noy,Limited,,Limited Participation in Practice
+MIN,S,Harrison Smith,Limited,,Limited Participation in Practice
 MIN,WR,Justin Jefferson,Limited,,Limited Participation in Practice
-MIN,WR,Myles Price,Limited,,Limited Participation in Practice
+KC,RB,Jaydn Ott,DNP,,Did Not Participate In Practice
 KC,DT,Omarr Norman-Lott,Limited,,Limited Participation in Practice
 KC,LB,Jeffrey Bassa,Limited,,Limited Participation in Practice
-NE,DT,Cory Durden,DNP,,Did Not Participate In Practice
+KC,T,Jaylon Moore,Limited,,Limited Participation in Practice
 NE,QB,Drake Maye,DNP,,Did Not Participate In Practice
 NE,T,Caleb Lomu,DNP,,Did Not Participate In Practice
 NE,FB,Reggie Gilliam,Limited,,Limited Participation in Practice

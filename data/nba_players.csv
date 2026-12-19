@@ -159,7 +159,7 @@ DeJon Jarreau,MEM,G
 DeMar DeRozan,DEN,G
 Dean Wade,PHI,F
 Deandre Ayton,WSH,C
-Dejounte Murray,NO,G
+Dejounte Murray,PHX,G
 Deni Avdija,POR,F
 Dennis Schroder,CHA,G
 Dereck Lively II,DAL,C
@@ -183,8 +183,8 @@ Doug McDermott,SAC,F
 Drake Powell,BKN,G
 Draymond Green,GS,F
 Drew Eubanks,SAC,F
-Drew Peterson,CHA,F
-Drew Timme,LAL,F
+Drew Peterson,CHI,F
+Drew Timme,PHX,F
 Dru Smith,MIA,G
 Duncan Robinson,DET,F
 Duop Reath,PHX,C
@@ -200,6 +200,7 @@ Emanuel Miller,CHI,F
 Emanuel Sharp,SAC,G
 Enrique Freeman,MIN,F
 Eric Gordon,PHI,G
+Ernest Udeh Jr.,CLE,C
 Ethan Thompson,IND,G
 Evan Mobley,CLE,C
 Felix Okpara,WSH,F
@@ -266,14 +267,14 @@ Jake LaRavia,LAL,F
 Jakob Poeltl,TOR,C
 Jalen Brunson,NY,G
 Jalen Duren,DET,C
-Jalen Green,PHX,G
+Jalen Green,NO,G
 Jalen Johnson,ATL,F
 Jalen Pickett,LAC,G
 Jalen Slawson,IND,F
 Jalen Smith,CHI,F
 Jalen Suggs,ORL,G
 Jalen Williams,OKC,G
-Jalen Wilson,BKN,F
+Jalen Wilson,ATL,F
 Jamal Cain,ORL,F
 Jamal Murray,DEN,G
 Jamal Shead,TOR,G
@@ -319,6 +320,7 @@ John Collins,DET,F
 John Konchar,UTAH,G
 John Poulakidas,DAL,G
 John Tonje,POR,F
+John Ukomadu,WSH,F
 Johni Broome,MIN,F
 Johnny Furphy,IND,G
 Johnny Juzang,MIN,G
@@ -332,7 +334,7 @@ Jordan Goodwin,PHX,G
 Jordan Hawkins,CHI,G
 Jordan McLaughlin,SA,G
 Jordan Miller,LAC,G
-Jordan Poole,NO,G
+Jordan Poole,BKN,G
 Jordan Walsh,BOS,G
 Jose Alvarado,NY,G
 Josh Dix,OKC,G
@@ -377,9 +379,10 @@ Kevin Durant,HOU,F
 Kevin Huerter,DET,G
 Kevin Love,UTAH,F
 Kevin McCullar Jr.,NY,G
-Kevin Porter Jr.,MIL,G
+Kevin Porter Jr.,ORL,G
 Kevon Looney,LAL,F
 Keyonte George,UTAH,G
+Khalifa Diop,CLE,C
 Khaman Maluach,PHX,C
 Khris Middleton,WSH,F
 Killian Hayes,SAC,G
@@ -447,7 +450,7 @@ Maxime Raynaud,SAC,C
 Meleek Thomas,CLE,G
 Micah Peavy,OKC,G
 Micah Potter,POR,C
-Michael Porter Jr.,BKN,F
+Michael Porter Jr.,NO,F
 Mikal Bridges,NY,G
 Mike Conley,BOS,G
 Mikel Brown Jr.,BKN,G
@@ -471,6 +474,7 @@ N'Faly Dante,ATL,C
 Nae'Qwan Tomlin,CLE,F
 Naji Marshall,DAL,F
 Nate Ament,MIL,F
+Nate Bittle,TOR,C
 Nate Williams,GS,G
 Naz Reid,CHA,C
 Neemias Queta,BOS,C
@@ -576,7 +580,7 @@ Tari Eason,HOU,F
 Tarris Reed Jr.,SA,C
 Taurean Prince,DET,F
 Taylor Hendricks,MEM,F
-Terance Mann,BKN,G
+Terance Mann,NO,G
 Terrence Shannon Jr.,MIN,G
 Thanasis Antetokounmpo,MIL,F
 Thomas Bryant,CLE,C
@@ -584,7 +588,7 @@ Tidjane Salaun,CHA,F
 Tim Hardaway Jr.,MIA,G
 Tobe Awaka,CHI,F
 Tobi Lawal,DAL,F
-Tobias Harris,DET,F
+Tobias Harris,SA,F
 Toby Okani,MEM,F
 Tolu Smith,DET,F
 Tony Bradley,UTAH,C
@@ -604,13 +608,14 @@ Trevor Keels,MIA,G
 Trey Alexander,NO,G
 Trey Jemison III,NY,C
 Trey Lyles,MIN,F
-Trey Murphy III,NO,F
+Trey Murphy III,BKN,F
 Tristan Enaruna,CLE,F
 Tristan Vukcevic,WSH,F
 Tristan da Silva,ORL,F
 Tristen Newton,HOU,G
 Ty Jerome,MEM,G
 TyTy Washington Jr.,LAC,G
+Tyler Bilodeau,BKN,F
 Tyler Burton,MEM,F
 Tyler Herro,MIL,G
 Tyler Kolek,NY,G
@@ -643,6 +648,7 @@ Zaccharie Risacher,DAL,F
 Zach Collins,CHI,F
 Zach Edey,MEM,C
 Zach LaVine,SAC,G
+Zack Austin,CLE,G
 Zeke Nnaji,DEN,F
 Ziaire Williams,LAL,F
 Zion Williamson,NO,F

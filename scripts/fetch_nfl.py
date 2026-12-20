@@ -319,6 +319,12 @@ def main():
         import traceback
         traceback.print_exc()
         print(f"NFL extras skipped: {exc!r}")
+    try:  
+      # red zone tables; must never break the main data
+        import redzone
+        redzone.build_redzone(cur, DATA)
+    except Exception as exc:
+        print(f"red zone skipped: {exc!r}")
     print(f"NFL: {len(log)} rows, {log.player.nunique()} players, "
           f"latest game {log.date.max()}")
 

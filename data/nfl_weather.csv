@@ -1,12 +1,12 @@
 Date,Time ET,Away,Home,Stadium,Roof,Temp F,Wind mph,Gusts mph,Rain chance %,Rain inches,Snow inches,Impact
 2026-12-20,13:00,CIN,CAR,Bank of America Stadium,outdoors,49.0,8.0,14.0,0.0,0.0,0.0,minimal
-2026-12-20,13:00,MIA,GB,Lambeau Field,outdoors,35.0,10.0,21.0,23.0,0.0,0.0,minimal
+2026-12-20,13:00,MIA,GB,Lambeau Field,outdoors,35.0,10.0,22.0,23.0,0.0,0.0,minimal
 2026-12-20,13:00,JAX,HOU,Reliant Stadium,retractable,,,,,,,"Indoors or roof, no weather"
 2026-12-20,13:00,CLE,NYG,MetLife Stadium,outdoors,43.0,10.0,20.0,0.0,0.0,0.0,minimal
-2026-12-20,13:00,BAL,PIT,Acrisure Stadium,outdoors,43.0,9.0,22.0,2.0,0.0,0.0,minimal
-2026-12-20,13:00,NO,TB,Raymond James Stadium,outdoors,67.0,7.0,10.0,0.0,0.0,0.0,minimal
-2026-12-20,13:00,IND,TEN,Nissan Stadium,outdoors,57.0,10.0,16.0,0.0,0.0,0.0,minimal
-2026-12-20,13:00,ATL,WAS,Northwest Stadium,outdoors,45.0,9.0,14.0,0.0,0.0,0.0,minimal
+2026-12-20,13:00,BAL,PIT,Acrisure Stadium,outdoors,43.0,9.0,23.0,2.0,0.0,0.0,minimal
+2026-12-20,13:00,NO,TB,Raymond James Stadium,outdoors,67.0,7.0,11.0,0.0,0.0,0.0,minimal
+2026-12-20,13:00,IND,TEN,Nissan Stadium,outdoors,58.0,10.0,16.0,0.0,0.0,0.0,minimal
+2026-12-20,13:00,ATL,WAS,Northwest Stadium,outdoors,45.0,7.0,16.0,0.0,0.0,0.0,minimal
 2026-12-20,16:05,NYJ,ARI,State Farm Stadium,retractable,,,,,,,"Indoors or roof, no weather"
 2026-12-20,16:25,DAL,LA,SoFi Stadium,dome,,,,,,,"Indoors or roof, no weather"
 2026-12-20,16:25,DEN,LV,Allegiant Stadium,dome,,,,,,,"Indoors or roof, no weather"

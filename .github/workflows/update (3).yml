@@ -1,0 +1,38 @@
+name: Update stats
+on:
+  schedule:
+    # times are UTC; Toronto is UTC-5 in winter (one hour later in summer)
+    - cron: "7 11 * * *"     # 6:07 AM ET every day: box scores, injuries, lines
+    - cron: "13 15 * * 1-5"  # 10:13 AM ET weekdays: fresh lines and news before lunch
+    - cron: "47 12 * * 0,6"  # 7:47 AM ET Sat and Sun: fresh props and news before weekend builds
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas requests
+      - name: NFL data
+        run: python scripts/fetch_nfl.py
+        continue-on-error: true
+      - name: NBA data
+        run: python scripts/fetch_nba.py
+        continue-on-error: true
+      - name: FanDuel odds
+        run: python scripts/odds.py
+        continue-on-error: true
+        env:
+          FD_ODDS_KEY: ${{ secrets.FD_ODDS_KEY }}
+      - name: Save changes
+        run: |
+          git config user.name "stats bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Update data"
+          git push

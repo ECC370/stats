@@ -1,0 +1,138 @@
+"""FanDuel player prop prices from FD Odds API (free plan, 500 requests a day).
+
+Writes:
+  data/fd_props.csv   one row per player, market, line and side (main lines and X+ ladders)
+  data/fd_debug.json  one raw sample response, so the format can be checked
+
+Needs the FD_ODDS_KEY repository secret. Never breaks the rest of the update.
+"""
+import json
+import math
+import os
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import pandas as pd
+import requests
+
+BASE = "https://api.fdoddsapi.com"
+DATA = Path(__file__).resolve().parent.parent / "data"
+MAX_CALLS = 110          # per run; 4 runs a day stays under 500
+WINDOW = {"nba": 36, "nfl": 96}   # hours ahead to look for games
+calls = 0
+
+
+def get(path, params=None):
+    global calls
+    if calls >= MAX_CALLS:
+        raise RuntimeError("call budget used")
+    calls += 1
+    time.sleep(0.6)      # free plan allows about 2 a second
+    r = requests.get(BASE + path, params=params or {},
+                     headers={"x-api-key": os.environ["FD_ODDS_KEY"]}, timeout=30)
+    r.raise_for_status()
+    return r.json()
+
+
+def items(js):
+    """Pull the list out of a response whatever it is wrapped in."""
+    if isinstance(js, list):
+        return js
+    if isinstance(js, dict):
+        for k in ("data", "props", "markets", "events", "items", "results"):
+            v = js.get(k)
+            if isinstance(v, list):
+                return v
+            if isinstance(v, dict):
+                inner = items(v)
+                if inner:
+                    return inner
+    return []
+
+
+def team(ev, side):
+    t = ev.get(side) or (ev.get("event") or {}).get(side) or {}
+    return t.get("abbreviation") or t.get("abbr") or t.get("name") if isinstance(t, dict) else t
+
+
+def events(league):
+    now = datetime.now(timezone.utc)
+    js = get("/v1/events", {
+        "league": league, "status": "scheduled", "limit": 100,
+        "from": now.isoformat(timespec="seconds").replace("+00:00", "Z"),
+        "to": (now + timedelta(hours=WINDOW[league])).isoformat(timespec="seconds").replace("+00:00", "Z"),
+    })
+    return js, items(js)
+
+
+def rows_from_props(js, league, ev, pulled):
+    out = []
+    game = f"{team(ev, 'away')} @ {team(ev, 'home')}"
+    for p in items(js):
+        if not isinstance(p, dict) or p.get("combo"):
+            continue
+        player = p.get("player")
+        name = player.get("name") if isinstance(player, dict) else player
+        sels = p.get("selections") or []
+        sides = {s.get("side") for s in sels}
+        for s in sels:
+            line = s.get("line")
+            dec = s.get("decimal")
+            if line is None or dec is None:
+                continue
+            ladder = s.get("side") == "over" and "under" not in sides
+            out.append({
+                "pulled_at": pulled, "league": league,
+                "event_id": ev.get("id"), "game": game,
+                "starts_at": ev.get("startsAt") or ev.get("starts_at"),
+                "player": name, "team": (player or {}).get("team") if isinstance(player, dict) else None,
+                "market": p.get("market"), "period": p.get("period"),
+                "side": s.get("side"), "line": line,
+                # FanDuel shows 19.5 over as "20+"
+                "rung": math.ceil(line) if s.get("side") == "over" else None,
+                "decimal": dec, "american": s.get("american"),
+                "implied": s.get("implied") or s.get("impliedProbability") or round(1 / dec, 4),
+                "main": bool(p.get("main") or s.get("main")) and not ladder,
+                "changed_at": s.get("changedAt"),
+            })
+    return out
+
+
+def main():
+    if not os.environ.get("FD_ODDS_KEY"):
+        print("odds skipped: FD_ODDS_KEY secret not set")
+        return
+    pulled = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    rows, debug = [], {}
+    for league in ("nba", "nfl"):
+        try:
+            raw, evs = events(league)
+            debug.setdefault(f"{league}_events", raw)
+            print(f"{league}: {len(evs)} games")
+            for ev in evs:
+                eid = ev.get("id")
+                if not eid:
+                    continue
+                js = get(f"/v1/events/{eid}/props")
+                debug.setdefault(f"{league}_props_sample", js)
+                rows += rows_from_props(js, league, ev, pulled)
+        except Exception as exc:
+            print(f"{league} odds stopped: {exc!r}")
+    DATA.mkdir(exist_ok=True)
+    (DATA / "fd_debug.json").write_text(json.dumps(debug, indent=1)[:400_000])
+    if rows:
+        df = pd.DataFrame(rows)
+        df.to_csv(DATA / "fd_props.csv", index=False)
+        print(f"saved {len(df)} prop prices, {calls} calls used")
+    else:
+        print(f"no prop rows, {calls} calls used; see data/fd_debug.json")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as exc:
+        print(f"odds failed: {exc!r}")
+    sys.exit(0)

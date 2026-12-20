@@ -115,7 +115,7 @@ Duncan Robinson,F,DET,BOS,,PRA,10+,22,1.0,19.2
 Giannis Antetokounmpo,F,MIA,SAC,,PRA,30+,22,1.0,46.5
 Giannis Antetokounmpo,F,MIA,SAC,,PR,25+,22,1.0,40.8
 Giannis Antetokounmpo,F,MIA,SAC,,RA,10+,22,1.0,19.3
-Jakob Poeltl,C,TOR,HOU,Questionable,PRA,10+,21,1.0,21.8
+Jakob Poeltl,C,TOR,HOU,Out,PRA,10+,21,1.0,21.8
 Keyonte George,G,UTAH,CLE,,AST,2+,21,1.0,6.9
 Keyonte George,G,UTAH,CLE,,PRA,15+,21,1.0,31.0
 Keyonte George,G,UTAH,CLE,,PA,10+,21,1.0,27.6
@@ -230,8 +230,8 @@ Isaiah Joe,G,DET,BOS,,PTS,5+,13,0.8,15.7
 Isaiah Joe,G,DET,BOS,,THREES,1+,13,0.9,3.3
 Isaiah Joe,G,DET,BOS,,PRA,10+,13,0.8,21.7
 Ja'Kobe Walter,G,TOR,HOU,,REB,2+,13,0.9,4.1
-Jakob Poeltl,C,TOR,HOU,Questionable,PTS,5+,13,0.95,12.8
-Jakob Poeltl,C,TOR,HOU,Questionable,PR,10+,13,0.95,20.8
+Jakob Poeltl,C,TOR,HOU,Out,PTS,5+,13,0.95,12.8
+Jakob Poeltl,C,TOR,HOU,Out,PR,10+,13,0.95,20.8
 Julius Randle,F,BKN,WSH,,RA,5+,13,0.95,10.9
 Michael Porter Jr.,F,NO,SA,,PTS,10+,13,0.95,20.0
 Michael Porter Jr.,F,NO,SA,,PRA,15+,13,0.95,28.8
@@ -276,7 +276,7 @@ Alperen Sengun,C,HOU,TOR,,PA,20+,11,0.95,31.1
 Alperen Sengun,C,HOU,TOR,,RA,10+,11,0.9,16.5
 Brandin Podziemski,G,GS,MIL,,THREES,1+,11,0.9,3.0
 Darius Garland,G,LAC,IND,,RA,5+,11,0.95,9.1
-Jamison Battle,F,TOR,HOU,Questionable,REB,2+,11,0.75,4.7
+Jamison Battle,F,TOR,HOU,,REB,2+,11,0.75,4.7
 Julius Randle,F,BKN,WSH,,REB,5+,11,0.7,7.1
 Jusuf Nurkic,C,UTAH,CLE,,AST,2+,11,0.9,6.7
 Kel'el Ware,C,MIL,GS,,PRA,15+,11,0.8,26.9

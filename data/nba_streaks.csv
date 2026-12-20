@@ -17,7 +17,7 @@ Darius Garland,G,LAC,IND,,PRA,15+,55,1.0,28.7
 Jaren Jackson Jr.,F,UTAH,CLE,,PTS,5+,55,1.0,18.9
 Jaren Jackson Jr.,F,UTAH,CLE,,PRA,10+,55,1.0,26.2
 Evan Mobley,C,CLE,UTAH,,RA,5+,53,1.0,12.1
-Jabari Smith Jr.,F,HOU,TOR,,PTS,5+,53,1.0,16.3
+Jabari Smith Jr.,F,HOU,TOR,Questionable,PTS,5+,53,1.0,16.3
 Devin Vassell,G,SA,NO,,PRA,10+,52,1.0,19.8
 Darius Garland,G,LAC,IND,,THREES,1+,51,1.0,2.7
 Jusuf Nurkic,C,UTAH,CLE,,PRA,10+,51,1.0,25.5
@@ -195,9 +195,9 @@ Domantas Sabonis,F,SAC,MIA,,REB,7+,15,0.95,12.8
 Domantas Sabonis,F,SAC,MIA,,PRA,10+,15,0.95,30.9
 Domantas Sabonis,F,SAC,MIA,,PR,10+,15,0.95,27.1
 Immanuel Quickley,G,TOR,HOU,,PRA,20+,15,0.95,29.7
-Jabari Smith Jr.,F,HOU,TOR,,PRA,15+,15,0.95,23.4
-Jabari Smith Jr.,F,HOU,TOR,,PR,15+,15,0.95,21.5
-Jabari Smith Jr.,F,HOU,TOR,,PA,10+,15,0.95,16.8
+Jabari Smith Jr.,F,HOU,TOR,Questionable,PRA,15+,15,0.95,23.4
+Jabari Smith Jr.,F,HOU,TOR,Questionable,PR,15+,15,0.95,21.5
+Jabari Smith Jr.,F,HOU,TOR,Questionable,PA,10+,15,0.95,16.8
 Kyshawn George,F,WSH,BKN,,REB,2+,15,0.95,5.3
 RJ Barrett,F,TOR,HOU,,RA,5+,15,0.95,10.6
 Trey Murphy III,F,BKN,WSH,,REB,2+,15,0.95,4.9

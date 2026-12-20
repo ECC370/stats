@@ -26,7 +26,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,ATL,MIN,Michael Penix Jr.,24.0,100.0,,Y
 2026,13,2026-12-06,ATL,DET,Andy Dalton,40.0,95.0,,Y
 2026,14,2026-12-13,ATL,CLE,Andy Dalton,42.0,100.0,,Y
-2026,15,2026-12-20,ATL,WAS,Andy Dalton,,,,"listed, check news"
+2026,15,2026-12-20,ATL,WAS,Andy Dalton,39.0,100.0,,Y
 2026,1,2026-09-13,BAL,IND,Lamar Jackson,26.0,100.0,,Y
 2026,2,2026-09-20,BAL,NO,Lamar Jackson,33.0,100.0,,Y
 2026,3,2026-09-27,BAL,DAL,Lamar Jackson,20.0,100.0,,Y
@@ -40,7 +40,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,11,2026-11-22,BAL,CAR,Jacoby Brissett,39.0,100.0,,Y
 2026,12,2026-11-29,BAL,HOU,Jacoby Brissett,27.0,100.0,,Y
 2026,14,2026-12-13,BAL,TB,Jacoby Brissett,29.0,97.0,,Y
-2026,15,2026-12-20,BAL,PIT,Jacoby Brissett,,,,"listed, check news"
+2026,15,2026-12-20,BAL,PIT,Jacoby Brissett,40.0,100.0,,Y
 2026,1,2026-09-13,BUF,HOU,Josh Allen,31.0,100.0,,Y
 2026,2,2026-09-17,BUF,DET,Josh Allen,33.0,100.0,,Y
 2026,3,2026-09-27,BUF,LAC,Josh Allen,30.0,100.0,,Y
@@ -68,7 +68,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-30,CAR,TB,Bryce Young,31.0,100.0,,Y
 2026,13,2026-12-06,CAR,MIN,Bryce Young,41.0,100.0,,Y
 2026,14,2026-12-13,CAR,NO,Bryce Young,32.0,100.0,,Y
-2026,15,2026-12-20,CAR,CIN,Bryce Young,,,,"listed, check news"
+2026,15,2026-12-20,CAR,CIN,Bryce Young,31.0,94.0,,Y
 2026,1,2026-09-13,CHI,CAR,Caleb Williams,31.0,100.0,,Y
 2026,2,2026-09-20,CHI,MIN,Caleb Williams,29.0,76.0,,Y
 2026,3,2026-09-28,CHI,PHI,Case Keenum,34.0,100.0,,Y
@@ -96,7 +96,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,CIN,NO,Joe Burrow,21.0,100.0,,Y
 2026,13,2026-12-06,CIN,CLE,Joe Burrow,51.0,98.0,,Y
 2026,14,2026-12-13,CIN,KC,Joe Burrow,33.0,100.0,,Y
-2026,15,2026-12-20,CIN,CAR,Joe Burrow,,,,"listed, check news"
+2026,15,2026-12-20,CIN,CAR,Joe Burrow,38.0,93.0,,Y
 2026,1,2026-09-13,CLE,JAX,Deshaun Watson,27.0,100.0,,Y
 2026,2,2026-09-20,CLE,TB,Deshaun Watson,32.0,100.0,,Y
 2026,3,2026-09-27,CLE,CAR,Deshaun Watson,32.0,97.0,,Y
@@ -110,7 +110,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,CLE,LV,Deshaun Watson,39.0,98.0,,Y
 2026,13,2026-12-06,CLE,CIN,Shedeur Sanders,23.0,100.0,,Y
 2026,14,2026-12-13,CLE,ATL,Shedeur Sanders,34.0,100.0,,Y
-2026,15,2026-12-20,CLE,NYG,Shedeur Sanders,,,,"listed, check news"
+2026,15,2026-12-20,CLE,NYG,Shedeur Sanders,27.0,100.0,,Y
 2026,1,2026-09-13,DAL,NYG,Dak Prescott,34.0,100.0,,Y
 2026,2,2026-09-20,DAL,WAS,Dak Prescott,33.0,100.0,,Y
 2026,3,2026-09-27,DAL,BAL,Dak Prescott,41.0,100.0,,Y
@@ -166,6 +166,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-25,GB,LA,Jordan Love,30.0,100.0,,Y
 2026,13,2026-12-06,GB,NO,Jordan Love,33.0,100.0,,Y
 2026,14,2026-12-13,GB,BUF,Jordan Love,35.0,100.0,,Y
+2026,15,2026-12-20,GB,MIA,Jordan Love,33.0,97.0,,Y
 2026,1,2026-09-13,HOU,BUF,C.J. Stroud,41.0,100.0,,Y
 2026,2,2026-09-20,HOU,CIN,C.J. Stroud,57.0,98.0,,Y
 2026,3,2026-09-27,HOU,IND,C.J. Stroud,30.0,100.0,,Y
@@ -179,7 +180,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,HOU,BAL,C.J. Stroud,49.0,100.0,,Y
 2026,13,2026-12-06,HOU,PIT,C.J. Stroud,40.0,100.0,,Y
 2026,14,2026-12-13,HOU,WAS,C.J. Stroud,51.0,98.0,,Y
-2026,15,2026-12-20,HOU,JAX,C.J. Stroud,,,,"listed, check news"
+2026,15,2026-12-20,HOU,JAX,C.J. Stroud,46.0,100.0,,Y
 2026,1,2026-09-13,IND,BAL,Daniel Jones,33.0,100.0,,Y
 2026,2,2026-09-20,IND,KC,Daniel Jones,31.0,100.0,,Y
 2026,3,2026-09-27,IND,HOU,Daniel Jones,40.0,100.0,,Y
@@ -193,7 +194,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,11,2026-11-19,IND,HOU,Daniel Jones,29.0,94.0,,Y
 2026,12,2026-11-29,IND,NYG,Anthony Richardson,25.0,100.0,,Y
 2026,14,2026-12-13,IND,PHI,Anthony Richardson,33.0,100.0,,Y
-2026,15,2026-12-20,IND,TEN,Anthony Richardson,,,,"listed, check news"
+2026,15,2026-12-20,IND,TEN,Anthony Richardson,34.0,100.0,,Y
 2026,1,2026-09-13,JAX,CLE,Trevor Lawrence,24.0,100.0,,Y
 2026,2,2026-09-20,JAX,DEN,Trevor Lawrence,31.0,100.0,,Y
 2026,3,2026-09-27,JAX,NE,Trevor Lawrence,29.0,100.0,,Y
@@ -207,7 +208,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,JAX,TEN,Trevor Lawrence,32.0,100.0,,Y
 2026,13,2026-12-06,JAX,CHI,Trevor Lawrence,40.0,100.0,,Y
 2026,14,2026-12-14,JAX,PIT,Trevor Lawrence,28.0,100.0,,Y
-2026,15,2026-12-20,JAX,HOU,Trevor Lawrence,,,,"listed, check news"
+2026,15,2026-12-20,JAX,HOU,Quinn Ewers,24.0,100.0,,Y
 2026,1,2026-09-14,KC,DEN,Patrick Mahomes,29.0,100.0,,Y
 2026,2,2026-09-20,KC,IND,Patrick Mahomes,49.0,100.0,,Y
 2026,3,2026-09-27,KC,MIA,Patrick Mahomes,24.0,100.0,,Y
@@ -277,6 +278,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,MIA,NYJ,Kyle McCord,45.0,100.0,,Y
 2026,13,2026-12-06,MIA,DEN,Kyle McCord,29.0,100.0,,Y
 2026,14,2026-12-13,MIA,CHI,Kyle McCord,44.0,100.0,,Y
+2026,15,2026-12-20,MIA,GB,Malik Willis,19.0,100.0,,Y
 2026,1,2026-09-13,MIN,GB,Carson Wentz,22.0,81.0,,Y
 2026,2,2026-09-20,MIN,CHI,Carson Wentz,23.0,100.0,,Y
 2026,3,2026-09-27,MIN,TB,Kyler Murray,32.0,100.0,,Y
@@ -290,7 +292,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,MIN,ATL,Kirk Cousins,30.0,100.0,,Y
 2026,13,2026-12-06,MIN,CAR,Kirk Cousins,43.0,100.0,,Y
 2026,14,2026-12-10,MIN,NE,Kirk Cousins,40.0,100.0,,Y
-2026,15,2026-12-20,MIN,DET,Kirk Cousins,,,,"listed, check news"
+2026,15,2026-12-20,MIN,DET,Carson Wentz,,,,"listed, check news"
 2026,1,2026-09-09,NE,SEA,Drake Maye,36.0,100.0,,Y
 2026,2,2026-09-20,NE,PIT,Drake Maye,25.0,100.0,,Y
 2026,3,2026-09-27,NE,JAX,Drake Maye,28.0,82.0,,Y
@@ -318,7 +320,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,NO,CIN,Tyler Shough,40.0,98.0,,Y
 2026,13,2026-12-06,NO,GB,Spencer Rattler,28.0,100.0,,Y
 2026,14,2026-12-13,NO,CAR,Spencer Rattler,38.0,100.0,,Y
-2026,15,2026-12-20,NO,TB,Spencer Rattler,,,,"listed, check news"
+2026,15,2026-12-20,NO,TB,Spencer Rattler,39.0,100.0,,Y
 2026,1,2026-09-13,NYG,DAL,Jaxson Dart,31.0,100.0,,Y
 2026,2,2026-09-21,NYG,LA,Jameis Winston,29.0,85.0,,Y
 2026,3,2026-09-27,NYG,TEN,Jameis Winston,25.0,100.0,,Y
@@ -332,7 +334,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,NYG,IND,J.J. McCarthy,25.0,96.0,,Y
 2026,13,2026-12-06,NYG,SF,J.J. McCarthy,35.0,100.0,,Y
 2026,14,2026-12-13,NYG,SEA,J.J. McCarthy,35.0,97.0,,Y
-2026,15,2026-12-20,NYG,CLE,J.J. McCarthy,,,,"listed, check news"
+2026,15,2026-12-20,NYG,CLE,J.J. McCarthy,19.0,100.0,,Y
 2026,1,2026-09-13,NYJ,TEN,Geno Smith,24.0,100.0,,Y
 2026,2,2026-09-20,NYJ,GB,Geno Smith,44.0,100.0,,Y
 2026,3,2026-09-27,NYJ,DET,Geno Smith,42.0,100.0,,Y
@@ -374,7 +376,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-27,PIT,DEN,Mason Rudolph,16.0,100.0,,Y
 2026,13,2026-12-06,PIT,HOU,Mason Rudolph,29.0,100.0,,Y
 2026,14,2026-12-14,PIT,JAX,Mason Rudolph,32.0,100.0,,Y
-2026,15,2026-12-20,PIT,BAL,Mason Rudolph,,,,"listed, check news"
+2026,15,2026-12-20,PIT,BAL,Mason Rudolph,44.0,100.0,,Y
 2026,1,2026-09-09,SEA,NE,Drew Lock,23.0,88.0,,Y
 2026,2,2026-09-20,SEA,ARI,Drew Lock,27.0,100.0,,Y
 2026,3,2026-09-27,SEA,WAS,Sam Darnold,45.0,98.0,,Y
@@ -416,7 +418,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-30,TB,CAR,Baker Mayfield,52.0,100.0,,Y
 2026,13,2026-12-06,TB,LAC,Baker Mayfield,27.0,96.0,,Y
 2026,14,2026-12-13,TB,BAL,Baker Mayfield,52.0,100.0,,Y
-2026,15,2026-12-20,TB,NO,Baker Mayfield,,,,"listed, check news"
+2026,15,2026-12-20,TB,NO,Baker Mayfield,35.0,100.0,,Y
 2026,1,2026-09-13,TEN,NYJ,Cam Ward,35.0,100.0,,Y
 2026,2,2026-09-20,TEN,PHI,Cam Ward,22.0,100.0,,Y
 2026,3,2026-09-27,TEN,NYG,Cam Ward,36.0,100.0,,Y
@@ -430,7 +432,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,TEN,JAX,Cam Ward,38.0,97.0,,Y
 2026,13,2026-12-06,TEN,WAS,Cam Ward,26.0,100.0,,Y
 2026,14,2026-12-13,TEN,DET,Cam Ward,44.0,100.0,,Y
-2026,15,2026-12-20,TEN,IND,Cam Ward,,,,"listed, check news"
+2026,15,2026-12-20,TEN,IND,Cam Ward,41.0,100.0,,Y
 2026,1,2026-09-13,WAS,PHI,Jayden Daniels,35.0,100.0,,Y
 2026,2,2026-09-20,WAS,DAL,Jayden Daniels,17.0,49.0,Y,Y
 2026,3,2026-09-27,WAS,SEA,Marcus Mariota,33.0,100.0,,Y
@@ -444,4 +446,4 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,WAS,ARI,Jayden Daniels,31.0,100.0,,Y
 2026,13,2026-12-06,WAS,TEN,Marcus Mariota,26.0,84.0,,Y
 2026,14,2026-12-13,WAS,HOU,Jayden Daniels,20.0,100.0,,Y
-2026,15,2026-12-20,WAS,ATL,Jayden Daniels,,,,"listed, check news"
+2026,15,2026-12-20,WAS,ATL,Jayden Daniels,24.0,92.0,,Y

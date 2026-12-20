@@ -13,22 +13,6 @@ CIN,DT,B.J. Hill,DNP,,Did Not Participate In Practice
 CIN,DT,Dexter Lawrence,DNP,,Did Not Participate In Practice
 CIN,DT,Jonathan Allen,Limited,,Limited Participation in Practice
 CIN,QB,Joe Burrow,Limited,,Limited Participation in Practice
-GB,CB,Brandon Cisse,Out,Ankle,Did Not Participate In Practice
-GB,DT,Karl Brooks,Out,Knee,Did Not Participate In Practice
-GB,DT,Warren Brinson,Out,Groin,Limited Participation in Practice
-GB,LB,Collin Oliver,Out,Calf,Full Participation in Practice
-GB,CB,Kamal Hadden,Questionable,Hamstring,Limited Participation in Practice
-GB,G,Aaron Banks,Questionable,Elbow,Limited Participation in Practice
-GB,WR,Skyy Moore,Questionable,Rib,Limited Participation in Practice
-GB,LB,Lukas Van Ness,Limited,,Limited Participation in Practice
-GB,LB,Micah Parsons,Limited,,Limited Participation in Practice
-GB,RB,Josh Jacobs,Limited,,Limited Participation in Practice
-MIA,S,Dante Trader Jr.,Doubtful,Groin,Did Not Participate In Practice
-MIA,LB,Trey Moore,Questionable,Ankle,Limited Participation in Practice
-MIA,QB,Malik Willis,Questionable,Groin,Limited Participation in Practice
-MIA,RB,Ollie Gordon II,Questionable,Ankle,Limited Participation in Practice
-MIA,S,Zayne Anderson,Questionable,Neck,Full Participation in Practice
-MIA,LB,Jordyn Brooks,DNP,,Did Not Participate In Practice
 HOU,G,Ed Ingram,Out,Ankle,Did Not Participate In Practice
 HOU,TE,Marlin Klein,Out,Concussion,Did Not Participate In Practice
 HOU,DE,Logan Hall,Questionable,Knee,Limited Participation in Practice
@@ -168,12 +152,28 @@ CHI,TE,Colston Loveland,Out,Knee,Did Not Participate In Practice
 CHI,DE,Austin Booker,Questionable,Oblique,Limited Participation in Practice
 CHI,S,Coby Bryant,Questionable,Knee,Limited Participation in Practice
 CHI,TE,Hayden Large,Questionable,Abdomen,Full Participation in Practice
+GB,CB,Brandon Cisse,Out,Ankle,Did Not Participate In Practice
+GB,DT,Karl Brooks,Out,Knee,Did Not Participate In Practice
+GB,DT,Warren Brinson,Out,Groin,Limited Participation in Practice
+GB,LB,Collin Oliver,Out,Calf,Full Participation in Practice
+GB,CB,Kamal Hadden,Questionable,Hamstring,Limited Participation in Practice
+GB,G,Aaron Banks,Questionable,Elbow,Limited Participation in Practice
+GB,WR,Skyy Moore,Questionable,Rib,Limited Participation in Practice
+GB,LB,Lukas Van Ness,Limited,,Limited Participation in Practice
+GB,LB,Micah Parsons,Limited,,Limited Participation in Practice
+GB,RB,Josh Jacobs,Limited,,Limited Participation in Practice
 LAC,LB,Daiyan Henley,Out,Knee,Did Not Participate In Practice
 LAC,RB,Kimani Vidal,Out,Knee,Did Not Participate In Practice
 LAC,S,Derwin James,Questionable,Hamstring,Limited Participation in Practice
 LAC,T,Travis Burke,Questionable,Shoulder,Full Participation in Practice
 LAC,WR,Tre Harris,Questionable,Back,Did Not Participate In Practice
 LAC,TE,David Njoku,Limited,,Limited Participation in Practice
+MIA,S,Dante Trader Jr.,Doubtful,Groin,Did Not Participate In Practice
+MIA,LB,Trey Moore,Questionable,Ankle,Limited Participation in Practice
+MIA,QB,Malik Willis,Questionable,Groin,Limited Participation in Practice
+MIA,RB,Ollie Gordon II,Questionable,Ankle,Limited Participation in Practice
+MIA,S,Zayne Anderson,Questionable,Neck,Full Participation in Practice
+MIA,LB,Jordyn Brooks,DNP,,Did Not Participate In Practice
 PHI,CB,Kelee Ringo,Out,Hamstring,Did Not Participate In Practice
 PHI,CB,Riq Woolen,Out,Quadricep,Did Not Participate In Practice
 PHI,TE,Dallas Goedert,Out,Shoulder,Limited Participation in Practice

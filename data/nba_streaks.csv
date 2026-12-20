@@ -106,10 +106,10 @@ Michael Porter Jr.,F,NO,SA,,REB,2+,23,1.0,7.0
 Paul George,F,BOS,DET,,PR,10+,23,1.0,23.6
 Peyton Watson,G,CLE,UTAH,,REB,2+,23,1.0,4.4
 Zion Williamson,F,NO,SA,,REB,3+,23,1.0,6.0
-Anthony Davis,F,WSH,BKN,Questionable,PTS,10+,22,1.0,25.0
-Anthony Davis,F,WSH,BKN,Questionable,PRA,25+,22,1.0,38.9
-Anthony Davis,F,WSH,BKN,Questionable,PR,20+,22,1.0,36.3
-Anthony Davis,F,WSH,BKN,Questionable,PA,10+,22,1.0,27.6
+Anthony Davis,F,WSH,BKN,,PTS,10+,22,1.0,25.0
+Anthony Davis,F,WSH,BKN,,PRA,25+,22,1.0,38.9
+Anthony Davis,F,WSH,BKN,,PR,20+,22,1.0,36.3
+Anthony Davis,F,WSH,BKN,,PA,10+,22,1.0,27.6
 Davion Mitchell,G,MIA,SAC,,RA,5+,22,1.0,12.1
 Duncan Robinson,F,DET,BOS,,PRA,10+,22,1.0,19.2
 Giannis Antetokounmpo,F,MIA,SAC,,PRA,30+,22,1.0,46.5
@@ -359,8 +359,8 @@ Zion Williamson,F,NO,SA,,RA,5+,9,0.95,10.2
 Ace Bailey,G,UTAH,CLE,,STL,1+,8,0.75,1.5
 Alex Caruso,G,OKC,ATL,Out,REB,2+,8,0.9,3.5
 Andrew Nembhard,G,IND,LAC,,AST,4+,8,0.95,7.6
-Anthony Davis,F,WSH,BKN,Questionable,RA,10+,8,0.85,17.4
-Anthony Davis,F,WSH,BKN,Questionable,DBL_DBL,1+,8,0.75,1.0
+Anthony Davis,F,WSH,BKN,,RA,10+,8,0.85,17.4
+Anthony Davis,F,WSH,BKN,,DBL_DBL,1+,8,0.75,1.0
 Cam Spencer,G,MEM,PHX,,PTS,10+,8,0.8,19.0
 Cam Spencer,G,MEM,PHX,,PA,15+,8,0.85,25.6
 Collin Gillespie,G,PHX,MEM,Out,THREES,1+,8,0.9,2.6

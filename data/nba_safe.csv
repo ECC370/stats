@@ -334,7 +334,7 @@ ALL|ALL|Safest|A to C|116,C,Giannis Antetokounmpo,MIA vs SAC,Over 8.5 rebounds,R
 ALL|ALL|Safest|A to C|117,C,Michael Porter Jr.,NO vs SA,Over 12.5 points,PTS,20.0,10 of 10,17 of 20,Tough (5th),1.27,"tough matchup; big spread, game script risk",Defense 5 of 30,0.845,0.35,Michael Porter Jr.,13,Safest,SA at NO|ALL|Safest|A to C|11
 ALL|ALL|Safest|A to C|118,C,Dyson Daniels,ATL vs OKC,Over 5.5 rebounds,REB,9.6,9 of 10,19 of 20,Tough (2nd),1.27,tough matchup; B2B 3in4,Defense 20 of 30,0.845,0.37,Dyson Daniels,6,Safest,OKC at ATL|ALL|Safest|A to C|11
 ALL|ALL|Safest|A to C|119,C,Dyson Daniels,ATL vs OKC,Over 9.5 reb+ast,RA,15.9,9 of 10,19 of 20,Tough (2nd),1.27,tough matchup; B2B 3in4,Defense 20 of 30,0.845,0.37,Dyson Daniels,10,Safest,OKC at ATL|ALL|Safest|A to C|12
-ALL|ALL|Safest|A to C|120,C,Dillon Brooks,PHX at MEM,Over 1.5 rebounds,REB,3.2,9 of 10,19 of 20,Mid (13th),1.27,questionable; role down,Defense 6 of 30,0.845,0.38,Dillon Brooks,2,Safest,
+ALL|ALL|Safest|A to C|120,C,Nickeil Alexander-Walker,ATL vs OKC,Over 14.5 pts+ast,PA,24.6,9 of 10,19 of 20,Tough (5th),1.27,tough matchup; B2B 3in4,Defense 20 of 30,0.845,0.39,Nickeil Alexander-Walker,15,Safest,
 ,C,Michael Porter Jr.,NO vs SA,Over 14.5 pts+ast,PA,21.9,9 of 10,17 of 20,Mid (10th),1.34,"big spread, game script risk",Defense 5 of 30,0.835,0.32,Michael Porter Jr.,15,Safest,SA at NO|ALL|Safest|A to C|12
 ,C,Lauri Markkanen,UTAH at CLE,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 28 of 30,0.835,0.34,Lauri Markkanen,4,Safest,UTAH at CLE|ALL|Safest|A to C|11
 ,C,Jaxson Hayes,UTAH at CLE,Over 4.5 reb+ast,RA,7.7,9 of 10,17 of 20,Mid (20th),1.34,role down,Defense 28 of 30,0.835,0.35,Jaxson Hayes,5,Safest,UTAH at CLE|ALL|Safest|A to C|12
@@ -539,11 +539,10 @@ ALL|REB|Safest|A to C|21,C,James Harden,CLE vs UTAH,Over 2.5 rebounds,REB,4.7,9 
 ALL|REB|Safest|A to C|22,C,Brandon Ingram,LAC vs IND,Over 2.5 rebounds,REB,4.8,10 of 10,18 of 20,Mid (19th),1.24,questionable; role down,Defense 10 of 30,0.87,0.38,Brandon Ingram,3,Safest,IND at LAC|REB|Safest|A to C|3
 ALL|REB|Safest|A to C|23,C,Giannis Antetokounmpo,MIA vs SAC,Over 8.5 rebounds,REB,13.4,9 of 10,19 of 20,Tough (7th),1.27,"tough matchup; big spread, game script risk",Defense 26 of 30,0.845,0.33,Giannis Antetokounmpo,9,Safest,SAC at MIA|REB|Safest|A to C|1
 ALL|REB|Safest|A to C|24,C,Dyson Daniels,ATL vs OKC,Over 5.5 rebounds,REB,9.6,9 of 10,19 of 20,Tough (2nd),1.27,tough matchup; B2B 3in4,Defense 20 of 30,0.845,0.37,Dyson Daniels,6,Safest,OKC at ATL|REB|Safest|A to C|2
-ALL|REB|Safest|A to C|25,C,Dillon Brooks,PHX at MEM,Over 1.5 rebounds,REB,3.2,9 of 10,19 of 20,Mid (13th),1.27,questionable; role down,Defense 6 of 30,0.845,0.38,Dillon Brooks,2,Safest,PHX at MEM|REB|Safest|A to C|4
-ALL|REB|Safest|A to C|26,C,Anthony Davis,WSH at BKN,Over 7.5 rebounds,REB,11.6,9 of 10,17 of 20,Tough (4th),1.34,tough matchup,Defense 16 of 30,0.835,0.31,Anthony Davis,8,Safest,WSH at BKN|REB|Safest|A to C|3
-ALL|REB|Safest|A to C|27,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Safest,WSH at BKN|REB|Safest|A to C|4
-ALL|REB|Safest|A to C|28,C,Lauri Markkanen,UTAH at CLE,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 28 of 30,0.835,0.34,Lauri Markkanen,4,Safest,UTAH at CLE|REB|Safest|A to C|4
-ALL|REB|Safest|A to C|29,C,Dylan Harper,SA at NO,Over 2.5 rebounds,REB,4.7,9 of 10,18 of 20,Tough (7th),1.31,"tough matchup; big spread, game script risk",Defense 23 of 30,0.82,0.36,Dylan Harper,3,Safest,SA at NO|REB|Safest|A to C|5
+ALL|REB|Safest|A to C|25,C,Anthony Davis,WSH at BKN,Over 7.5 rebounds,REB,11.6,9 of 10,17 of 20,Tough (4th),1.34,tough matchup,Defense 16 of 30,0.835,0.31,Anthony Davis,8,Safest,WSH at BKN|REB|Safest|A to C|3
+ALL|REB|Safest|A to C|26,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Safest,WSH at BKN|REB|Safest|A to C|4
+ALL|REB|Safest|A to C|27,C,Lauri Markkanen,UTAH at CLE,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 28 of 30,0.835,0.34,Lauri Markkanen,4,Safest,UTAH at CLE|REB|Safest|A to C|4
+ALL|REB|Safest|A to C|28,C,Dylan Harper,SA at NO,Over 2.5 rebounds,REB,4.7,9 of 10,18 of 20,Tough (7th),1.31,"tough matchup; big spread, game script risk",Defense 23 of 30,0.82,0.36,Dylan Harper,3,Safest,SA at NO|REB|Safest|A to C|5
 ALL|STL|Safest|A to C|1,C,Derrick White,BOS vs DET,Over 0.5 steals,STL,1.1,10 of 10,17 of 20,Mid (20th),1.27,,Defense 4 of 30,0.925,0.09,Derrick White,1,Safest,DET at BOS|STL|Safest|A to C|1
 ALL|STL|Safest|A to C|2,C,Day'Ron Sharpe,BKN vs WSH,Over 0.5 steals,STL,1.4,9 of 10,17 of 20,Soft (28th),1.34,,Defense 24 of 30,0.925,0.31,Day'Ron Sharpe,1,Safest,WSH at BKN|STL|Safest|A to C|1
 ALL|STL|Safest|A to C|3,C,De'Anthony Melton,GS at MIL,Over 0.5 steals,STL,1.6,10 of 10,17 of 20,Mid (20th),1.27,questionable,Defense 30 of 30,0.885,0.38,De'Anthony Melton,1,Safest,GS at MIL|STL|Safest|A to C|1
@@ -677,7 +676,7 @@ ALL|ALL|Safest|All|116,C,Giannis Antetokounmpo,MIA vs SAC,Over 8.5 rebounds,REB,
 ALL|ALL|Safest|All|117,C,Michael Porter Jr.,NO vs SA,Over 12.5 points,PTS,20.0,10 of 10,17 of 20,Tough (5th),1.27,"tough matchup; big spread, game script risk",Defense 5 of 30,0.845,0.35,Michael Porter Jr.,13,Safest,SA at NO|ALL|Safest|All|11
 ALL|ALL|Safest|All|118,C,Dyson Daniels,ATL vs OKC,Over 5.5 rebounds,REB,9.6,9 of 10,19 of 20,Tough (2nd),1.27,tough matchup; B2B 3in4,Defense 20 of 30,0.845,0.37,Dyson Daniels,6,Safest,OKC at ATL|ALL|Safest|All|11
 ALL|ALL|Safest|All|119,C,Dyson Daniels,ATL vs OKC,Over 9.5 reb+ast,RA,15.9,9 of 10,19 of 20,Tough (2nd),1.27,tough matchup; B2B 3in4,Defense 20 of 30,0.845,0.37,Dyson Daniels,10,Safest,OKC at ATL|ALL|Safest|All|12
-ALL|ALL|Safest|All|120,C,Dillon Brooks,PHX at MEM,Over 1.5 rebounds,REB,3.2,9 of 10,19 of 20,Mid (13th),1.27,questionable; role down,Defense 6 of 30,0.845,0.38,Dillon Brooks,2,Safest,
+ALL|ALL|Safest|All|120,C,Nickeil Alexander-Walker,ATL vs OKC,Over 14.5 pts+ast,PA,24.6,9 of 10,19 of 20,Tough (5th),1.27,tough matchup; B2B 3in4,Defense 20 of 30,0.845,0.39,Nickeil Alexander-Walker,15,Safest,
 ,C,Michael Porter Jr.,NO vs SA,Over 14.5 pts+ast,PA,21.9,9 of 10,17 of 20,Mid (10th),1.34,"big spread, game script risk",Defense 5 of 30,0.835,0.32,Michael Porter Jr.,15,Safest,SA at NO|ALL|Safest|All|12
 ,C,Lauri Markkanen,UTAH at CLE,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 28 of 30,0.835,0.34,Lauri Markkanen,4,Safest,UTAH at CLE|ALL|Safest|All|11
 ,C,Jaxson Hayes,UTAH at CLE,Over 4.5 reb+ast,RA,7.7,9 of 10,17 of 20,Mid (20th),1.34,role down,Defense 28 of 30,0.835,0.35,Jaxson Hayes,5,Safest,UTAH at CLE|ALL|Safest|All|12
@@ -882,11 +881,10 @@ ALL|REB|Safest|All|21,C,James Harden,CLE vs UTAH,Over 2.5 rebounds,REB,4.7,9 of 
 ALL|REB|Safest|All|22,C,Brandon Ingram,LAC vs IND,Over 2.5 rebounds,REB,4.8,10 of 10,18 of 20,Mid (19th),1.24,questionable; role down,Defense 10 of 30,0.87,0.38,Brandon Ingram,3,Safest,IND at LAC|REB|Safest|All|3
 ALL|REB|Safest|All|23,C,Giannis Antetokounmpo,MIA vs SAC,Over 8.5 rebounds,REB,13.4,9 of 10,19 of 20,Tough (7th),1.27,"tough matchup; big spread, game script risk",Defense 26 of 30,0.845,0.33,Giannis Antetokounmpo,9,Safest,SAC at MIA|REB|Safest|All|1
 ALL|REB|Safest|All|24,C,Dyson Daniels,ATL vs OKC,Over 5.5 rebounds,REB,9.6,9 of 10,19 of 20,Tough (2nd),1.27,tough matchup; B2B 3in4,Defense 20 of 30,0.845,0.37,Dyson Daniels,6,Safest,OKC at ATL|REB|Safest|All|2
-ALL|REB|Safest|All|25,C,Dillon Brooks,PHX at MEM,Over 1.5 rebounds,REB,3.2,9 of 10,19 of 20,Mid (13th),1.27,questionable; role down,Defense 6 of 30,0.845,0.38,Dillon Brooks,2,Safest,PHX at MEM|REB|Safest|All|4
-ALL|REB|Safest|All|26,C,Anthony Davis,WSH at BKN,Over 7.5 rebounds,REB,11.6,9 of 10,17 of 20,Tough (4th),1.34,tough matchup,Defense 16 of 30,0.835,0.31,Anthony Davis,8,Safest,WSH at BKN|REB|Safest|All|3
-ALL|REB|Safest|All|27,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Safest,WSH at BKN|REB|Safest|All|4
-ALL|REB|Safest|All|28,C,Lauri Markkanen,UTAH at CLE,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 28 of 30,0.835,0.34,Lauri Markkanen,4,Safest,UTAH at CLE|REB|Safest|All|4
-ALL|REB|Safest|All|29,C,Dylan Harper,SA at NO,Over 2.5 rebounds,REB,4.7,9 of 10,18 of 20,Tough (7th),1.31,"tough matchup; big spread, game script risk",Defense 23 of 30,0.82,0.36,Dylan Harper,3,Safest,SA at NO|REB|Safest|All|5
+ALL|REB|Safest|All|25,C,Anthony Davis,WSH at BKN,Over 7.5 rebounds,REB,11.6,9 of 10,17 of 20,Tough (4th),1.34,tough matchup,Defense 16 of 30,0.835,0.31,Anthony Davis,8,Safest,WSH at BKN|REB|Safest|All|3
+ALL|REB|Safest|All|26,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Safest,WSH at BKN|REB|Safest|All|4
+ALL|REB|Safest|All|27,C,Lauri Markkanen,UTAH at CLE,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 28 of 30,0.835,0.34,Lauri Markkanen,4,Safest,UTAH at CLE|REB|Safest|All|4
+ALL|REB|Safest|All|28,C,Dylan Harper,SA at NO,Over 2.5 rebounds,REB,4.7,9 of 10,18 of 20,Tough (7th),1.31,"tough matchup; big spread, game script risk",Defense 23 of 30,0.82,0.36,Dylan Harper,3,Safest,SA at NO|REB|Safest|All|5
 ALL|STL|Safest|All|1,C,Derrick White,BOS vs DET,Over 0.5 steals,STL,1.1,10 of 10,17 of 20,Mid (20th),1.27,,Defense 4 of 30,0.925,0.09,Derrick White,1,Safest,DET at BOS|STL|Safest|All|1
 ALL|STL|Safest|All|2,C,Day'Ron Sharpe,BKN vs WSH,Over 0.5 steals,STL,1.4,9 of 10,17 of 20,Soft (28th),1.34,,Defense 24 of 30,0.925,0.31,Day'Ron Sharpe,1,Safest,WSH at BKN|STL|Safest|All|1
 ALL|STL|Safest|All|3,C,De'Anthony Melton,GS at MIL,Over 0.5 steals,STL,1.6,10 of 10,17 of 20,Mid (20th),1.27,questionable,Defense 30 of 30,0.885,0.38,De'Anthony Melton,1,Safest,GS at MIL|STL|Safest|All|1
@@ -1563,23 +1561,22 @@ ALL|REB|Balanced|A to C|22,C,Khaman Maluach,PHX at MEM,Over 4.5 rebounds,REB,6.8
 ALL|REB|Balanced|A to C|23,C,Charles Bassey,GS at MIL,Over 4.5 rebounds,REB,7.0,8 of 10,16 of 20,Soft (25th),1.47,,Defense 30 of 30,0.85,0.29,Charles Bassey,5,Balanced,GS at MIL|REB|Balanced|A to C|4
 ALL|REB|Balanced|A to C|24,C,Day'Ron Sharpe,BKN vs WSH,Over 4.5 rebounds,REB,8.3,8 of 10,16 of 20,Soft (29th),1.47,,Defense 24 of 30,0.85,0.4,Day'Ron Sharpe,5,Balanced,WSH at BKN|REB|Balanced|A to C|3
 ALL|REB|Balanced|A to C|25,C,Giannis Antetokounmpo,MIA vs SAC,Over 8.5 rebounds,REB,13.4,9 of 10,19 of 20,Tough (7th),1.27,"tough matchup; big spread, game script risk",Defense 26 of 30,0.845,0.33,Giannis Antetokounmpo,9,Balanced,SAC at MIA|REB|Balanced|A to C|2
-ALL|REB|Balanced|A to C|26,C,Dillon Brooks,PHX at MEM,Over 1.5 rebounds,REB,3.2,9 of 10,19 of 20,Mid (13th),1.27,questionable; role down,Defense 6 of 30,0.845,0.38,Dillon Brooks,2,Balanced,PHX at MEM|REB|Balanced|A to C|3
-ALL|REB|Balanced|A to C|27,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Balanced,WSH at BKN|REB|Balanced|A to C|4
-ALL|REB|Balanced|A to C|28,C,Lauri Markkanen,UTAH at CLE,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 28 of 30,0.835,0.34,Lauri Markkanen,4,Balanced,UTAH at CLE|REB|Balanced|A to C|2
-ALL|REB|Balanced|A to C|29,C,Onyeka Okongwu,ATL vs OKC,Over 4.5 rebounds,REB,8.2,8 of 10,17 of 20,Soft (27th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.39,Onyeka Okongwu,5,Balanced,OKC at ATL|REB|Balanced|A to C|2
-ALL|REB|Balanced|A to C|30,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Balanced,GS at MIL|REB|Balanced|A to C|5
-ALL|REB|Balanced|A to C|31,C,Aday Mara,OKC at ATL,Over 5.5 rebounds,REB,8.3,8 of 10,15 of 20,Soft (30th),1.52,+ role up,Defense 7 of 30,0.825,0.28,Aday Mara,6,Balanced,OKC at ATL|REB|Balanced|A to C|3
-ALL|REB|Balanced|A to C|32,C,Sam Hauser,BOS vs DET,Over 1.5 rebounds,REB,3.0,8 of 10,15 of 20,Soft (25th),1.52,+ role up,Defense 4 of 30,0.825,0.32,Sam Hauser,2,Balanced,DET at BOS|REB|Balanced|A to C|5
-ALL|REB|Balanced|A to C|33,C,Brandon Ingram,LAC vs IND,Over 3.5 rebounds,REB,4.8,10 of 10,16 of 20,Mid (19th),1.31,questionable; role down,Defense 10 of 30,0.82,0.18,Brandon Ingram,4,Balanced,IND at LAC|REB|Balanced|A to C|4
-ALL|REB|Balanced|A to C|34,C,Dylan Harper,SA at NO,Over 2.5 rebounds,REB,4.7,9 of 10,18 of 20,Tough (7th),1.31,"tough matchup; big spread, game script risk",Defense 23 of 30,0.82,0.36,Dylan Harper,3,Balanced,SA at NO|REB|Balanced|A to C|3
-ALL|REB|Balanced|A to C|35,C,Darius Acuff Jr.,SAC at MIA,Over 2.5 rebounds,REB,3.6,8 of 10,16 of 20,Soft (27th),1.47,"big spread, game script risk",Defense 14 of 30,0.81,0.18,Darius Acuff Jr.,3,Balanced,SAC at MIA|REB|Balanced|A to C|3
-ALL|REB|Balanced|A to C|36,C,Kelly Oubre Jr.,IND at LAC,Over 2.5 rebounds,REB,3.9,9 of 10,16 of 20,Tough (8th),1.38,tough matchup,Defense 15 of 30,0.81,0.23,Kelly Oubre Jr.,3,Balanced,IND at LAC|REB|Balanced|A to C|5
-ALL|REB|Balanced|A to C|37,C,Miles Bridges,PHX at MEM,Over 4.5 rebounds,REB,6.3,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.21,Miles Bridges,5,Balanced,PHX at MEM|REB|Balanced|A to C|4
-ALL|REB|Balanced|A to C|38,C,Evan Mobley,CLE vs UTAH,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Mid (20th),1.47,,Defense 29 of 30,0.8,0.24,Evan Mobley,6,Balanced,UTAH at CLE|REB|Balanced|A to C|3
-ALL|REB|Balanced|A to C|39,C,Kyle Kuzma,MIL vs GS,Over 2.5 rebounds,REB,4.2,8 of 10,16 of 20,Mid (22nd),1.47,,Defense 25 of 30,0.8,0.29,Kyle Kuzma,3,Balanced,GS at MIL|REB|Balanced|A to C|6
-ALL|REB|Balanced|A to C|40,C,Amen Thompson,HOU at TOR,Over 4.5 rebounds,REB,7.1,8 of 10,16 of 20,Mid (9th),1.47,,Defense 17 of 30,0.8,0.3,Amen Thompson,5,Balanced,HOU at TOR|REB|Balanced|A to C|4
-,C,Ace Bailey,UTAH at CLE,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (17th),1.47,,Defense 28 of 30,0.8,0.35,Ace Bailey,3,Balanced,UTAH at CLE|REB|Balanced|A to C|4
-,C,Oso Ighodaro,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.35,Oso Ighodaro,3,Balanced,PHX at MEM|REB|Balanced|A to C|5
+ALL|REB|Balanced|A to C|26,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Balanced,WSH at BKN|REB|Balanced|A to C|4
+ALL|REB|Balanced|A to C|27,C,Lauri Markkanen,UTAH at CLE,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 28 of 30,0.835,0.34,Lauri Markkanen,4,Balanced,UTAH at CLE|REB|Balanced|A to C|2
+ALL|REB|Balanced|A to C|28,C,Onyeka Okongwu,ATL vs OKC,Over 4.5 rebounds,REB,8.2,8 of 10,17 of 20,Soft (27th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.39,Onyeka Okongwu,5,Balanced,OKC at ATL|REB|Balanced|A to C|2
+ALL|REB|Balanced|A to C|29,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Balanced,GS at MIL|REB|Balanced|A to C|5
+ALL|REB|Balanced|A to C|30,C,Aday Mara,OKC at ATL,Over 5.5 rebounds,REB,8.3,8 of 10,15 of 20,Soft (30th),1.52,+ role up,Defense 7 of 30,0.825,0.28,Aday Mara,6,Balanced,OKC at ATL|REB|Balanced|A to C|3
+ALL|REB|Balanced|A to C|31,C,Sam Hauser,BOS vs DET,Over 1.5 rebounds,REB,3.0,8 of 10,15 of 20,Soft (25th),1.52,+ role up,Defense 4 of 30,0.825,0.32,Sam Hauser,2,Balanced,DET at BOS|REB|Balanced|A to C|5
+ALL|REB|Balanced|A to C|32,C,Brandon Ingram,LAC vs IND,Over 3.5 rebounds,REB,4.8,10 of 10,16 of 20,Mid (19th),1.31,questionable; role down,Defense 10 of 30,0.82,0.18,Brandon Ingram,4,Balanced,IND at LAC|REB|Balanced|A to C|4
+ALL|REB|Balanced|A to C|33,C,Dylan Harper,SA at NO,Over 2.5 rebounds,REB,4.7,9 of 10,18 of 20,Tough (7th),1.31,"tough matchup; big spread, game script risk",Defense 23 of 30,0.82,0.36,Dylan Harper,3,Balanced,SA at NO|REB|Balanced|A to C|3
+ALL|REB|Balanced|A to C|34,C,Darius Acuff Jr.,SAC at MIA,Over 2.5 rebounds,REB,3.6,8 of 10,16 of 20,Soft (27th),1.47,"big spread, game script risk",Defense 14 of 30,0.81,0.18,Darius Acuff Jr.,3,Balanced,SAC at MIA|REB|Balanced|A to C|3
+ALL|REB|Balanced|A to C|35,C,Kelly Oubre Jr.,IND at LAC,Over 2.5 rebounds,REB,3.9,9 of 10,16 of 20,Tough (8th),1.38,tough matchup,Defense 15 of 30,0.81,0.23,Kelly Oubre Jr.,3,Balanced,IND at LAC|REB|Balanced|A to C|5
+ALL|REB|Balanced|A to C|36,C,Miles Bridges,PHX at MEM,Over 4.5 rebounds,REB,6.3,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.21,Miles Bridges,5,Balanced,PHX at MEM|REB|Balanced|A to C|3
+ALL|REB|Balanced|A to C|37,C,Evan Mobley,CLE vs UTAH,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Mid (20th),1.47,,Defense 29 of 30,0.8,0.24,Evan Mobley,6,Balanced,UTAH at CLE|REB|Balanced|A to C|3
+ALL|REB|Balanced|A to C|38,C,Kyle Kuzma,MIL vs GS,Over 2.5 rebounds,REB,4.2,8 of 10,16 of 20,Mid (22nd),1.47,,Defense 25 of 30,0.8,0.29,Kyle Kuzma,3,Balanced,GS at MIL|REB|Balanced|A to C|6
+ALL|REB|Balanced|A to C|39,C,Amen Thompson,HOU at TOR,Over 4.5 rebounds,REB,7.1,8 of 10,16 of 20,Mid (9th),1.47,,Defense 17 of 30,0.8,0.3,Amen Thompson,5,Balanced,HOU at TOR|REB|Balanced|A to C|4
+ALL|REB|Balanced|A to C|40,C,Ace Bailey,UTAH at CLE,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (17th),1.47,,Defense 28 of 30,0.8,0.35,Ace Bailey,3,Balanced,UTAH at CLE|REB|Balanced|A to C|4
+,C,Oso Ighodaro,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.35,Oso Ighodaro,3,Balanced,PHX at MEM|REB|Balanced|A to C|4
 ,C,Jarrett Allen,CLE vs UTAH,Over 4.5 rebounds,REB,8.2,8 of 10,16 of 20,Mid (20th),1.47,,Defense 29 of 30,0.8,0.39,Jarrett Allen,5,Balanced,UTAH at CLE|REB|Balanced|A to C|5
 ,C,Collin Murray-Boyles,TOR vs HOU,Over 2.5 rebounds,REB,5.0,8 of 10,16 of 20,Mid (21st),1.47,,Defense 8 of 30,0.8,0.4,Collin Murray-Boyles,3,Balanced,HOU at TOR|REB|Balanced|A to C|5
 ,C,Victor Wembanyama,SA at NO,Over 10.5 rebounds,REB,12.7,8 of 10,15 of 20,Soft (29th),1.52,"big spread, game script risk",Defense 23 of 30,0.785,0.13,Victor Wembanyama,11,Balanced,SA at NO|REB|Balanced|A to C|4
@@ -1590,10 +1587,11 @@ ALL|REB|Balanced|A to C|40,C,Amen Thompson,HOU at TOR,Over 4.5 rebounds,REB,7.1,
 ,C,Kenrich Williams,OKC at ATL,Over 2.5 rebounds,REB,4.3,9 of 10,15 of 20,Tough (6th),1.43,tough matchup; + role up,Defense 7 of 30,0.785,0.31,Kenrich Williams,3,Balanced,OKC at ATL|REB|Balanced|A to C|5
 ,C,Ausar Thompson,DET at BOS,Over 5.5 rebounds,REB,9.1,8 of 10,17 of 20,Tough (5th),1.43,tough matchup,Defense 3 of 30,0.785,0.34,Ausar Thompson,6,Balanced,DET at BOS|REB|Balanced|A to C|6
 ,C,James Harden,CLE vs UTAH,Over 3.5 rebounds,REB,4.7,8 of 10,15 of 20,Mid (18th),1.52,,Defense 29 of 30,0.775,0.14,James Harden,4,Balanced,UTAH at CLE|REB|Balanced|A to C|6
-,C,Zach Edey,MEM vs PHX,Over 5.5 rebounds,REB,7.0,8 of 10,15 of 20,Mid (17th),1.52,,Defense 21 of 30,0.775,0.14,Zach Edey,6,Balanced,PHX at MEM|REB|Balanced|A to C|6
+,C,Zach Edey,MEM vs PHX,Over 5.5 rebounds,REB,7.0,8 of 10,15 of 20,Mid (17th),1.52,,Defense 21 of 30,0.775,0.14,Zach Edey,6,Balanced,PHX at MEM|REB|Balanced|A to C|5
 ,C,Stephon Castle,SA at NO,Over 3.5 rebounds,REB,5.2,9 of 10,16 of 20,Tough (7th),1.38,"tough matchup; big spread, game script risk",Defense 23 of 30,0.77,0.23,Stephon Castle,4,Balanced,SA at NO|REB|Balanced|A to C|5
 ,C,Michael Porter Jr.,NO vs SA,Over 4.5 rebounds,REB,6.5,8 of 10,16 of 20,Mid (18th),1.47,"big spread, game script risk",Defense 5 of 30,0.76,0.24,Michael Porter Jr.,5,Balanced,SA at NO|REB|Balanced|A to C|6
 ,C,Immanuel Quickley,TOR vs HOU,Over 2.5 rebounds,REB,4.1,8 of 10,16 of 20,Tough (1st),1.47,tough matchup,Defense 8 of 30,0.76,0.27,Immanuel Quickley,3,Balanced,HOU at TOR|REB|Balanced|A to C|6
+,C,Cedric Coward,MEM vs PHX,Over 4.5 rebounds,REB,7.7,8 of 10,16 of 20,Tough (8th),1.47,tough matchup,Defense 21 of 30,0.76,0.35,Cedric Coward,5,Balanced,PHX at MEM|REB|Balanced|A to C|6
 ,C,Dyson Daniels,ATL vs OKC,Over 6.5 rebounds,REB,9.6,8 of 10,17 of 20,Tough (2nd),1.43,tough matchup; B2B 3in4,Defense 20 of 30,0.745,0.27,Dyson Daniels,7,Balanced,OKC at ATL|REB|Balanced|A to C|6
 ,C,Leaky Black,SAC at MIA,Over 1.5 rebounds,REB,3.1,8 of 10,15 of 20,Mid (11th),1.52,"big spread, game script risk",Defense 14 of 30,0.735,0.35,Leaky Black,2,Balanced,SAC at MIA|REB|Balanced|A to C|5
 ,C,Domantas Sabonis,SAC at MIA,Over 9.5 rebounds,REB,12.2,8 of 10,16 of 20,Mid (11th),1.47,"role down; big spread, game script risk",Defense 14 of 30,0.72,0.18,Domantas Sabonis,10,Balanced,SAC at MIA|REB|Balanced|A to C|6
@@ -2119,23 +2117,22 @@ ALL|REB|Balanced|All|22,C,Khaman Maluach,PHX at MEM,Over 4.5 rebounds,REB,6.8,9 
 ALL|REB|Balanced|All|23,C,Charles Bassey,GS at MIL,Over 4.5 rebounds,REB,7.0,8 of 10,16 of 20,Soft (25th),1.47,,Defense 30 of 30,0.85,0.29,Charles Bassey,5,Balanced,GS at MIL|REB|Balanced|All|4
 ALL|REB|Balanced|All|24,C,Day'Ron Sharpe,BKN vs WSH,Over 4.5 rebounds,REB,8.3,8 of 10,16 of 20,Soft (29th),1.47,,Defense 24 of 30,0.85,0.4,Day'Ron Sharpe,5,Balanced,WSH at BKN|REB|Balanced|All|3
 ALL|REB|Balanced|All|25,C,Giannis Antetokounmpo,MIA vs SAC,Over 8.5 rebounds,REB,13.4,9 of 10,19 of 20,Tough (7th),1.27,"tough matchup; big spread, game script risk",Defense 26 of 30,0.845,0.33,Giannis Antetokounmpo,9,Balanced,SAC at MIA|REB|Balanced|All|2
-ALL|REB|Balanced|All|26,C,Dillon Brooks,PHX at MEM,Over 1.5 rebounds,REB,3.2,9 of 10,19 of 20,Mid (13th),1.27,questionable; role down,Defense 6 of 30,0.845,0.38,Dillon Brooks,2,Balanced,PHX at MEM|REB|Balanced|All|3
-ALL|REB|Balanced|All|27,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Balanced,WSH at BKN|REB|Balanced|All|4
-ALL|REB|Balanced|All|28,C,Lauri Markkanen,UTAH at CLE,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 28 of 30,0.835,0.34,Lauri Markkanen,4,Balanced,UTAH at CLE|REB|Balanced|All|2
-ALL|REB|Balanced|All|29,C,Onyeka Okongwu,ATL vs OKC,Over 4.5 rebounds,REB,8.2,8 of 10,17 of 20,Soft (27th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.39,Onyeka Okongwu,5,Balanced,OKC at ATL|REB|Balanced|All|2
-ALL|REB|Balanced|All|30,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Balanced,GS at MIL|REB|Balanced|All|5
-ALL|REB|Balanced|All|31,C,Aday Mara,OKC at ATL,Over 5.5 rebounds,REB,8.3,8 of 10,15 of 20,Soft (30th),1.52,+ role up,Defense 7 of 30,0.825,0.28,Aday Mara,6,Balanced,OKC at ATL|REB|Balanced|All|3
-ALL|REB|Balanced|All|32,C,Sam Hauser,BOS vs DET,Over 1.5 rebounds,REB,3.0,8 of 10,15 of 20,Soft (25th),1.52,+ role up,Defense 4 of 30,0.825,0.32,Sam Hauser,2,Balanced,DET at BOS|REB|Balanced|All|5
-ALL|REB|Balanced|All|33,C,Brandon Ingram,LAC vs IND,Over 3.5 rebounds,REB,4.8,10 of 10,16 of 20,Mid (19th),1.31,questionable; role down,Defense 10 of 30,0.82,0.18,Brandon Ingram,4,Balanced,IND at LAC|REB|Balanced|All|4
-ALL|REB|Balanced|All|34,C,Dylan Harper,SA at NO,Over 2.5 rebounds,REB,4.7,9 of 10,18 of 20,Tough (7th),1.31,"tough matchup; big spread, game script risk",Defense 23 of 30,0.82,0.36,Dylan Harper,3,Balanced,SA at NO|REB|Balanced|All|3
-ALL|REB|Balanced|All|35,C,Darius Acuff Jr.,SAC at MIA,Over 2.5 rebounds,REB,3.6,8 of 10,16 of 20,Soft (27th),1.47,"big spread, game script risk",Defense 14 of 30,0.81,0.18,Darius Acuff Jr.,3,Balanced,SAC at MIA|REB|Balanced|All|3
-ALL|REB|Balanced|All|36,C,Kelly Oubre Jr.,IND at LAC,Over 2.5 rebounds,REB,3.9,9 of 10,16 of 20,Tough (8th),1.38,tough matchup,Defense 15 of 30,0.81,0.23,Kelly Oubre Jr.,3,Balanced,IND at LAC|REB|Balanced|All|5
-ALL|REB|Balanced|All|37,C,Miles Bridges,PHX at MEM,Over 4.5 rebounds,REB,6.3,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.21,Miles Bridges,5,Balanced,PHX at MEM|REB|Balanced|All|4
-ALL|REB|Balanced|All|38,C,Evan Mobley,CLE vs UTAH,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Mid (20th),1.47,,Defense 29 of 30,0.8,0.24,Evan Mobley,6,Balanced,UTAH at CLE|REB|Balanced|All|3
-ALL|REB|Balanced|All|39,C,Kyle Kuzma,MIL vs GS,Over 2.5 rebounds,REB,4.2,8 of 10,16 of 20,Mid (22nd),1.47,,Defense 25 of 30,0.8,0.29,Kyle Kuzma,3,Balanced,GS at MIL|REB|Balanced|All|6
-ALL|REB|Balanced|All|40,C,Amen Thompson,HOU at TOR,Over 4.5 rebounds,REB,7.1,8 of 10,16 of 20,Mid (9th),1.47,,Defense 17 of 30,0.8,0.3,Amen Thompson,5,Balanced,HOU at TOR|REB|Balanced|All|4
-,C,Ace Bailey,UTAH at CLE,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (17th),1.47,,Defense 28 of 30,0.8,0.35,Ace Bailey,3,Balanced,UTAH at CLE|REB|Balanced|All|4
-,C,Oso Ighodaro,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.35,Oso Ighodaro,3,Balanced,PHX at MEM|REB|Balanced|All|5
+ALL|REB|Balanced|All|26,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Balanced,WSH at BKN|REB|Balanced|All|4
+ALL|REB|Balanced|All|27,C,Lauri Markkanen,UTAH at CLE,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 28 of 30,0.835,0.34,Lauri Markkanen,4,Balanced,UTAH at CLE|REB|Balanced|All|2
+ALL|REB|Balanced|All|28,C,Onyeka Okongwu,ATL vs OKC,Over 4.5 rebounds,REB,8.2,8 of 10,17 of 20,Soft (27th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.39,Onyeka Okongwu,5,Balanced,OKC at ATL|REB|Balanced|All|2
+ALL|REB|Balanced|All|29,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Balanced,GS at MIL|REB|Balanced|All|5
+ALL|REB|Balanced|All|30,C,Aday Mara,OKC at ATL,Over 5.5 rebounds,REB,8.3,8 of 10,15 of 20,Soft (30th),1.52,+ role up,Defense 7 of 30,0.825,0.28,Aday Mara,6,Balanced,OKC at ATL|REB|Balanced|All|3
+ALL|REB|Balanced|All|31,C,Sam Hauser,BOS vs DET,Over 1.5 rebounds,REB,3.0,8 of 10,15 of 20,Soft (25th),1.52,+ role up,Defense 4 of 30,0.825,0.32,Sam Hauser,2,Balanced,DET at BOS|REB|Balanced|All|5
+ALL|REB|Balanced|All|32,C,Brandon Ingram,LAC vs IND,Over 3.5 rebounds,REB,4.8,10 of 10,16 of 20,Mid (19th),1.31,questionable; role down,Defense 10 of 30,0.82,0.18,Brandon Ingram,4,Balanced,IND at LAC|REB|Balanced|All|4
+ALL|REB|Balanced|All|33,C,Dylan Harper,SA at NO,Over 2.5 rebounds,REB,4.7,9 of 10,18 of 20,Tough (7th),1.31,"tough matchup; big spread, game script risk",Defense 23 of 30,0.82,0.36,Dylan Harper,3,Balanced,SA at NO|REB|Balanced|All|3
+ALL|REB|Balanced|All|34,C,Darius Acuff Jr.,SAC at MIA,Over 2.5 rebounds,REB,3.6,8 of 10,16 of 20,Soft (27th),1.47,"big spread, game script risk",Defense 14 of 30,0.81,0.18,Darius Acuff Jr.,3,Balanced,SAC at MIA|REB|Balanced|All|3
+ALL|REB|Balanced|All|35,C,Kelly Oubre Jr.,IND at LAC,Over 2.5 rebounds,REB,3.9,9 of 10,16 of 20,Tough (8th),1.38,tough matchup,Defense 15 of 30,0.81,0.23,Kelly Oubre Jr.,3,Balanced,IND at LAC|REB|Balanced|All|5
+ALL|REB|Balanced|All|36,C,Miles Bridges,PHX at MEM,Over 4.5 rebounds,REB,6.3,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.21,Miles Bridges,5,Balanced,PHX at MEM|REB|Balanced|All|3
+ALL|REB|Balanced|All|37,C,Evan Mobley,CLE vs UTAH,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Mid (20th),1.47,,Defense 29 of 30,0.8,0.24,Evan Mobley,6,Balanced,UTAH at CLE|REB|Balanced|All|3
+ALL|REB|Balanced|All|38,C,Kyle Kuzma,MIL vs GS,Over 2.5 rebounds,REB,4.2,8 of 10,16 of 20,Mid (22nd),1.47,,Defense 25 of 30,0.8,0.29,Kyle Kuzma,3,Balanced,GS at MIL|REB|Balanced|All|6
+ALL|REB|Balanced|All|39,C,Amen Thompson,HOU at TOR,Over 4.5 rebounds,REB,7.1,8 of 10,16 of 20,Mid (9th),1.47,,Defense 17 of 30,0.8,0.3,Amen Thompson,5,Balanced,HOU at TOR|REB|Balanced|All|4
+ALL|REB|Balanced|All|40,C,Ace Bailey,UTAH at CLE,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (17th),1.47,,Defense 28 of 30,0.8,0.35,Ace Bailey,3,Balanced,UTAH at CLE|REB|Balanced|All|4
+,C,Oso Ighodaro,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.35,Oso Ighodaro,3,Balanced,PHX at MEM|REB|Balanced|All|4
 ,C,Jarrett Allen,CLE vs UTAH,Over 4.5 rebounds,REB,8.2,8 of 10,16 of 20,Mid (20th),1.47,,Defense 29 of 30,0.8,0.39,Jarrett Allen,5,Balanced,UTAH at CLE|REB|Balanced|All|5
 ,C,Collin Murray-Boyles,TOR vs HOU,Over 2.5 rebounds,REB,5.0,8 of 10,16 of 20,Mid (21st),1.47,,Defense 8 of 30,0.8,0.4,Collin Murray-Boyles,3,Balanced,HOU at TOR|REB|Balanced|All|5
 ,C,Victor Wembanyama,SA at NO,Over 10.5 rebounds,REB,12.7,8 of 10,15 of 20,Soft (29th),1.52,"big spread, game script risk",Defense 23 of 30,0.785,0.13,Victor Wembanyama,11,Balanced,SA at NO|REB|Balanced|All|4
@@ -2146,10 +2143,11 @@ ALL|REB|Balanced|All|40,C,Amen Thompson,HOU at TOR,Over 4.5 rebounds,REB,7.1,8 o
 ,C,Kenrich Williams,OKC at ATL,Over 2.5 rebounds,REB,4.3,9 of 10,15 of 20,Tough (6th),1.43,tough matchup; + role up,Defense 7 of 30,0.785,0.31,Kenrich Williams,3,Balanced,OKC at ATL|REB|Balanced|All|5
 ,C,Ausar Thompson,DET at BOS,Over 5.5 rebounds,REB,9.1,8 of 10,17 of 20,Tough (5th),1.43,tough matchup,Defense 3 of 30,0.785,0.34,Ausar Thompson,6,Balanced,DET at BOS|REB|Balanced|All|6
 ,C,James Harden,CLE vs UTAH,Over 3.5 rebounds,REB,4.7,8 of 10,15 of 20,Mid (18th),1.52,,Defense 29 of 30,0.775,0.14,James Harden,4,Balanced,UTAH at CLE|REB|Balanced|All|6
-,C,Zach Edey,MEM vs PHX,Over 5.5 rebounds,REB,7.0,8 of 10,15 of 20,Mid (17th),1.52,,Defense 21 of 30,0.775,0.14,Zach Edey,6,Balanced,PHX at MEM|REB|Balanced|All|6
+,C,Zach Edey,MEM vs PHX,Over 5.5 rebounds,REB,7.0,8 of 10,15 of 20,Mid (17th),1.52,,Defense 21 of 30,0.775,0.14,Zach Edey,6,Balanced,PHX at MEM|REB|Balanced|All|5
 ,C,Stephon Castle,SA at NO,Over 3.5 rebounds,REB,5.2,9 of 10,16 of 20,Tough (7th),1.38,"tough matchup; big spread, game script risk",Defense 23 of 30,0.77,0.23,Stephon Castle,4,Balanced,SA at NO|REB|Balanced|All|5
 ,C,Michael Porter Jr.,NO vs SA,Over 4.5 rebounds,REB,6.5,8 of 10,16 of 20,Mid (18th),1.47,"big spread, game script risk",Defense 5 of 30,0.76,0.24,Michael Porter Jr.,5,Balanced,SA at NO|REB|Balanced|All|6
 ,C,Immanuel Quickley,TOR vs HOU,Over 2.5 rebounds,REB,4.1,8 of 10,16 of 20,Tough (1st),1.47,tough matchup,Defense 8 of 30,0.76,0.27,Immanuel Quickley,3,Balanced,HOU at TOR|REB|Balanced|All|6
+,C,Cedric Coward,MEM vs PHX,Over 4.5 rebounds,REB,7.7,8 of 10,16 of 20,Tough (8th),1.47,tough matchup,Defense 21 of 30,0.76,0.35,Cedric Coward,5,Balanced,PHX at MEM|REB|Balanced|All|6
 ,C,Dyson Daniels,ATL vs OKC,Over 6.5 rebounds,REB,9.6,8 of 10,17 of 20,Tough (2nd),1.43,tough matchup; B2B 3in4,Defense 20 of 30,0.745,0.27,Dyson Daniels,7,Balanced,OKC at ATL|REB|Balanced|All|6
 ,C,Leaky Black,SAC at MIA,Over 1.5 rebounds,REB,3.1,8 of 10,15 of 20,Mid (11th),1.52,"big spread, game script risk",Defense 14 of 30,0.735,0.35,Leaky Black,2,Balanced,SAC at MIA|REB|Balanced|All|5
 ,C,Domantas Sabonis,SAC at MIA,Over 9.5 rebounds,REB,12.2,8 of 10,16 of 20,Mid (11th),1.47,"role down; big spread, game script risk",Defense 14 of 30,0.72,0.18,Domantas Sabonis,10,Balanced,SAC at MIA|REB|Balanced|All|6
@@ -2424,33 +2422,33 @@ ALL|ALL|Reach|A to C|100,C,Jamison Battle,TOR vs HOU,Over 9.5 pts+reb,PR,14.3,9 
 ALL|ALL|Reach|A to C|101,C,Noah Clowney,BKN vs WSH,Over 9.5 pts+reb+ast,PRA,14.6,9 of 10,16 of 20,Mid (9th),1.38,+ role up,Defense 24 of 30,0.85,0.31,Noah Clowney,10,Reach,
 ALL|ALL|Reach|A to C|102,C,Egor Demin,BKN vs WSH,Over 9.5 pts+reb+ast,PRA,15.8,8 of 10,16 of 20,Soft (29th),1.47,,Defense 24 of 30,0.85,0.37,Egor Demin,10,Reach,
 ALL|ALL|Reach|A to C|103,C,Dyson Daniels,ATL vs OKC,Over 9.5 reb+ast,RA,15.9,9 of 10,19 of 20,Tough (2nd),1.27,tough matchup; B2B 3in4,Defense 20 of 30,0.845,0.37,Dyson Daniels,10,Reach,OKC at ATL|ALL|Reach|A to C|6
-ALL|ALL|Reach|A to C|104,C,Dillon Brooks,PHX at MEM,Over 1.5 rebounds,REB,3.2,9 of 10,19 of 20,Mid (13th),1.27,questionable; role down,Defense 6 of 30,0.845,0.38,Dillon Brooks,2,Reach,PHX at MEM|ALL|Reach|A to C|9
-ALL|ALL|Reach|A to C|105,C,Darius Acuff Jr.,SAC at MIA,Over 29.5 pts+reb+ast,PRA,35.1,8 of 10,17 of 20,Soft (30th),1.43,"big spread, game script risk",Defense 14 of 30,0.835,0.15,Darius Acuff Jr.,30,Reach,SAC at MIA|ALL|Reach|A to C|7
-ALL|ALL|Reach|A to C|106,C,Onyeka Okongwu,ATL vs OKC,Over 1.5 assists,AST,2.6,9 of 10,15 of 20,Soft (24th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.23,Onyeka Okongwu,2,Reach,OKC at ATL|ALL|Reach|A to C|7
-ALL|ALL|Reach|A to C|107,C,Julian Champagnie,SA at NO,Over 4.5 reb+ast,RA,6.7,8 of 10,17 of 20,Soft (28th),1.43,"big spread, game script risk",Defense 23 of 30,0.835,0.25,Julian Champagnie,5,Reach,SA at NO|ALL|Reach|A to C|12
-ALL|ALL|Reach|A to C|108,C,Pelle Larsson,MIA vs SAC,Over 9.5 pts+reb,PR,14.2,8 of 10,17 of 20,Soft (26th),1.43,"big spread, game script risk",Defense 26 of 30,0.835,0.3,Pelle Larsson,10,Reach,SAC at MIA|ALL|Reach|A to C|8
-ALL|ALL|Reach|A to C|109,C,Trey Murphy III,BKN vs WSH,Over 14.5 pts+reb,PR,21.4,9 of 10,17 of 20,Tough (8th),1.34,tough matchup,Defense 24 of 30,0.835,0.3,Trey Murphy III,15,Reach,
-ALL|ALL|Reach|A to C|110,C,Daniss Jenkins,DET at BOS,Over 2.5 assists,AST,4.4,9 of 10,17 of 20,Tough (1st),1.34,tough matchup,Defense 3 of 30,0.835,0.32,Daniss Jenkins,3,Reach,
-ALL|ALL|Reach|A to C|111,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Reach,
-ALL|ALL|Reach|A to C|112,C,Jaxson Hayes,UTAH at CLE,Over 4.5 reb+ast,RA,7.7,9 of 10,17 of 20,Mid (20th),1.34,role down,Defense 28 of 30,0.835,0.35,Jaxson Hayes,5,Reach,
-ALL|ALL|Reach|A to C|113,C,Nickeil Alexander-Walker,ATL vs OKC,Over 1.5 threes,THREES,3.2,8 of 10,17 of 20,Soft (25th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.38,Nickeil Alexander-Walker,2,Reach,OKC at ATL|ALL|Reach|A to C|8
-ALL|ALL|Reach|A to C|114,C,Kenrich Williams,OKC at ATL,Over 0.5 threes,THREES,1.6,9 of 10,17 of 20,Tough (6th),1.34,tough matchup; + role up,Defense 7 of 30,0.835,0.39,Kenrich Williams,1,Reach,OKC at ATL|ALL|Reach|A to C|9
-ALL|ALL|Reach|A to C|115,C,Luguentz Dort,ATL vs OKC,Over 0.5 threes,THREES,1.6,8 of 10,17 of 20,Soft (25th),1.43,B2B 3in4; + role up,Defense 20 of 30,0.835,0.39,Luguentz Dort,1,Reach,OKC at ATL|ALL|Reach|A to C|10
-ALL|ALL|Reach|A to C|116,C,Anthony Davis,WSH at BKN,Double double,DBL_DBL,0.8,9 of 10,15 of 20,Mid (13th),1.43,,Defense 16 of 30,0.825,-0.33,Anthony Davis,1,Reach,
-ALL|ALL|Reach|A to C|117,C,Darius Garland,LAC vs IND,Over 6.5 assists,AST,6.8,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 10 of 30,0.825,-0.02,Darius Garland,7,Reach,IND at LAC|ALL|Reach|A to C|9
-ALL|ALL|Reach|A to C|118,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Reach,GS at MIL|ALL|Reach|A to C|12
-ALL|ALL|Reach|A to C|119,C,Mikel Brown Jr.,BKN vs WSH,Over 2.5 assists,AST,3.8,8 of 10,15 of 20,Soft (30th),1.52,+ role up,Defense 24 of 30,0.825,0.2,Mikel Brown Jr.,3,Reach,
-ALL|ALL|Reach|A to C|120,C,Trae Young,WSH at BKN,Over 6.5 assists,AST,8.7,8 of 10,15 of 20,Soft (24th),1.52,,Defense 16 of 30,0.825,0.2,Trae Young,7,Reach,
-,C,Cam Spencer,MEM vs PHX,Over 14.5 pts+reb,PR,19.4,8 of 10,15 of 20,Soft (24th),1.52,+ role up,Defense 21 of 30,0.825,0.22,Cam Spencer,15,Reach,PHX at MEM|ALL|Reach|A to C|10
+ALL|ALL|Reach|A to C|104,C,Darius Acuff Jr.,SAC at MIA,Over 29.5 pts+reb+ast,PRA,35.1,8 of 10,17 of 20,Soft (30th),1.43,"big spread, game script risk",Defense 14 of 30,0.835,0.15,Darius Acuff Jr.,30,Reach,SAC at MIA|ALL|Reach|A to C|7
+ALL|ALL|Reach|A to C|105,C,Onyeka Okongwu,ATL vs OKC,Over 1.5 assists,AST,2.6,9 of 10,15 of 20,Soft (24th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.23,Onyeka Okongwu,2,Reach,OKC at ATL|ALL|Reach|A to C|7
+ALL|ALL|Reach|A to C|106,C,Julian Champagnie,SA at NO,Over 4.5 reb+ast,RA,6.7,8 of 10,17 of 20,Soft (28th),1.43,"big spread, game script risk",Defense 23 of 30,0.835,0.25,Julian Champagnie,5,Reach,SA at NO|ALL|Reach|A to C|12
+ALL|ALL|Reach|A to C|107,C,Pelle Larsson,MIA vs SAC,Over 9.5 pts+reb,PR,14.2,8 of 10,17 of 20,Soft (26th),1.43,"big spread, game script risk",Defense 26 of 30,0.835,0.3,Pelle Larsson,10,Reach,SAC at MIA|ALL|Reach|A to C|8
+ALL|ALL|Reach|A to C|108,C,Trey Murphy III,BKN vs WSH,Over 14.5 pts+reb,PR,21.4,9 of 10,17 of 20,Tough (8th),1.34,tough matchup,Defense 24 of 30,0.835,0.3,Trey Murphy III,15,Reach,
+ALL|ALL|Reach|A to C|109,C,Daniss Jenkins,DET at BOS,Over 2.5 assists,AST,4.4,9 of 10,17 of 20,Tough (1st),1.34,tough matchup,Defense 3 of 30,0.835,0.32,Daniss Jenkins,3,Reach,
+ALL|ALL|Reach|A to C|110,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Reach,
+ALL|ALL|Reach|A to C|111,C,Jaxson Hayes,UTAH at CLE,Over 4.5 reb+ast,RA,7.7,9 of 10,17 of 20,Mid (20th),1.34,role down,Defense 28 of 30,0.835,0.35,Jaxson Hayes,5,Reach,
+ALL|ALL|Reach|A to C|112,C,Nickeil Alexander-Walker,ATL vs OKC,Over 1.5 threes,THREES,3.2,8 of 10,17 of 20,Soft (25th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.38,Nickeil Alexander-Walker,2,Reach,OKC at ATL|ALL|Reach|A to C|8
+ALL|ALL|Reach|A to C|113,C,Kenrich Williams,OKC at ATL,Over 0.5 threes,THREES,1.6,9 of 10,17 of 20,Tough (6th),1.34,tough matchup; + role up,Defense 7 of 30,0.835,0.39,Kenrich Williams,1,Reach,OKC at ATL|ALL|Reach|A to C|9
+ALL|ALL|Reach|A to C|114,C,Luguentz Dort,ATL vs OKC,Over 0.5 threes,THREES,1.6,8 of 10,17 of 20,Soft (25th),1.43,B2B 3in4; + role up,Defense 20 of 30,0.835,0.39,Luguentz Dort,1,Reach,OKC at ATL|ALL|Reach|A to C|10
+ALL|ALL|Reach|A to C|115,C,Anthony Davis,WSH at BKN,Double double,DBL_DBL,0.8,9 of 10,15 of 20,Mid (13th),1.43,,Defense 16 of 30,0.825,-0.33,Anthony Davis,1,Reach,
+ALL|ALL|Reach|A to C|116,C,Darius Garland,LAC vs IND,Over 6.5 assists,AST,6.8,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 10 of 30,0.825,-0.02,Darius Garland,7,Reach,IND at LAC|ALL|Reach|A to C|9
+ALL|ALL|Reach|A to C|117,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Reach,GS at MIL|ALL|Reach|A to C|12
+ALL|ALL|Reach|A to C|118,C,Mikel Brown Jr.,BKN vs WSH,Over 2.5 assists,AST,3.8,8 of 10,15 of 20,Soft (30th),1.52,+ role up,Defense 24 of 30,0.825,0.2,Mikel Brown Jr.,3,Reach,
+ALL|ALL|Reach|A to C|119,C,Trae Young,WSH at BKN,Over 6.5 assists,AST,8.7,8 of 10,15 of 20,Soft (24th),1.52,,Defense 16 of 30,0.825,0.2,Trae Young,7,Reach,
+ALL|ALL|Reach|A to C|120,C,Cam Spencer,MEM vs PHX,Over 14.5 pts+reb,PR,19.4,8 of 10,15 of 20,Soft (24th),1.52,+ role up,Defense 21 of 30,0.825,0.22,Cam Spencer,15,Reach,PHX at MEM|ALL|Reach|A to C|9
 ,C,Darius Garland,LAC vs IND,Over 14.5 pts+reb,PR,21.5,7 of 10,17 of 20,Soft (29th),1.52,,Defense 10 of 30,0.825,0.3,Darius Garland,15,Reach,IND at LAC|ALL|Reach|A to C|10
-,C,Oso Ighodaro,PHX at MEM,Over 4.5 reb+ast,RA,7.5,8 of 10,17 of 20,Mid (15th),1.43,,Defense 6 of 30,0.825,0.33,Oso Ighodaro,5,Reach,PHX at MEM|ALL|Reach|A to C|11
-,C,Javon Small,MEM vs PHX,Over 9.5 pts+reb+ast,PRA,16.5,8 of 10,17 of 20,Mid (21st),1.43,,Defense 21 of 30,0.825,0.39,Javon Small,10,Reach,PHX at MEM|ALL|Reach|A to C|12
+,C,Oso Ighodaro,PHX at MEM,Over 4.5 reb+ast,RA,7.5,8 of 10,17 of 20,Mid (15th),1.43,,Defense 6 of 30,0.825,0.33,Oso Ighodaro,5,Reach,PHX at MEM|ALL|Reach|A to C|10
+,C,Javon Small,MEM vs PHX,Over 9.5 pts+reb+ast,PRA,16.5,8 of 10,17 of 20,Mid (21st),1.43,,Defense 21 of 30,0.825,0.39,Javon Small,10,Reach,PHX at MEM|ALL|Reach|A to C|11
 ,C,Brandon Ingram,LAC vs IND,Over 3.5 rebounds,REB,4.8,10 of 10,16 of 20,Mid (19th),1.31,questionable; role down,Defense 10 of 30,0.82,0.18,Brandon Ingram,4,Reach,IND at LAC|ALL|Reach|A to C|11
 ,C,Bam Adebayo,MIA vs SAC,Over 24.5 pts+reb,PR,29.4,8 of 10,16 of 20,Soft (25th),1.47,"big spread, game script risk",Defense 26 of 30,0.81,0.15,Bam Adebayo,25,Reach,SAC at MIA|ALL|Reach|A to C|9
 ,C,Kelly Oubre Jr.,IND at LAC,Over 2.5 rebounds,REB,3.9,9 of 10,16 of 20,Tough (8th),1.38,tough matchup,Defense 15 of 30,0.81,0.23,Kelly Oubre Jr.,3,Reach,IND at LAC|ALL|Reach|A to C|12
 ,C,Corey Kispert,ATL vs OKC,Over 9.5 pts+reb+ast,PRA,13.8,8 of 10,16 of 20,Soft (24th),1.47,B2B 3in4; + role up,Defense 20 of 30,0.81,0.28,Corey Kispert,10,Reach,OKC at ATL|ALL|Reach|A to C|11
 ,C,Pelle Larsson,MIA vs SAC,Over 7.5 points,PTS,11.3,8 of 10,16 of 20,Soft (26th),1.47,"big spread, game script risk",Defense 26 of 30,0.81,0.3,Pelle Larsson,8,Reach,SAC at MIA|ALL|Reach|A to C|10
 ,C,Jared McCain,OKC at ATL,Over 14.5 pts+reb+ast,PRA,20.9,8 of 10,16 of 20,Mid (10th),1.47,,Defense 7 of 30,0.8,0.28,Jared McCain,15,Reach,OKC at ATL|ALL|Reach|A to C|12
+,C,Oso Ighodaro,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.35,Oso Ighodaro,3,Reach,PHX at MEM|ALL|Reach|A to C|12
 ,C,Precious Achiuwa,SAC at MIA,Over 9.5 pts+reb,PR,15.2,9 of 10,17 of 20,Tough (1st),1.34,"tough matchup; big spread, game script risk",Defense 14 of 30,0.795,0.34,Precious Achiuwa,10,Reach,SAC at MIA|ALL|Reach|A to C|11
 ,C,Ryan Conwell,MIA vs SAC,Over 1.5 threes,THREES,2.3,9 of 10,15 of 20,Mid (20th),1.43,"big spread, game script risk",Defense 26 of 30,0.785,0.13,Ryan Conwell,2,Reach,SAC at MIA|ALL|Reach|A to C|12
 ALL|AST|Reach|A to C|1,B,Julius Randle,BKN vs WSH,Over 2.5 assists,AST,4.1,9 of 10,18 of 20,Mid (12th),1.31,,Defense 24 of 30,0.9,0.27,Julius Randle,3,Reach,WSH at BKN|AST|Reach|A to C|1
@@ -2604,7 +2602,6 @@ ALL|PR|Reach|A to C|40,C,Precious Achiuwa,SAC at MIA,Over 9.5 pts+reb,PR,15.2,9 
 ,C,Isaiah Joe,DET at BOS,Over 9.5 pts+reb,PR,14.5,9 of 10,15 of 20,Tough (1st),1.43,tough matchup; + role up,Defense 3 of 30,0.785,0.31,Isaiah Joe,10,Reach,DET at BOS|PR|Reach|A to C|3
 ,C,Onyeka Okongwu,ATL vs OKC,Over 14.5 pts+reb,PR,23.1,7 of 10,17 of 20,Soft (24th),1.52,B2B 3in4,Defense 20 of 30,0.785,0.35,Onyeka Okongwu,15,Reach,OKC at ATL|PR|Reach|A to C|4
 ,C,Payton Pritchard,BOS vs DET,Over 9.5 pts+reb,PR,15.8,8 of 10,17 of 20,Tough (6th),1.43,tough matchup,Defense 4 of 30,0.785,0.37,Payton Pritchard,10,Reach,DET at BOS|PR|Reach|A to C|4
-,C,Dillon Brooks,PHX at MEM,Over 14.5 pts+reb,PR,20.4,9 of 10,16 of 20,Mid (9th),1.38,questionable; role down,Defense 6 of 30,0.77,0.27,Dillon Brooks,15,Reach,PHX at MEM|PR|Reach|A to C|6
 ,C,Daniss Jenkins,DET at BOS,Over 14.5 pts+reb,PR,20.1,8 of 10,16 of 20,Tough (1st),1.47,tough matchup,Defense 3 of 30,0.76,0.25,Daniss Jenkins,15,Reach,DET at BOS|PR|Reach|A to C|5
 ,C,Kevin Huerter,DET at BOS,Over 9.5 pts+reb,PR,14.5,8 of 10,16 of 20,Tough (1st),1.47,tough matchup,Defense 3 of 30,0.76,0.31,Kevin Huerter,10,Reach,DET at BOS|PR|Reach|A to C|6
 ,C,Julian Champagnie,SA at NO,Over 9.5 pts+reb,PR,15.1,7 of 10,16 of 20,Soft (27th),1.57,"big spread, game script risk",Defense 23 of 30,0.76,0.34,Julian Champagnie,10,Reach,SA at NO|PR|Reach|A to C|4
@@ -2778,37 +2775,36 @@ ALL|REB|Reach|A to C|7,C,Mitchell Robinson,BOS vs DET,Over 4.5 rebounds,REB,6.3,
 ALL|REB|Reach|A to C|8,C,Julian Champagnie,SA at NO,Over 3.5 rebounds,REB,4.9,9 of 10,16 of 20,Soft (29th),1.38,"big spread, game script risk",Defense 23 of 30,0.86,0.18,Julian Champagnie,4,Reach,SA at NO|REB|Reach|A to C|2
 ALL|REB|Reach|A to C|9,C,Zach LaVine,SAC at MIA,Over 2.5 rebounds,REB,3.8,9 of 10,16 of 20,Soft (27th),1.38,"big spread, game script risk",Defense 14 of 30,0.86,0.2,Zach LaVine,3,Reach,SAC at MIA|REB|Reach|A to C|1
 ALL|REB|Reach|A to C|10,C,Yaxel Lendeborg,GS at MIL,Over 6.5 rebounds,REB,7.2,8 of 10,16 of 20,Soft (24th),1.47,,Defense 30 of 30,0.85,0.03,Yaxel Lendeborg,7,Reach,GS at MIL|REB|Reach|A to C|1
-ALL|REB|Reach|A to C|11,C,Dillon Brooks,PHX at MEM,Over 1.5 rebounds,REB,3.2,9 of 10,19 of 20,Mid (13th),1.27,questionable; role down,Defense 6 of 30,0.845,0.38,Dillon Brooks,2,Reach,PHX at MEM|REB|Reach|A to C|1
-ALL|REB|Reach|A to C|12,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Reach,WSH at BKN|REB|Reach|A to C|1
-ALL|REB|Reach|A to C|13,C,Onyeka Okongwu,ATL vs OKC,Over 4.5 rebounds,REB,8.2,8 of 10,17 of 20,Soft (27th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.39,Onyeka Okongwu,5,Reach,OKC at ATL|REB|Reach|A to C|1
-ALL|REB|Reach|A to C|14,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Reach,GS at MIL|REB|Reach|A to C|2
-ALL|REB|Reach|A to C|15,C,Sam Hauser,BOS vs DET,Over 1.5 rebounds,REB,3.0,8 of 10,15 of 20,Soft (25th),1.52,+ role up,Defense 4 of 30,0.825,0.32,Sam Hauser,2,Reach,DET at BOS|REB|Reach|A to C|4
-ALL|REB|Reach|A to C|16,C,Brandon Ingram,LAC vs IND,Over 3.5 rebounds,REB,4.8,10 of 10,16 of 20,Mid (19th),1.31,questionable; role down,Defense 10 of 30,0.82,0.18,Brandon Ingram,4,Reach,IND at LAC|REB|Reach|A to C|3
-ALL|REB|Reach|A to C|17,C,Darius Acuff Jr.,SAC at MIA,Over 2.5 rebounds,REB,3.6,8 of 10,16 of 20,Soft (27th),1.47,"big spread, game script risk",Defense 14 of 30,0.81,0.18,Darius Acuff Jr.,3,Reach,SAC at MIA|REB|Reach|A to C|2
-ALL|REB|Reach|A to C|18,C,Kelly Oubre Jr.,IND at LAC,Over 2.5 rebounds,REB,3.9,9 of 10,16 of 20,Tough (8th),1.38,tough matchup,Defense 15 of 30,0.81,0.23,Kelly Oubre Jr.,3,Reach,IND at LAC|REB|Reach|A to C|4
-ALL|REB|Reach|A to C|19,C,Miles Bridges,PHX at MEM,Over 4.5 rebounds,REB,6.3,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.21,Miles Bridges,5,Reach,PHX at MEM|REB|Reach|A to C|2
-ALL|REB|Reach|A to C|20,C,Evan Mobley,CLE vs UTAH,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Mid (20th),1.47,,Defense 29 of 30,0.8,0.24,Evan Mobley,6,Reach,UTAH at CLE|REB|Reach|A to C|1
-ALL|REB|Reach|A to C|21,C,Kyle Kuzma,MIL vs GS,Over 2.5 rebounds,REB,4.2,8 of 10,16 of 20,Mid (22nd),1.47,,Defense 25 of 30,0.8,0.29,Kyle Kuzma,3,Reach,GS at MIL|REB|Reach|A to C|3
-ALL|REB|Reach|A to C|22,C,Amen Thompson,HOU at TOR,Over 4.5 rebounds,REB,7.1,8 of 10,16 of 20,Mid (9th),1.47,,Defense 17 of 30,0.8,0.3,Amen Thompson,5,Reach,HOU at TOR|REB|Reach|A to C|2
-ALL|REB|Reach|A to C|23,C,Jusuf Nurkic,UTAH at CLE,Over 6.5 rebounds,REB,10.4,7 of 10,16 of 20,Soft (24th),1.57,,Defense 28 of 30,0.8,0.33,Jusuf Nurkic,7,Reach,UTAH at CLE|REB|Reach|A to C|2
-ALL|REB|Reach|A to C|24,C,Ace Bailey,UTAH at CLE,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (17th),1.47,,Defense 28 of 30,0.8,0.35,Ace Bailey,3,Reach,UTAH at CLE|REB|Reach|A to C|3
-ALL|REB|Reach|A to C|25,C,Oso Ighodaro,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.35,Oso Ighodaro,3,Reach,PHX at MEM|REB|Reach|A to C|3
-ALL|REB|Reach|A to C|26,C,Trey Murphy III,BKN vs WSH,Over 3.5 rebounds,REB,4.7,8 of 10,17 of 20,Tough (2nd),1.43,tough matchup,Defense 24 of 30,0.785,0.15,Trey Murphy III,4,Reach,WSH at BKN|REB|Reach|A to C|2
-ALL|REB|Reach|A to C|27,C,Bam Adebayo,MIA vs SAC,Over 6.5 rebounds,REB,8.7,8 of 10,15 of 20,Soft (26th),1.52,"big spread, game script risk",Defense 26 of 30,0.785,0.19,Bam Adebayo,7,Reach,SAC at MIA|REB|Reach|A to C|3
-ALL|REB|Reach|A to C|28,C,Noah Clowney,BKN vs WSH,Over 2.5 rebounds,REB,3.8,9 of 10,15 of 20,Tough (2nd),1.43,tough matchup; + role up,Defense 24 of 30,0.785,0.2,Noah Clowney,3,Reach,WSH at BKN|REB|Reach|A to C|3
-ALL|REB|Reach|A to C|29,C,Zuby Ejiofor,ATL vs OKC,Over 2.5 rebounds,REB,3.8,8 of 10,15 of 20,Soft (27th),1.52,B2B 3in4,Defense 20 of 30,0.785,0.2,Zuby Ejiofor,3,Reach,OKC at ATL|REB|Reach|A to C|2
-ALL|REB|Reach|A to C|30,C,Trae Young,WSH at BKN,Over 1.5 rebounds,REB,2.2,8 of 10,15 of 20,Mid (19th),1.52,,Defense 16 of 30,0.775,0.11,Trae Young,2,Reach,WSH at BKN|REB|Reach|A to C|4
-ALL|REB|Reach|A to C|31,C,James Harden,CLE vs UTAH,Over 3.5 rebounds,REB,4.7,8 of 10,15 of 20,Mid (18th),1.52,,Defense 29 of 30,0.775,0.14,James Harden,4,Reach,UTAH at CLE|REB|Reach|A to C|4
-ALL|REB|Reach|A to C|32,C,Zach Edey,MEM vs PHX,Over 5.5 rebounds,REB,7.0,8 of 10,15 of 20,Mid (17th),1.52,,Defense 21 of 30,0.775,0.14,Zach Edey,6,Reach,PHX at MEM|REB|Reach|A to C|4
-ALL|REB|Reach|A to C|33,C,Isaiah Hartenstein,OKC at ATL,Over 8.5 rebounds,REB,11.2,7 of 10,15 of 20,Soft (30th),1.62,,Defense 7 of 30,0.775,0.2,Isaiah Hartenstein,9,Reach,OKC at ATL|REB|Reach|A to C|3
-ALL|REB|Reach|A to C|34,C,Meleek Thomas,CLE vs UTAH,Over 1.5 rebounds,REB,2.6,8 of 10,15 of 20,Mid (18th),1.52,,Defense 29 of 30,0.775,0.23,Meleek Thomas,2,Reach,UTAH at CLE|REB|Reach|A to C|5
-ALL|REB|Reach|A to C|35,C,Baylor Scheierman,BOS vs DET,Over 2.5 rebounds,REB,4.5,8 of 10,15 of 20,Mid (11th),1.52,+ role up,Defense 4 of 30,0.775,0.33,Baylor Scheierman,3,Reach,DET at BOS|REB|Reach|A to C|5
-ALL|REB|Reach|A to C|36,C,Stephon Castle,SA at NO,Over 3.5 rebounds,REB,5.2,9 of 10,16 of 20,Tough (7th),1.38,"tough matchup; big spread, game script risk",Defense 23 of 30,0.77,0.23,Stephon Castle,4,Reach,SA at NO|REB|Reach|A to C|3
-ALL|REB|Reach|A to C|37,C,AJ Dybantsa,WSH at BKN,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Tough (4th),1.47,tough matchup,Defense 16 of 30,0.76,0.24,AJ Dybantsa,6,Reach,WSH at BKN|REB|Reach|A to C|5
-ALL|REB|Reach|A to C|38,C,Immanuel Quickley,TOR vs HOU,Over 2.5 rebounds,REB,4.1,8 of 10,16 of 20,Tough (1st),1.47,tough matchup,Defense 8 of 30,0.76,0.27,Immanuel Quickley,3,Reach,HOU at TOR|REB|Reach|A to C|3
-ALL|REB|Reach|A to C|39,C,Herbert Jones,NO vs SA,Over 1.5 rebounds,REB,2.9,8 of 10,16 of 20,Mid (18th),1.47,"big spread, game script risk",Defense 5 of 30,0.76,0.3,Herbert Jones,2,Reach,SA at NO|REB|Reach|A to C|4
-ALL|REB|Reach|A to C|40,C,Jordan Goodwin,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Tough (3rd),1.47,tough matchup,Defense 6 of 30,0.76,0.36,Jordan Goodwin,3,Reach,PHX at MEM|REB|Reach|A to C|5
-,C,Daniss Jenkins,DET at BOS,Over 1.5 rebounds,REB,3.3,8 of 10,16 of 20,Tough (5th),1.47,tough matchup,Defense 3 of 30,0.76,0.39,Daniss Jenkins,2,Reach,DET at BOS|REB|Reach|A to C|6
+ALL|REB|Reach|A to C|11,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Reach,WSH at BKN|REB|Reach|A to C|1
+ALL|REB|Reach|A to C|12,C,Onyeka Okongwu,ATL vs OKC,Over 4.5 rebounds,REB,8.2,8 of 10,17 of 20,Soft (27th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.39,Onyeka Okongwu,5,Reach,OKC at ATL|REB|Reach|A to C|1
+ALL|REB|Reach|A to C|13,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Reach,GS at MIL|REB|Reach|A to C|2
+ALL|REB|Reach|A to C|14,C,Sam Hauser,BOS vs DET,Over 1.5 rebounds,REB,3.0,8 of 10,15 of 20,Soft (25th),1.52,+ role up,Defense 4 of 30,0.825,0.32,Sam Hauser,2,Reach,DET at BOS|REB|Reach|A to C|4
+ALL|REB|Reach|A to C|15,C,Brandon Ingram,LAC vs IND,Over 3.5 rebounds,REB,4.8,10 of 10,16 of 20,Mid (19th),1.31,questionable; role down,Defense 10 of 30,0.82,0.18,Brandon Ingram,4,Reach,IND at LAC|REB|Reach|A to C|3
+ALL|REB|Reach|A to C|16,C,Darius Acuff Jr.,SAC at MIA,Over 2.5 rebounds,REB,3.6,8 of 10,16 of 20,Soft (27th),1.47,"big spread, game script risk",Defense 14 of 30,0.81,0.18,Darius Acuff Jr.,3,Reach,SAC at MIA|REB|Reach|A to C|2
+ALL|REB|Reach|A to C|17,C,Kelly Oubre Jr.,IND at LAC,Over 2.5 rebounds,REB,3.9,9 of 10,16 of 20,Tough (8th),1.38,tough matchup,Defense 15 of 30,0.81,0.23,Kelly Oubre Jr.,3,Reach,IND at LAC|REB|Reach|A to C|4
+ALL|REB|Reach|A to C|18,C,Miles Bridges,PHX at MEM,Over 4.5 rebounds,REB,6.3,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.21,Miles Bridges,5,Reach,PHX at MEM|REB|Reach|A to C|1
+ALL|REB|Reach|A to C|19,C,Evan Mobley,CLE vs UTAH,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Mid (20th),1.47,,Defense 29 of 30,0.8,0.24,Evan Mobley,6,Reach,UTAH at CLE|REB|Reach|A to C|1
+ALL|REB|Reach|A to C|20,C,Kyle Kuzma,MIL vs GS,Over 2.5 rebounds,REB,4.2,8 of 10,16 of 20,Mid (22nd),1.47,,Defense 25 of 30,0.8,0.29,Kyle Kuzma,3,Reach,GS at MIL|REB|Reach|A to C|3
+ALL|REB|Reach|A to C|21,C,Amen Thompson,HOU at TOR,Over 4.5 rebounds,REB,7.1,8 of 10,16 of 20,Mid (9th),1.47,,Defense 17 of 30,0.8,0.3,Amen Thompson,5,Reach,HOU at TOR|REB|Reach|A to C|2
+ALL|REB|Reach|A to C|22,C,Jusuf Nurkic,UTAH at CLE,Over 6.5 rebounds,REB,10.4,7 of 10,16 of 20,Soft (24th),1.57,,Defense 28 of 30,0.8,0.33,Jusuf Nurkic,7,Reach,UTAH at CLE|REB|Reach|A to C|2
+ALL|REB|Reach|A to C|23,C,Ace Bailey,UTAH at CLE,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (17th),1.47,,Defense 28 of 30,0.8,0.35,Ace Bailey,3,Reach,UTAH at CLE|REB|Reach|A to C|3
+ALL|REB|Reach|A to C|24,C,Oso Ighodaro,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.35,Oso Ighodaro,3,Reach,PHX at MEM|REB|Reach|A to C|2
+ALL|REB|Reach|A to C|25,C,Trey Murphy III,BKN vs WSH,Over 3.5 rebounds,REB,4.7,8 of 10,17 of 20,Tough (2nd),1.43,tough matchup,Defense 24 of 30,0.785,0.15,Trey Murphy III,4,Reach,WSH at BKN|REB|Reach|A to C|2
+ALL|REB|Reach|A to C|26,C,Bam Adebayo,MIA vs SAC,Over 6.5 rebounds,REB,8.7,8 of 10,15 of 20,Soft (26th),1.52,"big spread, game script risk",Defense 26 of 30,0.785,0.19,Bam Adebayo,7,Reach,SAC at MIA|REB|Reach|A to C|3
+ALL|REB|Reach|A to C|27,C,Noah Clowney,BKN vs WSH,Over 2.5 rebounds,REB,3.8,9 of 10,15 of 20,Tough (2nd),1.43,tough matchup; + role up,Defense 24 of 30,0.785,0.2,Noah Clowney,3,Reach,WSH at BKN|REB|Reach|A to C|3
+ALL|REB|Reach|A to C|28,C,Zuby Ejiofor,ATL vs OKC,Over 2.5 rebounds,REB,3.8,8 of 10,15 of 20,Soft (27th),1.52,B2B 3in4,Defense 20 of 30,0.785,0.2,Zuby Ejiofor,3,Reach,OKC at ATL|REB|Reach|A to C|2
+ALL|REB|Reach|A to C|29,C,Trae Young,WSH at BKN,Over 1.5 rebounds,REB,2.2,8 of 10,15 of 20,Mid (19th),1.52,,Defense 16 of 30,0.775,0.11,Trae Young,2,Reach,WSH at BKN|REB|Reach|A to C|4
+ALL|REB|Reach|A to C|30,C,James Harden,CLE vs UTAH,Over 3.5 rebounds,REB,4.7,8 of 10,15 of 20,Mid (18th),1.52,,Defense 29 of 30,0.775,0.14,James Harden,4,Reach,UTAH at CLE|REB|Reach|A to C|4
+ALL|REB|Reach|A to C|31,C,Zach Edey,MEM vs PHX,Over 5.5 rebounds,REB,7.0,8 of 10,15 of 20,Mid (17th),1.52,,Defense 21 of 30,0.775,0.14,Zach Edey,6,Reach,PHX at MEM|REB|Reach|A to C|3
+ALL|REB|Reach|A to C|32,C,Isaiah Hartenstein,OKC at ATL,Over 8.5 rebounds,REB,11.2,7 of 10,15 of 20,Soft (30th),1.62,,Defense 7 of 30,0.775,0.2,Isaiah Hartenstein,9,Reach,OKC at ATL|REB|Reach|A to C|3
+ALL|REB|Reach|A to C|33,C,Meleek Thomas,CLE vs UTAH,Over 1.5 rebounds,REB,2.6,8 of 10,15 of 20,Mid (18th),1.52,,Defense 29 of 30,0.775,0.23,Meleek Thomas,2,Reach,UTAH at CLE|REB|Reach|A to C|5
+ALL|REB|Reach|A to C|34,C,Baylor Scheierman,BOS vs DET,Over 2.5 rebounds,REB,4.5,8 of 10,15 of 20,Mid (11th),1.52,+ role up,Defense 4 of 30,0.775,0.33,Baylor Scheierman,3,Reach,DET at BOS|REB|Reach|A to C|5
+ALL|REB|Reach|A to C|35,C,Stephon Castle,SA at NO,Over 3.5 rebounds,REB,5.2,9 of 10,16 of 20,Tough (7th),1.38,"tough matchup; big spread, game script risk",Defense 23 of 30,0.77,0.23,Stephon Castle,4,Reach,SA at NO|REB|Reach|A to C|3
+ALL|REB|Reach|A to C|36,C,AJ Dybantsa,WSH at BKN,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Tough (4th),1.47,tough matchup,Defense 16 of 30,0.76,0.24,AJ Dybantsa,6,Reach,WSH at BKN|REB|Reach|A to C|5
+ALL|REB|Reach|A to C|37,C,Immanuel Quickley,TOR vs HOU,Over 2.5 rebounds,REB,4.1,8 of 10,16 of 20,Tough (1st),1.47,tough matchup,Defense 8 of 30,0.76,0.27,Immanuel Quickley,3,Reach,HOU at TOR|REB|Reach|A to C|3
+ALL|REB|Reach|A to C|38,C,Herbert Jones,NO vs SA,Over 1.5 rebounds,REB,2.9,8 of 10,16 of 20,Mid (18th),1.47,"big spread, game script risk",Defense 5 of 30,0.76,0.3,Herbert Jones,2,Reach,SA at NO|REB|Reach|A to C|4
+ALL|REB|Reach|A to C|39,C,Jordan Goodwin,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Tough (3rd),1.47,tough matchup,Defense 6 of 30,0.76,0.36,Jordan Goodwin,3,Reach,PHX at MEM|REB|Reach|A to C|4
+ALL|REB|Reach|A to C|40,C,Daniss Jenkins,DET at BOS,Over 1.5 rebounds,REB,3.3,8 of 10,16 of 20,Tough (5th),1.47,tough matchup,Defense 3 of 30,0.76,0.39,Daniss Jenkins,2,Reach,DET at BOS|REB|Reach|A to C|6
 ,C,Alperen Sengun,HOU at TOR,Over 6.5 rebounds,REB,8.7,7 of 10,16 of 20,Mid (22nd),1.57,,Defense 17 of 30,0.75,0.2,Alperen Sengun,7,Reach,HOU at TOR|REB|Reach|A to C|4
 ,C,Marcus Smart,HOU at TOR,Over 1.5 rebounds,REB,2.5,7 of 10,16 of 20,Mid (9th),1.57,,Defense 17 of 30,0.75,0.2,Marcus Smart,2,Reach,HOU at TOR|REB|Reach|A to C|5
 ,C,Fred VanVleet,HOU at TOR,Over 1.5 rebounds,REB,2.6,7 of 10,16 of 20,Mid (9th),1.57,,Defense 17 of 30,0.75,0.25,Fred VanVleet,2,Reach,HOU at TOR|REB|Reach|A to C|6
@@ -2819,9 +2815,10 @@ ALL|REB|Reach|A to C|40,C,Jordan Goodwin,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 
 ,C,Leaky Black,SAC at MIA,Over 1.5 rebounds,REB,3.1,8 of 10,15 of 20,Mid (11th),1.52,"big spread, game script risk",Defense 14 of 30,0.735,0.35,Leaky Black,2,Reach,SAC at MIA|REB|Reach|A to C|4
 ,C,Domantas Sabonis,SAC at MIA,Over 9.5 rebounds,REB,12.2,8 of 10,16 of 20,Mid (11th),1.47,"role down; big spread, game script risk",Defense 14 of 30,0.72,0.18,Domantas Sabonis,10,Reach,SAC at MIA|REB|Reach|A to C|5
 ,C,Davion Mitchell,MIA vs SAC,Over 1.5 rebounds,REB,2.8,7 of 10,16 of 20,Mid (21st),1.57,"big spread, game script risk",Defense 26 of 30,0.71,0.29,Davion Mitchell,2,Reach,SAC at MIA|REB|Reach|A to C|6
-,C,Cedric Coward,MEM vs PHX,Over 5.5 rebounds,REB,7.7,7 of 10,15 of 20,Tough (8th),1.62,tough matchup,Defense 21 of 30,0.685,0.22,Cedric Coward,6,Reach,PHX at MEM|REB|Reach|A to C|6
+,C,Cedric Coward,MEM vs PHX,Over 5.5 rebounds,REB,7.7,7 of 10,15 of 20,Tough (8th),1.62,tough matchup,Defense 21 of 30,0.685,0.22,Cedric Coward,6,Reach,PHX at MEM|REB|Reach|A to C|5
 ,C,Shai Gilgeous-Alexander,OKC at ATL,Over 2.5 rebounds,REB,4.0,7 of 10,15 of 20,Tough (6th),1.62,tough matchup,Defense 7 of 30,0.685,0.26,Shai Gilgeous-Alexander,3,Reach,OKC at ATL|REB|Reach|A to C|5
 ,C,Ryan Rollins,MIL vs GS,Over 2.5 rebounds,REB,4.2,7 of 10,15 of 20,Tough (4th),1.62,tough matchup,Defense 25 of 30,0.685,0.28,Ryan Rollins,3,Reach,GS at MIL|REB|Reach|A to C|4
+,C,Devin Booker,PHX at MEM,Over 1.5 rebounds,REB,2.8,7 of 10,15 of 20,Tough (3rd),1.62,tough matchup,Defense 6 of 30,0.685,0.29,Devin Booker,2,Reach,PHX at MEM|REB|Reach|A to C|6
 ,C,Jaylin Williams,OKC at ATL,Over 2.5 rebounds,REB,4.3,7 of 10,16 of 20,Tough (5th),1.57,tough matchup; questionable,Defense 7 of 30,0.67,0.3,Jaylin Williams,3,Reach,OKC at ATL|REB|Reach|A to C|6
 ,C,Kasparas Jakucionis,MIL vs GS,Over 1.5 rebounds,REB,2.5,7 of 10,15 of 20,Tough (4th),1.62,tough matchup; role down,Defense 25 of 30,0.645,0.18,Kasparas Jakucionis,2,Reach,GS at MIL|REB|Reach|A to C|5
 ALL|STL|Reach|A to C|1,B,Ausar Thompson,DET at BOS,Over 0.5 steals,STL,1.6,8 of 10,18 of 20,Tough (4th),1.38,tough matchup,Defense 3 of 30,0.81,0.38,Ausar Thompson,1,Reach,DET at BOS|STL|Reach|A to C|1
@@ -2869,10 +2866,11 @@ ALL|THREES|Reach|A to C|23,C,Emanuel Sharp,SAC at MIA,Over 0.5 threes,THREES,1.2
 ALL|THREES|Reach|A to C|24,C,Klay Thompson,MIA vs SAC,Over 2.5 threes,THREES,3.8,8 of 10,15 of 20,Mid (20th),1.52,"big spread, game script risk",Defense 26 of 30,0.735,0.2,Klay Thompson,3,Reach,SAC at MIA|THREES|Reach|A to C|5
 ALL|THREES|Reach|A to C|25,C,Fred VanVleet,HOU at TOR,Over 1.5 threes,THREES,2.6,7 of 10,17 of 20,Tough (3rd),1.52,tough matchup,Defense 17 of 30,0.735,0.25,Fred VanVleet,2,Reach,HOU at TOR|THREES|Reach|A to C|1
 ALL|THREES|Reach|A to C|26,C,Peyton Watson,CLE vs UTAH,Over 0.5 threes,THREES,1.3,7 of 10,15 of 20,Mid (21st),1.62,,Defense 29 of 30,0.725,0.23,Peyton Watson,1,Reach,UTAH at CLE|THREES|Reach|A to C|3
-ALL|THREES|Reach|A to C|27,C,Bobby Portis,MIA vs SAC,Over 0.5 threes,THREES,1.2,8 of 10,16 of 20,Tough (6th),1.47,"tough matchup; big spread, game script risk",Defense 26 of 30,0.72,0.17,Bobby Portis,1,Reach,SAC at MIA|THREES|Reach|A to C|6
-ALL|THREES|Reach|A to C|28,C,Alex Sarr,WSH at BKN,Over 0.5 threes,THREES,1.4,7 of 10,16 of 20,Tough (7th),1.57,tough matchup,Defense 16 of 30,0.71,0.29,Alex Sarr,1,Reach,WSH at BKN|THREES|Reach|A to C|4
-ALL|THREES|Reach|A to C|29,C,Jared McCain,OKC at ATL,Over 1.5 threes,THREES,2.6,7 of 10,15 of 20,Tough (6th),1.62,tough matchup,Defense 7 of 30,0.685,0.23,Jared McCain,2,Reach,OKC at ATL|THREES|Reach|A to C|4
-ALL|THREES|Reach|A to C|30,C,Andrew Wiggins,MIA vs SAC,Over 0.5 threes,THREES,1.1,8 of 10,16 of 20,Tough (6th),1.47,"tough matchup; role down; big spread, game script risk",Defense 26 of 30,0.68,0.13,Andrew Wiggins,1,Reach,
+ALL|THREES|Reach|A to C|27,C,Luke Kennard,PHX at MEM,Over 0.5 threes,THREES,1.5,7 of 10,15 of 20,Mid (14th),1.62,,Defense 6 of 30,0.725,0.33,Luke Kennard,1,Reach,PHX at MEM|THREES|Reach|A to C|3
+ALL|THREES|Reach|A to C|28,C,Bobby Portis,MIA vs SAC,Over 0.5 threes,THREES,1.2,8 of 10,16 of 20,Tough (6th),1.47,"tough matchup; big spread, game script risk",Defense 26 of 30,0.72,0.17,Bobby Portis,1,Reach,SAC at MIA|THREES|Reach|A to C|6
+ALL|THREES|Reach|A to C|29,C,Alex Sarr,WSH at BKN,Over 0.5 threes,THREES,1.4,7 of 10,16 of 20,Tough (7th),1.57,tough matchup,Defense 16 of 30,0.71,0.29,Alex Sarr,1,Reach,WSH at BKN|THREES|Reach|A to C|4
+ALL|THREES|Reach|A to C|30,C,Jared McCain,OKC at ATL,Over 1.5 threes,THREES,2.6,7 of 10,15 of 20,Tough (6th),1.62,tough matchup,Defense 7 of 30,0.685,0.23,Jared McCain,2,Reach,OKC at ATL|THREES|Reach|A to C|4
+ALL|THREES|Reach|A to C|31,C,Andrew Wiggins,MIA vs SAC,Over 0.5 threes,THREES,1.1,8 of 10,16 of 20,Tough (6th),1.47,"tough matchup; role down; big spread, game script risk",Defense 26 of 30,0.68,0.13,Andrew Wiggins,1,Reach,
 ALL|ALL|Reach|All|1,A,Jayson Tatum,BOS vs DET,Over 9.5 reb+ast,RA,14.8,10 of 10,20 of 20,Mid (20th),1.22,,Defense 4 of 30,1.0,0.32,Jayson Tatum,10,Reach,DET at BOS|ALL|Reach|All|1
 ALL|ALL|Reach|All|2,A,Immanuel Quickley,TOR vs HOU,Over 14.5 pts+ast,PA,24.6,10 of 10,20 of 20,Mid (18th),1.22,,Defense 8 of 30,1.0,0.39,Immanuel Quickley,15,Reach,HOU at TOR|ALL|Reach|All|1
 ALL|ALL|Reach|All|3,A,RJ Barrett,TOR vs HOU,Over 19.5 pts+reb+ast,PRA,30.6,10 of 10,19 of 20,Mid (14th),1.22,,Defense 8 of 30,0.975,0.35,RJ Barrett,20,Reach,HOU at TOR|ALL|Reach|All|2
@@ -2976,33 +2974,33 @@ ALL|ALL|Reach|All|100,C,Jamison Battle,TOR vs HOU,Over 9.5 pts+reb,PR,14.3,9 of 
 ALL|ALL|Reach|All|101,C,Noah Clowney,BKN vs WSH,Over 9.5 pts+reb+ast,PRA,14.6,9 of 10,16 of 20,Mid (9th),1.38,+ role up,Defense 24 of 30,0.85,0.31,Noah Clowney,10,Reach,
 ALL|ALL|Reach|All|102,C,Egor Demin,BKN vs WSH,Over 9.5 pts+reb+ast,PRA,15.8,8 of 10,16 of 20,Soft (29th),1.47,,Defense 24 of 30,0.85,0.37,Egor Demin,10,Reach,
 ALL|ALL|Reach|All|103,C,Dyson Daniels,ATL vs OKC,Over 9.5 reb+ast,RA,15.9,9 of 10,19 of 20,Tough (2nd),1.27,tough matchup; B2B 3in4,Defense 20 of 30,0.845,0.37,Dyson Daniels,10,Reach,OKC at ATL|ALL|Reach|All|6
-ALL|ALL|Reach|All|104,C,Dillon Brooks,PHX at MEM,Over 1.5 rebounds,REB,3.2,9 of 10,19 of 20,Mid (13th),1.27,questionable; role down,Defense 6 of 30,0.845,0.38,Dillon Brooks,2,Reach,PHX at MEM|ALL|Reach|All|9
-ALL|ALL|Reach|All|105,C,Darius Acuff Jr.,SAC at MIA,Over 29.5 pts+reb+ast,PRA,35.1,8 of 10,17 of 20,Soft (30th),1.43,"big spread, game script risk",Defense 14 of 30,0.835,0.15,Darius Acuff Jr.,30,Reach,SAC at MIA|ALL|Reach|All|7
-ALL|ALL|Reach|All|106,C,Onyeka Okongwu,ATL vs OKC,Over 1.5 assists,AST,2.6,9 of 10,15 of 20,Soft (24th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.23,Onyeka Okongwu,2,Reach,OKC at ATL|ALL|Reach|All|7
-ALL|ALL|Reach|All|107,C,Julian Champagnie,SA at NO,Over 4.5 reb+ast,RA,6.7,8 of 10,17 of 20,Soft (28th),1.43,"big spread, game script risk",Defense 23 of 30,0.835,0.25,Julian Champagnie,5,Reach,SA at NO|ALL|Reach|All|12
-ALL|ALL|Reach|All|108,C,Pelle Larsson,MIA vs SAC,Over 9.5 pts+reb,PR,14.2,8 of 10,17 of 20,Soft (26th),1.43,"big spread, game script risk",Defense 26 of 30,0.835,0.3,Pelle Larsson,10,Reach,SAC at MIA|ALL|Reach|All|8
-ALL|ALL|Reach|All|109,C,Trey Murphy III,BKN vs WSH,Over 14.5 pts+reb,PR,21.4,9 of 10,17 of 20,Tough (8th),1.34,tough matchup,Defense 24 of 30,0.835,0.3,Trey Murphy III,15,Reach,
-ALL|ALL|Reach|All|110,C,Daniss Jenkins,DET at BOS,Over 2.5 assists,AST,4.4,9 of 10,17 of 20,Tough (1st),1.34,tough matchup,Defense 3 of 30,0.835,0.32,Daniss Jenkins,3,Reach,
-ALL|ALL|Reach|All|111,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Reach,
-ALL|ALL|Reach|All|112,C,Jaxson Hayes,UTAH at CLE,Over 4.5 reb+ast,RA,7.7,9 of 10,17 of 20,Mid (20th),1.34,role down,Defense 28 of 30,0.835,0.35,Jaxson Hayes,5,Reach,
-ALL|ALL|Reach|All|113,C,Nickeil Alexander-Walker,ATL vs OKC,Over 1.5 threes,THREES,3.2,8 of 10,17 of 20,Soft (25th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.38,Nickeil Alexander-Walker,2,Reach,OKC at ATL|ALL|Reach|All|8
-ALL|ALL|Reach|All|114,C,Kenrich Williams,OKC at ATL,Over 0.5 threes,THREES,1.6,9 of 10,17 of 20,Tough (6th),1.34,tough matchup; + role up,Defense 7 of 30,0.835,0.39,Kenrich Williams,1,Reach,OKC at ATL|ALL|Reach|All|9
-ALL|ALL|Reach|All|115,C,Luguentz Dort,ATL vs OKC,Over 0.5 threes,THREES,1.6,8 of 10,17 of 20,Soft (25th),1.43,B2B 3in4; + role up,Defense 20 of 30,0.835,0.39,Luguentz Dort,1,Reach,OKC at ATL|ALL|Reach|All|10
-ALL|ALL|Reach|All|116,C,Anthony Davis,WSH at BKN,Double double,DBL_DBL,0.8,9 of 10,15 of 20,Mid (13th),1.43,,Defense 16 of 30,0.825,-0.33,Anthony Davis,1,Reach,
-ALL|ALL|Reach|All|117,C,Darius Garland,LAC vs IND,Over 6.5 assists,AST,6.8,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 10 of 30,0.825,-0.02,Darius Garland,7,Reach,IND at LAC|ALL|Reach|All|9
-ALL|ALL|Reach|All|118,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Reach,GS at MIL|ALL|Reach|All|12
-ALL|ALL|Reach|All|119,C,Mikel Brown Jr.,BKN vs WSH,Over 2.5 assists,AST,3.8,8 of 10,15 of 20,Soft (30th),1.52,+ role up,Defense 24 of 30,0.825,0.2,Mikel Brown Jr.,3,Reach,
-ALL|ALL|Reach|All|120,C,Trae Young,WSH at BKN,Over 6.5 assists,AST,8.7,8 of 10,15 of 20,Soft (24th),1.52,,Defense 16 of 30,0.825,0.2,Trae Young,7,Reach,
-,C,Cam Spencer,MEM vs PHX,Over 14.5 pts+reb,PR,19.4,8 of 10,15 of 20,Soft (24th),1.52,+ role up,Defense 21 of 30,0.825,0.22,Cam Spencer,15,Reach,PHX at MEM|ALL|Reach|All|10
+ALL|ALL|Reach|All|104,C,Darius Acuff Jr.,SAC at MIA,Over 29.5 pts+reb+ast,PRA,35.1,8 of 10,17 of 20,Soft (30th),1.43,"big spread, game script risk",Defense 14 of 30,0.835,0.15,Darius Acuff Jr.,30,Reach,SAC at MIA|ALL|Reach|All|7
+ALL|ALL|Reach|All|105,C,Onyeka Okongwu,ATL vs OKC,Over 1.5 assists,AST,2.6,9 of 10,15 of 20,Soft (24th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.23,Onyeka Okongwu,2,Reach,OKC at ATL|ALL|Reach|All|7
+ALL|ALL|Reach|All|106,C,Julian Champagnie,SA at NO,Over 4.5 reb+ast,RA,6.7,8 of 10,17 of 20,Soft (28th),1.43,"big spread, game script risk",Defense 23 of 30,0.835,0.25,Julian Champagnie,5,Reach,SA at NO|ALL|Reach|All|12
+ALL|ALL|Reach|All|107,C,Pelle Larsson,MIA vs SAC,Over 9.5 pts+reb,PR,14.2,8 of 10,17 of 20,Soft (26th),1.43,"big spread, game script risk",Defense 26 of 30,0.835,0.3,Pelle Larsson,10,Reach,SAC at MIA|ALL|Reach|All|8
+ALL|ALL|Reach|All|108,C,Trey Murphy III,BKN vs WSH,Over 14.5 pts+reb,PR,21.4,9 of 10,17 of 20,Tough (8th),1.34,tough matchup,Defense 24 of 30,0.835,0.3,Trey Murphy III,15,Reach,
+ALL|ALL|Reach|All|109,C,Daniss Jenkins,DET at BOS,Over 2.5 assists,AST,4.4,9 of 10,17 of 20,Tough (1st),1.34,tough matchup,Defense 3 of 30,0.835,0.32,Daniss Jenkins,3,Reach,
+ALL|ALL|Reach|All|110,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Reach,
+ALL|ALL|Reach|All|111,C,Jaxson Hayes,UTAH at CLE,Over 4.5 reb+ast,RA,7.7,9 of 10,17 of 20,Mid (20th),1.34,role down,Defense 28 of 30,0.835,0.35,Jaxson Hayes,5,Reach,
+ALL|ALL|Reach|All|112,C,Nickeil Alexander-Walker,ATL vs OKC,Over 1.5 threes,THREES,3.2,8 of 10,17 of 20,Soft (25th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.38,Nickeil Alexander-Walker,2,Reach,OKC at ATL|ALL|Reach|All|8
+ALL|ALL|Reach|All|113,C,Kenrich Williams,OKC at ATL,Over 0.5 threes,THREES,1.6,9 of 10,17 of 20,Tough (6th),1.34,tough matchup; + role up,Defense 7 of 30,0.835,0.39,Kenrich Williams,1,Reach,OKC at ATL|ALL|Reach|All|9
+ALL|ALL|Reach|All|114,C,Luguentz Dort,ATL vs OKC,Over 0.5 threes,THREES,1.6,8 of 10,17 of 20,Soft (25th),1.43,B2B 3in4; + role up,Defense 20 of 30,0.835,0.39,Luguentz Dort,1,Reach,OKC at ATL|ALL|Reach|All|10
+ALL|ALL|Reach|All|115,C,Anthony Davis,WSH at BKN,Double double,DBL_DBL,0.8,9 of 10,15 of 20,Mid (13th),1.43,,Defense 16 of 30,0.825,-0.33,Anthony Davis,1,Reach,
+ALL|ALL|Reach|All|116,C,Darius Garland,LAC vs IND,Over 6.5 assists,AST,6.8,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 10 of 30,0.825,-0.02,Darius Garland,7,Reach,IND at LAC|ALL|Reach|All|9
+ALL|ALL|Reach|All|117,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Reach,GS at MIL|ALL|Reach|All|12
+ALL|ALL|Reach|All|118,C,Mikel Brown Jr.,BKN vs WSH,Over 2.5 assists,AST,3.8,8 of 10,15 of 20,Soft (30th),1.52,+ role up,Defense 24 of 30,0.825,0.2,Mikel Brown Jr.,3,Reach,
+ALL|ALL|Reach|All|119,C,Trae Young,WSH at BKN,Over 6.5 assists,AST,8.7,8 of 10,15 of 20,Soft (24th),1.52,,Defense 16 of 30,0.825,0.2,Trae Young,7,Reach,
+ALL|ALL|Reach|All|120,C,Cam Spencer,MEM vs PHX,Over 14.5 pts+reb,PR,19.4,8 of 10,15 of 20,Soft (24th),1.52,+ role up,Defense 21 of 30,0.825,0.22,Cam Spencer,15,Reach,PHX at MEM|ALL|Reach|All|9
 ,C,Darius Garland,LAC vs IND,Over 14.5 pts+reb,PR,21.5,7 of 10,17 of 20,Soft (29th),1.52,,Defense 10 of 30,0.825,0.3,Darius Garland,15,Reach,IND at LAC|ALL|Reach|All|10
-,C,Oso Ighodaro,PHX at MEM,Over 4.5 reb+ast,RA,7.5,8 of 10,17 of 20,Mid (15th),1.43,,Defense 6 of 30,0.825,0.33,Oso Ighodaro,5,Reach,PHX at MEM|ALL|Reach|All|11
-,C,Javon Small,MEM vs PHX,Over 9.5 pts+reb+ast,PRA,16.5,8 of 10,17 of 20,Mid (21st),1.43,,Defense 21 of 30,0.825,0.39,Javon Small,10,Reach,PHX at MEM|ALL|Reach|All|12
+,C,Oso Ighodaro,PHX at MEM,Over 4.5 reb+ast,RA,7.5,8 of 10,17 of 20,Mid (15th),1.43,,Defense 6 of 30,0.825,0.33,Oso Ighodaro,5,Reach,PHX at MEM|ALL|Reach|All|10
+,C,Javon Small,MEM vs PHX,Over 9.5 pts+reb+ast,PRA,16.5,8 of 10,17 of 20,Mid (21st),1.43,,Defense 21 of 30,0.825,0.39,Javon Small,10,Reach,PHX at MEM|ALL|Reach|All|11
 ,C,Brandon Ingram,LAC vs IND,Over 3.5 rebounds,REB,4.8,10 of 10,16 of 20,Mid (19th),1.31,questionable; role down,Defense 10 of 30,0.82,0.18,Brandon Ingram,4,Reach,IND at LAC|ALL|Reach|All|11
 ,C,Bam Adebayo,MIA vs SAC,Over 24.5 pts+reb,PR,29.4,8 of 10,16 of 20,Soft (25th),1.47,"big spread, game script risk",Defense 26 of 30,0.81,0.15,Bam Adebayo,25,Reach,SAC at MIA|ALL|Reach|All|9
 ,C,Kelly Oubre Jr.,IND at LAC,Over 2.5 rebounds,REB,3.9,9 of 10,16 of 20,Tough (8th),1.38,tough matchup,Defense 15 of 30,0.81,0.23,Kelly Oubre Jr.,3,Reach,IND at LAC|ALL|Reach|All|12
 ,C,Corey Kispert,ATL vs OKC,Over 9.5 pts+reb+ast,PRA,13.8,8 of 10,16 of 20,Soft (24th),1.47,B2B 3in4; + role up,Defense 20 of 30,0.81,0.28,Corey Kispert,10,Reach,OKC at ATL|ALL|Reach|All|11
 ,C,Pelle Larsson,MIA vs SAC,Over 7.5 points,PTS,11.3,8 of 10,16 of 20,Soft (26th),1.47,"big spread, game script risk",Defense 26 of 30,0.81,0.3,Pelle Larsson,8,Reach,SAC at MIA|ALL|Reach|All|10
 ,C,Jared McCain,OKC at ATL,Over 14.5 pts+reb+ast,PRA,20.9,8 of 10,16 of 20,Mid (10th),1.47,,Defense 7 of 30,0.8,0.28,Jared McCain,15,Reach,OKC at ATL|ALL|Reach|All|12
+,C,Oso Ighodaro,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.35,Oso Ighodaro,3,Reach,PHX at MEM|ALL|Reach|All|12
 ,C,Precious Achiuwa,SAC at MIA,Over 9.5 pts+reb,PR,15.2,9 of 10,17 of 20,Tough (1st),1.34,"tough matchup; big spread, game script risk",Defense 14 of 30,0.795,0.34,Precious Achiuwa,10,Reach,SAC at MIA|ALL|Reach|All|11
 ,C,Ryan Conwell,MIA vs SAC,Over 1.5 threes,THREES,2.3,9 of 10,15 of 20,Mid (20th),1.43,"big spread, game script risk",Defense 26 of 30,0.785,0.13,Ryan Conwell,2,Reach,SAC at MIA|ALL|Reach|All|12
 ALL|AST|Reach|All|1,B,Julius Randle,BKN vs WSH,Over 2.5 assists,AST,4.1,9 of 10,18 of 20,Mid (12th),1.31,,Defense 24 of 30,0.9,0.27,Julius Randle,3,Reach,WSH at BKN|AST|Reach|All|1
@@ -3144,7 +3142,6 @@ ALL|PA|Reach|All|40,C,Brandon Williams,GS at MIL,Over 9.5 pts+ast,PA,13.1,8 of 1
 ,D,Cam Spencer,MEM vs PHX,Over 19.5 pts+ast,PA,22.4,7 of 10,13 of 20,Mid (21st),1.74,+ role up,Defense 21 of 30,0.675,0.11,Cam Spencer,20,Reach,PHX at MEM|PA|Reach|All|3
 ,D,Jerami Grant,MEM vs PHX,Over 9.5 pts+ast,PA,12.8,7 of 10,14 of 20,Tough (6th),1.68,tough matchup,Defense 21 of 30,0.66,0.22,Jerami Grant,10,Reach,PHX at MEM|PA|Reach|All|4
 ,D,Cedric Coward,MEM vs PHX,Over 19.5 pts+ast,PA,22.4,7 of 10,13 of 20,Tough (6th),1.74,tough matchup,Defense 21 of 30,0.635,0.11,Cedric Coward,20,Reach,PHX at MEM|PA|Reach|All|5
-,D,Dillon Brooks,PHX at MEM,Over 14.5 pts+ast,PA,19.4,8 of 10,14 of 20,Tough (7th),1.57,tough matchup; questionable; role down,Defense 6 of 30,0.63,0.23,Dillon Brooks,15,Reach,PHX at MEM|PA|Reach|All|6
 ,D,Dyson Daniels,ATL vs OKC,Over 14.5 pts+ast,PA,15.5,7 of 10,12 of 20,Tough (5th),1.81,tough matchup; B2B 3in4,Defense 20 of 30,0.57,0.03,Dyson Daniels,15,Reach,OKC at ATL|PA|Reach|All|5
 ALL|PR|Reach|All|1,A,Zach Edey,MEM vs PHX,Over 9.5 pts+reb,PR,16.2,10 of 10,19 of 20,Mid (18th),1.22,,Defense 21 of 30,0.975,0.38,Zach Edey,10,Reach,PHX at MEM|PR|Reach|All|1
 ALL|PR|Reach|All|2,B,Zach LaVine,SAC at MIA,Over 14.5 pts+reb,PR,23.2,10 of 10,18 of 20,Soft (30th),1.24,"big spread, game script risk",Defense 14 of 30,0.96,0.35,Zach LaVine,15,Reach,SAC at MIA|PR|Reach|All|1
@@ -3190,7 +3187,6 @@ ALL|PR|Reach|All|40,C,Precious Achiuwa,SAC at MIA,Over 9.5 pts+reb,PR,15.2,9 of 
 ,C,Isaiah Joe,DET at BOS,Over 9.5 pts+reb,PR,14.5,9 of 10,15 of 20,Tough (1st),1.43,tough matchup; + role up,Defense 3 of 30,0.785,0.31,Isaiah Joe,10,Reach,DET at BOS|PR|Reach|All|3
 ,C,Onyeka Okongwu,ATL vs OKC,Over 14.5 pts+reb,PR,23.1,7 of 10,17 of 20,Soft (24th),1.52,B2B 3in4,Defense 20 of 30,0.785,0.35,Onyeka Okongwu,15,Reach,OKC at ATL|PR|Reach|All|4
 ,C,Payton Pritchard,BOS vs DET,Over 9.5 pts+reb,PR,15.8,8 of 10,17 of 20,Tough (6th),1.43,tough matchup,Defense 4 of 30,0.785,0.37,Payton Pritchard,10,Reach,DET at BOS|PR|Reach|All|4
-,C,Dillon Brooks,PHX at MEM,Over 14.5 pts+reb,PR,20.4,9 of 10,16 of 20,Mid (9th),1.38,questionable; role down,Defense 6 of 30,0.77,0.27,Dillon Brooks,15,Reach,PHX at MEM|PR|Reach|All|6
 ,C,Daniss Jenkins,DET at BOS,Over 14.5 pts+reb,PR,20.1,8 of 10,16 of 20,Tough (1st),1.47,tough matchup,Defense 3 of 30,0.76,0.25,Daniss Jenkins,15,Reach,DET at BOS|PR|Reach|All|5
 ,C,Kevin Huerter,DET at BOS,Over 9.5 pts+reb,PR,14.5,8 of 10,16 of 20,Tough (1st),1.47,tough matchup,Defense 3 of 30,0.76,0.31,Kevin Huerter,10,Reach,DET at BOS|PR|Reach|All|6
 ,C,Julian Champagnie,SA at NO,Over 9.5 pts+reb,PR,15.1,7 of 10,16 of 20,Soft (27th),1.57,"big spread, game script risk",Defense 23 of 30,0.76,0.34,Julian Champagnie,10,Reach,SA at NO|PR|Reach|All|4
@@ -3206,6 +3202,7 @@ ALL|PR|Reach|All|40,C,Precious Achiuwa,SAC at MIA,Over 9.5 pts+reb,PR,15.2,9 of 
 ,D,Kel'el Ware,MIL vs GS,Over 14.5 pts+reb,PR,19.6,9 of 10,13 of 20,Mid (20th),1.52,+ role up,Defense 25 of 30,0.775,0.23,Kel'el Ware,15,Reach,GS at MIL|PR|Reach|All|4
 ,D,Brandin Podziemski,GS at MIL,Over 19.5 pts+reb,PR,21.4,8 of 10,14 of 20,Mid (21st),1.57,,Defense 30 of 30,0.75,0.07,Brandin Podziemski,20,Reach,GS at MIL|PR|Reach|All|5
 ,D,Brandon Williams,GS at MIL,Over 9.5 pts+reb,PR,13.0,8 of 10,14 of 20,Mid (21st),1.57,,Defense 30 of 30,0.75,0.23,Brandon Williams,10,Reach,GS at MIL|PR|Reach|All|6
+,D,Devin Booker,PHX at MEM,Over 24.5 pts+reb,PR,28.6,7 of 10,14 of 20,Tough (8th),1.68,tough matchup,Defense 6 of 30,0.66,0.13,Devin Booker,25,Reach,PHX at MEM|PR|Reach|All|6
 ,D,Kelly Oubre Jr.,IND at LAC,Over 14.5 pts+reb,PR,18.4,7 of 10,14 of 20,Tough (5th),1.68,tough matchup,Defense 15 of 30,0.66,0.18,Kelly Oubre Jr.,15,Reach,IND at LAC|PR|Reach|All|6
 ALL|PRA|Reach|All|1,A,Immanuel Quickley,TOR vs HOU,Over 19.5 pts+reb+ast,PRA,28.7,10 of 10,19 of 20,Mid (12th),1.22,,Defense 8 of 30,0.975,0.3,Immanuel Quickley,20,Reach,HOU at TOR|PRA|Reach|All|1
 ALL|PRA|Reach|All|2,A,RJ Barrett,TOR vs HOU,Over 19.5 pts+reb+ast,PRA,30.6,10 of 10,19 of 20,Mid (14th),1.22,,Defense 8 of 30,0.975,0.35,RJ Barrett,20,Reach,HOU at TOR|PRA|Reach|All|2
@@ -3399,37 +3396,36 @@ ALL|REB|Reach|All|7,C,Mitchell Robinson,BOS vs DET,Over 4.5 rebounds,REB,6.3,9 o
 ALL|REB|Reach|All|8,C,Julian Champagnie,SA at NO,Over 3.5 rebounds,REB,4.9,9 of 10,16 of 20,Soft (29th),1.38,"big spread, game script risk",Defense 23 of 30,0.86,0.18,Julian Champagnie,4,Reach,SA at NO|REB|Reach|All|2
 ALL|REB|Reach|All|9,C,Zach LaVine,SAC at MIA,Over 2.5 rebounds,REB,3.8,9 of 10,16 of 20,Soft (27th),1.38,"big spread, game script risk",Defense 14 of 30,0.86,0.2,Zach LaVine,3,Reach,SAC at MIA|REB|Reach|All|1
 ALL|REB|Reach|All|10,C,Yaxel Lendeborg,GS at MIL,Over 6.5 rebounds,REB,7.2,8 of 10,16 of 20,Soft (24th),1.47,,Defense 30 of 30,0.85,0.03,Yaxel Lendeborg,7,Reach,GS at MIL|REB|Reach|All|1
-ALL|REB|Reach|All|11,C,Dillon Brooks,PHX at MEM,Over 1.5 rebounds,REB,3.2,9 of 10,19 of 20,Mid (13th),1.27,questionable; role down,Defense 6 of 30,0.845,0.38,Dillon Brooks,2,Reach,PHX at MEM|REB|Reach|All|1
-ALL|REB|Reach|All|12,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Reach,WSH at BKN|REB|Reach|All|1
-ALL|REB|Reach|All|13,C,Onyeka Okongwu,ATL vs OKC,Over 4.5 rebounds,REB,8.2,8 of 10,17 of 20,Soft (27th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.39,Onyeka Okongwu,5,Reach,OKC at ATL|REB|Reach|All|1
-ALL|REB|Reach|All|14,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Reach,GS at MIL|REB|Reach|All|2
-ALL|REB|Reach|All|15,C,Sam Hauser,BOS vs DET,Over 1.5 rebounds,REB,3.0,8 of 10,15 of 20,Soft (25th),1.52,+ role up,Defense 4 of 30,0.825,0.32,Sam Hauser,2,Reach,DET at BOS|REB|Reach|All|4
-ALL|REB|Reach|All|16,C,Brandon Ingram,LAC vs IND,Over 3.5 rebounds,REB,4.8,10 of 10,16 of 20,Mid (19th),1.31,questionable; role down,Defense 10 of 30,0.82,0.18,Brandon Ingram,4,Reach,IND at LAC|REB|Reach|All|3
-ALL|REB|Reach|All|17,C,Darius Acuff Jr.,SAC at MIA,Over 2.5 rebounds,REB,3.6,8 of 10,16 of 20,Soft (27th),1.47,"big spread, game script risk",Defense 14 of 30,0.81,0.18,Darius Acuff Jr.,3,Reach,SAC at MIA|REB|Reach|All|2
-ALL|REB|Reach|All|18,C,Kelly Oubre Jr.,IND at LAC,Over 2.5 rebounds,REB,3.9,9 of 10,16 of 20,Tough (8th),1.38,tough matchup,Defense 15 of 30,0.81,0.23,Kelly Oubre Jr.,3,Reach,IND at LAC|REB|Reach|All|4
-ALL|REB|Reach|All|19,C,Miles Bridges,PHX at MEM,Over 4.5 rebounds,REB,6.3,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.21,Miles Bridges,5,Reach,PHX at MEM|REB|Reach|All|2
-ALL|REB|Reach|All|20,C,Evan Mobley,CLE vs UTAH,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Mid (20th),1.47,,Defense 29 of 30,0.8,0.24,Evan Mobley,6,Reach,UTAH at CLE|REB|Reach|All|1
-ALL|REB|Reach|All|21,C,Kyle Kuzma,MIL vs GS,Over 2.5 rebounds,REB,4.2,8 of 10,16 of 20,Mid (22nd),1.47,,Defense 25 of 30,0.8,0.29,Kyle Kuzma,3,Reach,GS at MIL|REB|Reach|All|3
-ALL|REB|Reach|All|22,C,Amen Thompson,HOU at TOR,Over 4.5 rebounds,REB,7.1,8 of 10,16 of 20,Mid (9th),1.47,,Defense 17 of 30,0.8,0.3,Amen Thompson,5,Reach,HOU at TOR|REB|Reach|All|2
-ALL|REB|Reach|All|23,C,Jusuf Nurkic,UTAH at CLE,Over 6.5 rebounds,REB,10.4,7 of 10,16 of 20,Soft (24th),1.57,,Defense 28 of 30,0.8,0.33,Jusuf Nurkic,7,Reach,UTAH at CLE|REB|Reach|All|2
-ALL|REB|Reach|All|24,C,Ace Bailey,UTAH at CLE,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (17th),1.47,,Defense 28 of 30,0.8,0.35,Ace Bailey,3,Reach,UTAH at CLE|REB|Reach|All|3
-ALL|REB|Reach|All|25,C,Oso Ighodaro,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.35,Oso Ighodaro,3,Reach,PHX at MEM|REB|Reach|All|3
-ALL|REB|Reach|All|26,C,Trey Murphy III,BKN vs WSH,Over 3.5 rebounds,REB,4.7,8 of 10,17 of 20,Tough (2nd),1.43,tough matchup,Defense 24 of 30,0.785,0.15,Trey Murphy III,4,Reach,WSH at BKN|REB|Reach|All|2
-ALL|REB|Reach|All|27,C,Bam Adebayo,MIA vs SAC,Over 6.5 rebounds,REB,8.7,8 of 10,15 of 20,Soft (26th),1.52,"big spread, game script risk",Defense 26 of 30,0.785,0.19,Bam Adebayo,7,Reach,SAC at MIA|REB|Reach|All|3
-ALL|REB|Reach|All|28,C,Noah Clowney,BKN vs WSH,Over 2.5 rebounds,REB,3.8,9 of 10,15 of 20,Tough (2nd),1.43,tough matchup; + role up,Defense 24 of 30,0.785,0.2,Noah Clowney,3,Reach,WSH at BKN|REB|Reach|All|3
-ALL|REB|Reach|All|29,C,Zuby Ejiofor,ATL vs OKC,Over 2.5 rebounds,REB,3.8,8 of 10,15 of 20,Soft (27th),1.52,B2B 3in4,Defense 20 of 30,0.785,0.2,Zuby Ejiofor,3,Reach,OKC at ATL|REB|Reach|All|2
-ALL|REB|Reach|All|30,C,Trae Young,WSH at BKN,Over 1.5 rebounds,REB,2.2,8 of 10,15 of 20,Mid (19th),1.52,,Defense 16 of 30,0.775,0.11,Trae Young,2,Reach,WSH at BKN|REB|Reach|All|4
-ALL|REB|Reach|All|31,C,James Harden,CLE vs UTAH,Over 3.5 rebounds,REB,4.7,8 of 10,15 of 20,Mid (18th),1.52,,Defense 29 of 30,0.775,0.14,James Harden,4,Reach,UTAH at CLE|REB|Reach|All|4
-ALL|REB|Reach|All|32,C,Zach Edey,MEM vs PHX,Over 5.5 rebounds,REB,7.0,8 of 10,15 of 20,Mid (17th),1.52,,Defense 21 of 30,0.775,0.14,Zach Edey,6,Reach,PHX at MEM|REB|Reach|All|4
-ALL|REB|Reach|All|33,C,Isaiah Hartenstein,OKC at ATL,Over 8.5 rebounds,REB,11.2,7 of 10,15 of 20,Soft (30th),1.62,,Defense 7 of 30,0.775,0.2,Isaiah Hartenstein,9,Reach,OKC at ATL|REB|Reach|All|3
-ALL|REB|Reach|All|34,C,Meleek Thomas,CLE vs UTAH,Over 1.5 rebounds,REB,2.6,8 of 10,15 of 20,Mid (18th),1.52,,Defense 29 of 30,0.775,0.23,Meleek Thomas,2,Reach,UTAH at CLE|REB|Reach|All|5
-ALL|REB|Reach|All|35,C,Baylor Scheierman,BOS vs DET,Over 2.5 rebounds,REB,4.5,8 of 10,15 of 20,Mid (11th),1.52,+ role up,Defense 4 of 30,0.775,0.33,Baylor Scheierman,3,Reach,DET at BOS|REB|Reach|All|5
-ALL|REB|Reach|All|36,C,Stephon Castle,SA at NO,Over 3.5 rebounds,REB,5.2,9 of 10,16 of 20,Tough (7th),1.38,"tough matchup; big spread, game script risk",Defense 23 of 30,0.77,0.23,Stephon Castle,4,Reach,SA at NO|REB|Reach|All|3
-ALL|REB|Reach|All|37,C,AJ Dybantsa,WSH at BKN,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Tough (4th),1.47,tough matchup,Defense 16 of 30,0.76,0.24,AJ Dybantsa,6,Reach,WSH at BKN|REB|Reach|All|5
-ALL|REB|Reach|All|38,C,Immanuel Quickley,TOR vs HOU,Over 2.5 rebounds,REB,4.1,8 of 10,16 of 20,Tough (1st),1.47,tough matchup,Defense 8 of 30,0.76,0.27,Immanuel Quickley,3,Reach,HOU at TOR|REB|Reach|All|3
-ALL|REB|Reach|All|39,C,Herbert Jones,NO vs SA,Over 1.5 rebounds,REB,2.9,8 of 10,16 of 20,Mid (18th),1.47,"big spread, game script risk",Defense 5 of 30,0.76,0.3,Herbert Jones,2,Reach,SA at NO|REB|Reach|All|4
-ALL|REB|Reach|All|40,C,Jordan Goodwin,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Tough (3rd),1.47,tough matchup,Defense 6 of 30,0.76,0.36,Jordan Goodwin,3,Reach,PHX at MEM|REB|Reach|All|5
-,C,Daniss Jenkins,DET at BOS,Over 1.5 rebounds,REB,3.3,8 of 10,16 of 20,Tough (5th),1.47,tough matchup,Defense 3 of 30,0.76,0.39,Daniss Jenkins,2,Reach,DET at BOS|REB|Reach|All|6
+ALL|REB|Reach|All|11,C,Alex Sarr,WSH at BKN,Over 3.5 rebounds,REB,6.1,9 of 10,17 of 20,Tough (3rd),1.34,tough matchup,Defense 16 of 30,0.835,0.34,Alex Sarr,4,Reach,WSH at BKN|REB|Reach|All|1
+ALL|REB|Reach|All|12,C,Onyeka Okongwu,ATL vs OKC,Over 4.5 rebounds,REB,8.2,8 of 10,17 of 20,Soft (27th),1.43,B2B 3in4,Defense 20 of 30,0.835,0.39,Onyeka Okongwu,5,Reach,OKC at ATL|REB|Reach|All|1
+ALL|REB|Reach|All|13,C,Will Richard,GS at MIL,Over 1.5 rebounds,REB,2.5,8 of 10,15 of 20,Soft (23rd),1.52,,Defense 30 of 30,0.825,0.18,Will Richard,2,Reach,GS at MIL|REB|Reach|All|2
+ALL|REB|Reach|All|14,C,Sam Hauser,BOS vs DET,Over 1.5 rebounds,REB,3.0,8 of 10,15 of 20,Soft (25th),1.52,+ role up,Defense 4 of 30,0.825,0.32,Sam Hauser,2,Reach,DET at BOS|REB|Reach|All|4
+ALL|REB|Reach|All|15,C,Brandon Ingram,LAC vs IND,Over 3.5 rebounds,REB,4.8,10 of 10,16 of 20,Mid (19th),1.31,questionable; role down,Defense 10 of 30,0.82,0.18,Brandon Ingram,4,Reach,IND at LAC|REB|Reach|All|3
+ALL|REB|Reach|All|16,C,Darius Acuff Jr.,SAC at MIA,Over 2.5 rebounds,REB,3.6,8 of 10,16 of 20,Soft (27th),1.47,"big spread, game script risk",Defense 14 of 30,0.81,0.18,Darius Acuff Jr.,3,Reach,SAC at MIA|REB|Reach|All|2
+ALL|REB|Reach|All|17,C,Kelly Oubre Jr.,IND at LAC,Over 2.5 rebounds,REB,3.9,9 of 10,16 of 20,Tough (8th),1.38,tough matchup,Defense 15 of 30,0.81,0.23,Kelly Oubre Jr.,3,Reach,IND at LAC|REB|Reach|All|4
+ALL|REB|Reach|All|18,C,Miles Bridges,PHX at MEM,Over 4.5 rebounds,REB,6.3,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.21,Miles Bridges,5,Reach,PHX at MEM|REB|Reach|All|1
+ALL|REB|Reach|All|19,C,Evan Mobley,CLE vs UTAH,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Mid (20th),1.47,,Defense 29 of 30,0.8,0.24,Evan Mobley,6,Reach,UTAH at CLE|REB|Reach|All|1
+ALL|REB|Reach|All|20,C,Kyle Kuzma,MIL vs GS,Over 2.5 rebounds,REB,4.2,8 of 10,16 of 20,Mid (22nd),1.47,,Defense 25 of 30,0.8,0.29,Kyle Kuzma,3,Reach,GS at MIL|REB|Reach|All|3
+ALL|REB|Reach|All|21,C,Amen Thompson,HOU at TOR,Over 4.5 rebounds,REB,7.1,8 of 10,16 of 20,Mid (9th),1.47,,Defense 17 of 30,0.8,0.3,Amen Thompson,5,Reach,HOU at TOR|REB|Reach|All|2
+ALL|REB|Reach|All|22,C,Jusuf Nurkic,UTAH at CLE,Over 6.5 rebounds,REB,10.4,7 of 10,16 of 20,Soft (24th),1.57,,Defense 28 of 30,0.8,0.33,Jusuf Nurkic,7,Reach,UTAH at CLE|REB|Reach|All|2
+ALL|REB|Reach|All|23,C,Ace Bailey,UTAH at CLE,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (17th),1.47,,Defense 28 of 30,0.8,0.35,Ace Bailey,3,Reach,UTAH at CLE|REB|Reach|All|3
+ALL|REB|Reach|All|24,C,Oso Ighodaro,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Mid (13th),1.47,,Defense 6 of 30,0.8,0.35,Oso Ighodaro,3,Reach,PHX at MEM|REB|Reach|All|2
+ALL|REB|Reach|All|25,C,Trey Murphy III,BKN vs WSH,Over 3.5 rebounds,REB,4.7,8 of 10,17 of 20,Tough (2nd),1.43,tough matchup,Defense 24 of 30,0.785,0.15,Trey Murphy III,4,Reach,WSH at BKN|REB|Reach|All|2
+ALL|REB|Reach|All|26,C,Bam Adebayo,MIA vs SAC,Over 6.5 rebounds,REB,8.7,8 of 10,15 of 20,Soft (26th),1.52,"big spread, game script risk",Defense 26 of 30,0.785,0.19,Bam Adebayo,7,Reach,SAC at MIA|REB|Reach|All|3
+ALL|REB|Reach|All|27,C,Noah Clowney,BKN vs WSH,Over 2.5 rebounds,REB,3.8,9 of 10,15 of 20,Tough (2nd),1.43,tough matchup; + role up,Defense 24 of 30,0.785,0.2,Noah Clowney,3,Reach,WSH at BKN|REB|Reach|All|3
+ALL|REB|Reach|All|28,C,Zuby Ejiofor,ATL vs OKC,Over 2.5 rebounds,REB,3.8,8 of 10,15 of 20,Soft (27th),1.52,B2B 3in4,Defense 20 of 30,0.785,0.2,Zuby Ejiofor,3,Reach,OKC at ATL|REB|Reach|All|2
+ALL|REB|Reach|All|29,C,Trae Young,WSH at BKN,Over 1.5 rebounds,REB,2.2,8 of 10,15 of 20,Mid (19th),1.52,,Defense 16 of 30,0.775,0.11,Trae Young,2,Reach,WSH at BKN|REB|Reach|All|4
+ALL|REB|Reach|All|30,C,James Harden,CLE vs UTAH,Over 3.5 rebounds,REB,4.7,8 of 10,15 of 20,Mid (18th),1.52,,Defense 29 of 30,0.775,0.14,James Harden,4,Reach,UTAH at CLE|REB|Reach|All|4
+ALL|REB|Reach|All|31,C,Zach Edey,MEM vs PHX,Over 5.5 rebounds,REB,7.0,8 of 10,15 of 20,Mid (17th),1.52,,Defense 21 of 30,0.775,0.14,Zach Edey,6,Reach,PHX at MEM|REB|Reach|All|3
+ALL|REB|Reach|All|32,C,Isaiah Hartenstein,OKC at ATL,Over 8.5 rebounds,REB,11.2,7 of 10,15 of 20,Soft (30th),1.62,,Defense 7 of 30,0.775,0.2,Isaiah Hartenstein,9,Reach,OKC at ATL|REB|Reach|All|3
+ALL|REB|Reach|All|33,C,Meleek Thomas,CLE vs UTAH,Over 1.5 rebounds,REB,2.6,8 of 10,15 of 20,Mid (18th),1.52,,Defense 29 of 30,0.775,0.23,Meleek Thomas,2,Reach,UTAH at CLE|REB|Reach|All|5
+ALL|REB|Reach|All|34,C,Baylor Scheierman,BOS vs DET,Over 2.5 rebounds,REB,4.5,8 of 10,15 of 20,Mid (11th),1.52,+ role up,Defense 4 of 30,0.775,0.33,Baylor Scheierman,3,Reach,DET at BOS|REB|Reach|All|5
+ALL|REB|Reach|All|35,C,Stephon Castle,SA at NO,Over 3.5 rebounds,REB,5.2,9 of 10,16 of 20,Tough (7th),1.38,"tough matchup; big spread, game script risk",Defense 23 of 30,0.77,0.23,Stephon Castle,4,Reach,SA at NO|REB|Reach|All|3
+ALL|REB|Reach|All|36,C,AJ Dybantsa,WSH at BKN,Over 5.5 rebounds,REB,7.8,8 of 10,16 of 20,Tough (4th),1.47,tough matchup,Defense 16 of 30,0.76,0.24,AJ Dybantsa,6,Reach,WSH at BKN|REB|Reach|All|5
+ALL|REB|Reach|All|37,C,Immanuel Quickley,TOR vs HOU,Over 2.5 rebounds,REB,4.1,8 of 10,16 of 20,Tough (1st),1.47,tough matchup,Defense 8 of 30,0.76,0.27,Immanuel Quickley,3,Reach,HOU at TOR|REB|Reach|All|3
+ALL|REB|Reach|All|38,C,Herbert Jones,NO vs SA,Over 1.5 rebounds,REB,2.9,8 of 10,16 of 20,Mid (18th),1.47,"big spread, game script risk",Defense 5 of 30,0.76,0.3,Herbert Jones,2,Reach,SA at NO|REB|Reach|All|4
+ALL|REB|Reach|All|39,C,Jordan Goodwin,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 10,16 of 20,Tough (3rd),1.47,tough matchup,Defense 6 of 30,0.76,0.36,Jordan Goodwin,3,Reach,PHX at MEM|REB|Reach|All|4
+ALL|REB|Reach|All|40,C,Daniss Jenkins,DET at BOS,Over 1.5 rebounds,REB,3.3,8 of 10,16 of 20,Tough (5th),1.47,tough matchup,Defense 3 of 30,0.76,0.39,Daniss Jenkins,2,Reach,DET at BOS|REB|Reach|All|6
 ,C,Alperen Sengun,HOU at TOR,Over 6.5 rebounds,REB,8.7,7 of 10,16 of 20,Mid (22nd),1.57,,Defense 17 of 30,0.75,0.2,Alperen Sengun,7,Reach,HOU at TOR|REB|Reach|All|4
 ,C,Marcus Smart,HOU at TOR,Over 1.5 rebounds,REB,2.5,7 of 10,16 of 20,Mid (9th),1.57,,Defense 17 of 30,0.75,0.2,Marcus Smart,2,Reach,HOU at TOR|REB|Reach|All|5
 ,C,Fred VanVleet,HOU at TOR,Over 1.5 rebounds,REB,2.6,7 of 10,16 of 20,Mid (9th),1.57,,Defense 17 of 30,0.75,0.25,Fred VanVleet,2,Reach,HOU at TOR|REB|Reach|All|6
@@ -3440,9 +3436,10 @@ ALL|REB|Reach|All|40,C,Jordan Goodwin,PHX at MEM,Over 2.5 rebounds,REB,4.7,8 of 
 ,C,Leaky Black,SAC at MIA,Over 1.5 rebounds,REB,3.1,8 of 10,15 of 20,Mid (11th),1.52,"big spread, game script risk",Defense 14 of 30,0.735,0.35,Leaky Black,2,Reach,SAC at MIA|REB|Reach|All|4
 ,C,Domantas Sabonis,SAC at MIA,Over 9.5 rebounds,REB,12.2,8 of 10,16 of 20,Mid (11th),1.47,"role down; big spread, game script risk",Defense 14 of 30,0.72,0.18,Domantas Sabonis,10,Reach,SAC at MIA|REB|Reach|All|5
 ,C,Davion Mitchell,MIA vs SAC,Over 1.5 rebounds,REB,2.8,7 of 10,16 of 20,Mid (21st),1.57,"big spread, game script risk",Defense 26 of 30,0.71,0.29,Davion Mitchell,2,Reach,SAC at MIA|REB|Reach|All|6
-,C,Cedric Coward,MEM vs PHX,Over 5.5 rebounds,REB,7.7,7 of 10,15 of 20,Tough (8th),1.62,tough matchup,Defense 21 of 30,0.685,0.22,Cedric Coward,6,Reach,PHX at MEM|REB|Reach|All|6
+,C,Cedric Coward,MEM vs PHX,Over 5.5 rebounds,REB,7.7,7 of 10,15 of 20,Tough (8th),1.62,tough matchup,Defense 21 of 30,0.685,0.22,Cedric Coward,6,Reach,PHX at MEM|REB|Reach|All|5
 ,C,Shai Gilgeous-Alexander,OKC at ATL,Over 2.5 rebounds,REB,4.0,7 of 10,15 of 20,Tough (6th),1.62,tough matchup,Defense 7 of 30,0.685,0.26,Shai Gilgeous-Alexander,3,Reach,OKC at ATL|REB|Reach|All|5
 ,C,Ryan Rollins,MIL vs GS,Over 2.5 rebounds,REB,4.2,7 of 10,15 of 20,Tough (4th),1.62,tough matchup,Defense 25 of 30,0.685,0.28,Ryan Rollins,3,Reach,GS at MIL|REB|Reach|All|4
+,C,Devin Booker,PHX at MEM,Over 1.5 rebounds,REB,2.8,7 of 10,15 of 20,Tough (3rd),1.62,tough matchup,Defense 6 of 30,0.685,0.29,Devin Booker,2,Reach,PHX at MEM|REB|Reach|All|6
 ,C,Jaylin Williams,OKC at ATL,Over 2.5 rebounds,REB,4.3,7 of 10,16 of 20,Tough (5th),1.57,tough matchup; questionable,Defense 7 of 30,0.67,0.3,Jaylin Williams,3,Reach,OKC at ATL|REB|Reach|All|6
 ,C,Kasparas Jakucionis,MIL vs GS,Over 1.5 rebounds,REB,2.5,7 of 10,15 of 20,Tough (4th),1.62,tough matchup; role down,Defense 25 of 30,0.645,0.18,Kasparas Jakucionis,2,Reach,GS at MIL|REB|Reach|All|5
 ,D,Julius Randle,BKN vs WSH,Over 4.5 rebounds,REB,5.8,10 of 10,14 of 20,Tough (2nd),1.38,tough matchup,Defense 24 of 30,0.81,0.15,Julius Randle,5,Reach,WSH at BKN|REB|Reach|All|6
@@ -3516,28 +3513,28 @@ ALL|THREES|Reach|All|23,C,Emanuel Sharp,SAC at MIA,Over 0.5 threes,THREES,1.2,7 
 ALL|THREES|Reach|All|24,C,Klay Thompson,MIA vs SAC,Over 2.5 threes,THREES,3.8,8 of 10,15 of 20,Mid (20th),1.52,"big spread, game script risk",Defense 26 of 30,0.735,0.2,Klay Thompson,3,Reach,SAC at MIA|THREES|Reach|All|5
 ALL|THREES|Reach|All|25,C,Fred VanVleet,HOU at TOR,Over 1.5 threes,THREES,2.6,7 of 10,17 of 20,Tough (3rd),1.52,tough matchup,Defense 17 of 30,0.735,0.25,Fred VanVleet,2,Reach,HOU at TOR|THREES|Reach|All|1
 ALL|THREES|Reach|All|26,C,Peyton Watson,CLE vs UTAH,Over 0.5 threes,THREES,1.3,7 of 10,15 of 20,Mid (21st),1.62,,Defense 29 of 30,0.725,0.23,Peyton Watson,1,Reach,UTAH at CLE|THREES|Reach|All|3
-ALL|THREES|Reach|All|27,C,Bobby Portis,MIA vs SAC,Over 0.5 threes,THREES,1.2,8 of 10,16 of 20,Tough (6th),1.47,"tough matchup; big spread, game script risk",Defense 26 of 30,0.72,0.17,Bobby Portis,1,Reach,SAC at MIA|THREES|Reach|All|6
-ALL|THREES|Reach|All|28,C,Alex Sarr,WSH at BKN,Over 0.5 threes,THREES,1.4,7 of 10,16 of 20,Tough (7th),1.57,tough matchup,Defense 16 of 30,0.71,0.29,Alex Sarr,1,Reach,WSH at BKN|THREES|Reach|All|4
-ALL|THREES|Reach|All|29,C,Jared McCain,OKC at ATL,Over 1.5 threes,THREES,2.6,7 of 10,15 of 20,Tough (6th),1.62,tough matchup,Defense 7 of 30,0.685,0.23,Jared McCain,2,Reach,OKC at ATL|THREES|Reach|All|4
-ALL|THREES|Reach|All|30,C,Andrew Wiggins,MIA vs SAC,Over 0.5 threes,THREES,1.1,8 of 10,16 of 20,Tough (6th),1.47,"tough matchup; role down; big spread, game script risk",Defense 26 of 30,0.68,0.13,Andrew Wiggins,1,Reach,
-ALL|THREES|Reach|All|31,D,Trey Murphy III,BKN vs WSH,Over 1.5 threes,THREES,2.5,8 of 10,14 of 20,Soft (26th),1.57,,Defense 24 of 30,0.8,0.2,Trey Murphy III,2,Reach,WSH at BKN|THREES|Reach|All|5
-ALL|THREES|Reach|All|32,D,Devin Vassell,SA at NO,Over 1.5 threes,THREES,2.1,8 of 10,14 of 20,Soft (29th),1.57,"big spread, game script risk",Defense 23 of 30,0.76,0.05,Devin Vassell,2,Reach,SA at NO|THREES|Reach|All|4
-ALL|THREES|Reach|All|33,D,Obi Toppin,IND at LAC,Over 0.5 threes,THREES,1.3,8 of 10,14 of 20,Mid (21st),1.57,,Defense 15 of 30,0.75,0.23,Obi Toppin,1,Reach,IND at LAC|THREES|Reach|All|1
-ALL|THREES|Reach|All|34,D,Mikel Brown Jr.,BKN vs WSH,Over 1.5 threes,THREES,2.6,8 of 10,14 of 20,Mid (12th),1.57,+ role up,Defense 24 of 30,0.75,0.25,Mikel Brown Jr.,2,Reach,WSH at BKN|THREES|Reach|All|6
-ALL|THREES|Reach|All|35,D,Isaiah Joe,DET at BOS,Over 1.5 threes,THREES,2.5,9 of 10,13 of 20,Tough (2nd),1.52,tough matchup; + role up,Defense 3 of 30,0.735,0.2,Isaiah Joe,2,Reach,DET at BOS|THREES|Reach|All|3
-ALL|THREES|Reach|All|36,D,Julius Randle,BKN vs WSH,Over 1.5 threes,THREES,1.8,7 of 10,13 of 20,Soft (26th),1.74,,Defense 24 of 30,0.725,-0.11,Julius Randle,2,Reach,
-ALL|THREES|Reach|All|37,D,Brandin Podziemski,GS at MIL,Over 2.5 threes,THREES,2.8,7 of 10,13 of 20,Soft (28th),1.74,,Defense 30 of 30,0.725,-0.07,Brandin Podziemski,3,Reach,GS at MIL|THREES|Reach|All|5
-ALL|THREES|Reach|All|38,D,Kel'el Ware,MIL vs GS,Over 0.5 threes,THREES,1.0,7 of 10,13 of 20,Soft (25th),1.74,+ role up,Defense 25 of 30,0.725,0.0,Kel'el Ware,1,Reach,GS at MIL|THREES|Reach|All|6
-ALL|THREES|Reach|All|39,D,Aaron Nesmith,IND at LAC,Over 0.5 threes,THREES,1.6,8 of 10,13 of 20,Mid (9th),1.62,,Defense 15 of 30,0.725,0.39,Aaron Nesmith,1,Reach,IND at LAC|THREES|Reach|All|2
-ALL|THREES|Reach|All|40,D,Dejounte Murray,PHX at MEM,Over 0.5 threes,THREES,0.9,8 of 10,14 of 20,Mid (14th),1.57,role down,Defense 6 of 30,0.71,-0.11,Dejounte Murray,1,Reach,PHX at MEM|THREES|Reach|All|3
+ALL|THREES|Reach|All|27,C,Luke Kennard,PHX at MEM,Over 0.5 threes,THREES,1.5,7 of 10,15 of 20,Mid (14th),1.62,,Defense 6 of 30,0.725,0.33,Luke Kennard,1,Reach,PHX at MEM|THREES|Reach|All|3
+ALL|THREES|Reach|All|28,C,Bobby Portis,MIA vs SAC,Over 0.5 threes,THREES,1.2,8 of 10,16 of 20,Tough (6th),1.47,"tough matchup; big spread, game script risk",Defense 26 of 30,0.72,0.17,Bobby Portis,1,Reach,SAC at MIA|THREES|Reach|All|6
+ALL|THREES|Reach|All|29,C,Alex Sarr,WSH at BKN,Over 0.5 threes,THREES,1.4,7 of 10,16 of 20,Tough (7th),1.57,tough matchup,Defense 16 of 30,0.71,0.29,Alex Sarr,1,Reach,WSH at BKN|THREES|Reach|All|4
+ALL|THREES|Reach|All|30,C,Jared McCain,OKC at ATL,Over 1.5 threes,THREES,2.6,7 of 10,15 of 20,Tough (6th),1.62,tough matchup,Defense 7 of 30,0.685,0.23,Jared McCain,2,Reach,OKC at ATL|THREES|Reach|All|4
+ALL|THREES|Reach|All|31,C,Andrew Wiggins,MIA vs SAC,Over 0.5 threes,THREES,1.1,8 of 10,16 of 20,Tough (6th),1.47,"tough matchup; role down; big spread, game script risk",Defense 26 of 30,0.68,0.13,Andrew Wiggins,1,Reach,
+ALL|THREES|Reach|All|32,D,Trey Murphy III,BKN vs WSH,Over 1.5 threes,THREES,2.5,8 of 10,14 of 20,Soft (26th),1.57,,Defense 24 of 30,0.8,0.2,Trey Murphy III,2,Reach,WSH at BKN|THREES|Reach|All|5
+ALL|THREES|Reach|All|33,D,Devin Vassell,SA at NO,Over 1.5 threes,THREES,2.1,8 of 10,14 of 20,Soft (29th),1.57,"big spread, game script risk",Defense 23 of 30,0.76,0.05,Devin Vassell,2,Reach,SA at NO|THREES|Reach|All|4
+ALL|THREES|Reach|All|34,D,Obi Toppin,IND at LAC,Over 0.5 threes,THREES,1.3,8 of 10,14 of 20,Mid (21st),1.57,,Defense 15 of 30,0.75,0.23,Obi Toppin,1,Reach,IND at LAC|THREES|Reach|All|1
+ALL|THREES|Reach|All|35,D,Mikel Brown Jr.,BKN vs WSH,Over 1.5 threes,THREES,2.6,8 of 10,14 of 20,Mid (12th),1.57,+ role up,Defense 24 of 30,0.75,0.25,Mikel Brown Jr.,2,Reach,WSH at BKN|THREES|Reach|All|6
+ALL|THREES|Reach|All|36,D,Isaiah Joe,DET at BOS,Over 1.5 threes,THREES,2.5,9 of 10,13 of 20,Tough (2nd),1.52,tough matchup; + role up,Defense 3 of 30,0.735,0.2,Isaiah Joe,2,Reach,DET at BOS|THREES|Reach|All|3
+ALL|THREES|Reach|All|37,D,Julius Randle,BKN vs WSH,Over 1.5 threes,THREES,1.8,7 of 10,13 of 20,Soft (26th),1.74,,Defense 24 of 30,0.725,-0.11,Julius Randle,2,Reach,
+ALL|THREES|Reach|All|38,D,Brandin Podziemski,GS at MIL,Over 2.5 threes,THREES,2.8,7 of 10,13 of 20,Soft (28th),1.74,,Defense 30 of 30,0.725,-0.07,Brandin Podziemski,3,Reach,GS at MIL|THREES|Reach|All|5
+ALL|THREES|Reach|All|39,D,Kel'el Ware,MIL vs GS,Over 0.5 threes,THREES,1.0,7 of 10,13 of 20,Soft (25th),1.74,+ role up,Defense 25 of 30,0.725,0.0,Kel'el Ware,1,Reach,GS at MIL|THREES|Reach|All|6
+ALL|THREES|Reach|All|40,D,Aaron Nesmith,IND at LAC,Over 0.5 threes,THREES,1.6,8 of 10,13 of 20,Mid (9th),1.62,,Defense 15 of 30,0.725,0.39,Aaron Nesmith,1,Reach,IND at LAC|THREES|Reach|All|2
+,D,Dejounte Murray,PHX at MEM,Over 0.5 threes,THREES,0.9,8 of 10,14 of 20,Mid (14th),1.57,role down,Defense 6 of 30,0.71,-0.11,Dejounte Murray,1,Reach,PHX at MEM|THREES|Reach|All|4
 ,D,Carter Bryant,SA at NO,Over 0.5 threes,THREES,1.1,8 of 10,14 of 20,Mid (11th),1.57,"+ role up; big spread, game script risk",Defense 23 of 30,0.71,0.13,Carter Bryant,1,Reach,SA at NO|THREES|Reach|All|5
 ,D,Daniss Jenkins,DET at BOS,Over 1.5 threes,THREES,2.7,8 of 10,14 of 20,Tough (2nd),1.57,tough matchup,Defense 3 of 30,0.71,0.26,Daniss Jenkins,2,Reach,DET at BOS|THREES|Reach|All|4
 ,D,Cam Thomas,UTAH at CLE,Over 0.5 threes,THREES,0.8,7 of 10,12 of 20,Soft (24th),1.81,,Defense 28 of 30,0.7,-0.18,Cam Thomas,1,Reach,UTAH at CLE|THREES|Reach|All|4
-,D,Devin Booker,PHX at MEM,Over 1.5 threes,THREES,2.3,7 of 10,14 of 20,Mid (14th),1.68,,Defense 6 of 30,0.7,0.13,Devin Booker,2,Reach,PHX at MEM|THREES|Reach|All|4
+,D,Devin Booker,PHX at MEM,Over 1.5 threes,THREES,2.3,7 of 10,14 of 20,Mid (14th),1.68,,Defense 6 of 30,0.7,0.13,Devin Booker,2,Reach,PHX at MEM|THREES|Reach|All|5
 ,D,Brice Sensabaugh,UTAH at CLE,Over 1.5 threes,THREES,2.4,8 of 10,12 of 20,Mid (22nd),1.68,,Defense 28 of 30,0.7,0.15,Brice Sensabaugh,2,Reach,UTAH at CLE|THREES|Reach|All|5
-,D,Javon Small,MEM vs PHX,Over 0.5 threes,THREES,1.3,7 of 10,14 of 20,Mid (19th),1.68,,Defense 21 of 30,0.7,0.23,Javon Small,1,Reach,PHX at MEM|THREES|Reach|All|5
+,D,Javon Small,MEM vs PHX,Over 0.5 threes,THREES,1.3,7 of 10,14 of 20,Mid (19th),1.68,,Defense 21 of 30,0.7,0.23,Javon Small,1,Reach,PHX at MEM|THREES|Reach|All|6
 ,D,James Harden,CLE vs UTAH,Over 2.5 threes,THREES,3.0,7 of 10,13 of 20,Mid (21st),1.74,,Defense 29 of 30,0.675,0.0,James Harden,3,Reach,UTAH at CLE|THREES|Reach|All|6
-,D,Cam Spencer,MEM vs PHX,Over 1.5 threes,THREES,2.4,7 of 10,13 of 20,Mid (19th),1.74,+ role up,Defense 21 of 30,0.675,0.15,Cam Spencer,2,Reach,PHX at MEM|THREES|Reach|All|6
 ,D,Payton Pritchard,BOS vs DET,Over 1.5 threes,THREES,2.2,7 of 10,14 of 20,Tough (3rd),1.68,tough matchup,Defense 4 of 30,0.66,0.11,Payton Pritchard,2,Reach,DET at BOS|THREES|Reach|All|5
 ,D,Sam Hauser,BOS vs DET,Over 1.5 threes,THREES,2.3,7 of 10,14 of 20,Tough (2nd),1.68,tough matchup; + role up,Defense 4 of 30,0.66,0.13,Sam Hauser,2,Reach,DET at BOS|THREES|Reach|All|6
 ,D,Shai Gilgeous-Alexander,OKC at ATL,Over 1.5 threes,THREES,2.4,7 of 10,14 of 20,Tough (6th),1.68,tough matchup,Defense 7 of 30,0.66,0.15,Shai Gilgeous-Alexander,2,Reach,OKC at ATL|THREES|Reach|All|5

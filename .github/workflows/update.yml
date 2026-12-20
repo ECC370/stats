@@ -24,6 +24,11 @@ jobs:
       - name: NBA data
         run: python scripts/fetch_nba.py
         continue-on-error: true
+      - name: FanDuel odds
+        run: python scripts/odds.py
+        continue-on-error: true
+        env:
+          FD_ODDS_KEY: ${{ secrets.FD_ODDS_KEY }}
       - name: Save changes
         run: |
           git config user.name "stats bot"

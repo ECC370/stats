@@ -34,8 +34,8 @@ Giannis Antetokounmpo,F,MIA,SAC,,PTS,10+,44,1.0,26.9
 Giannis Antetokounmpo,F,MIA,SAC,,REB,4+,44,1.0,11.5
 Giannis Antetokounmpo,F,MIA,SAC,,PA,15+,44,1.0,32.0
 Dylan Harper,G,SA,NO,,PTS,5+,42,1.0,16.9
-Jalen Duren,C,DET,BOS,Questionable,PRA,10+,42,1.0,30.2
-Jalen Duren,C,DET,BOS,Questionable,PR,10+,42,1.0,28.0
+Jalen Duren,C,DET,BOS,Out,PRA,10+,42,1.0,30.2
+Jalen Duren,C,DET,BOS,Out,PR,10+,42,1.0,28.0
 Maxime Raynaud,C,SAC,MIA,,REB,2+,42,1.0,8.0
 Jayson Tatum,F,BOS,DET,,AST,3+,40,1.0,7.0
 Jayson Tatum,F,BOS,DET,,PA,20+,40,1.0,32.9
@@ -45,10 +45,10 @@ Brandin Podziemski,G,GS,MIL,,PR,10+,38,1.0,22.8
 Trae Young,G,WSH,BKN,,RA,5+,38,1.0,11.2
 Zach LaVine,G,SAC,MIA,,PA,10+,38,1.0,21.7
 Kyshawn George,F,WSH,BKN,,PRA,10+,37,1.0,23.9
-Davion Mitchell,G,MIA,SAC,Questionable,PTS,5+,34,1.0,15.5
-Davion Mitchell,G,MIA,SAC,Questionable,PRA,15+,34,1.0,26.4
-Davion Mitchell,G,MIA,SAC,Questionable,PR,10+,34,1.0,18.1
-Davion Mitchell,G,MIA,SAC,Questionable,PA,10+,34,1.0,23.8
+Davion Mitchell,G,MIA,SAC,,PTS,5+,34,1.0,15.5
+Davion Mitchell,G,MIA,SAC,,PRA,15+,34,1.0,26.4
+Davion Mitchell,G,MIA,SAC,,PR,10+,34,1.0,18.1
+Davion Mitchell,G,MIA,SAC,,PA,10+,34,1.0,23.8
 Devin Vassell,G,SA,NO,,REB,2+,34,1.0,4.2
 Keyonte George,G,UTAH,CLE,,PR,10+,34,1.0,24.1
 Ty Jerome,G,MEM,PHX,Out,PTS,10+,34,1.0,20.9
@@ -110,12 +110,12 @@ Anthony Davis,F,WSH,BKN,Questionable,PTS,10+,22,1.0,25.0
 Anthony Davis,F,WSH,BKN,Questionable,PRA,25+,22,1.0,38.9
 Anthony Davis,F,WSH,BKN,Questionable,PR,20+,22,1.0,36.3
 Anthony Davis,F,WSH,BKN,Questionable,PA,10+,22,1.0,27.6
-Davion Mitchell,G,MIA,SAC,Questionable,RA,5+,22,1.0,12.1
+Davion Mitchell,G,MIA,SAC,,RA,5+,22,1.0,12.1
 Duncan Robinson,F,DET,BOS,,PRA,10+,22,1.0,19.2
 Giannis Antetokounmpo,F,MIA,SAC,,PRA,30+,22,1.0,46.5
 Giannis Antetokounmpo,F,MIA,SAC,,PR,25+,22,1.0,40.8
 Giannis Antetokounmpo,F,MIA,SAC,,RA,10+,22,1.0,19.3
-Jakob Poeltl,C,TOR,HOU,Questionable,PRA,10+,21,1.0,21.8
+Jakob Poeltl,C,TOR,HOU,Out,PRA,10+,21,1.0,21.8
 Keyonte George,G,UTAH,CLE,,AST,2+,21,1.0,6.9
 Keyonte George,G,UTAH,CLE,,PRA,15+,21,1.0,31.0
 Keyonte George,G,UTAH,CLE,,PA,10+,21,1.0,27.6
@@ -152,7 +152,7 @@ Tobias Harris,F,SA,NO,Out,PR,10+,19,0.95,22.9
 Tobias Harris,F,SA,NO,Out,RA,5+,19,0.95,8.4
 Zach LaVine,G,SAC,MIA,,PTS,10+,19,0.95,20.2
 Brice Sensabaugh,F,UTAH,CLE,,PR,10+,18,0.9,20.2
-Davion Mitchell,G,MIA,SAC,Questionable,THREES,1+,18,0.95,2.2
+Davion Mitchell,G,MIA,SAC,,THREES,1+,18,0.95,2.2
 Neemias Queta,C,BOS,DET,Questionable,REB,5+,18,0.95,8.0
 Neemias Queta,C,BOS,DET,Questionable,PRA,10+,18,0.95,22.0
 Neemias Queta,C,BOS,DET,Questionable,RA,5+,18,0.95,10.7
@@ -230,8 +230,8 @@ Isaiah Joe,G,DET,BOS,,PTS,5+,13,0.8,15.7
 Isaiah Joe,G,DET,BOS,,THREES,1+,13,0.9,3.3
 Isaiah Joe,G,DET,BOS,,PRA,10+,13,0.8,21.7
 Ja'Kobe Walter,G,TOR,HOU,,REB,2+,13,0.9,4.1
-Jakob Poeltl,C,TOR,HOU,Questionable,PTS,5+,13,0.95,12.8
-Jakob Poeltl,C,TOR,HOU,Questionable,PR,10+,13,0.95,20.8
+Jakob Poeltl,C,TOR,HOU,Out,PTS,5+,13,0.95,12.8
+Jakob Poeltl,C,TOR,HOU,Out,PR,10+,13,0.95,20.8
 Julius Randle,F,BKN,WSH,,RA,5+,13,0.95,10.9
 Michael Porter Jr.,F,NO,SA,,PTS,10+,13,0.95,20.0
 Michael Porter Jr.,F,NO,SA,,PRA,15+,13,0.95,28.8
@@ -276,7 +276,7 @@ Alperen Sengun,C,HOU,TOR,,PA,20+,11,0.95,31.1
 Alperen Sengun,C,HOU,TOR,,RA,10+,11,0.9,16.5
 Brandin Podziemski,G,GS,MIL,,THREES,1+,11,0.9,3.0
 Darius Garland,G,LAC,IND,,RA,5+,11,0.95,9.1
-Jamison Battle,F,TOR,HOU,Questionable,REB,2+,11,0.75,4.7
+Jamison Battle,F,TOR,HOU,,REB,2+,11,0.75,4.7
 Julius Randle,F,BKN,WSH,,REB,5+,11,0.7,7.1
 Jusuf Nurkic,C,UTAH,CLE,,AST,2+,11,0.9,6.7
 Kel'el Ware,C,MIL,GS,,PRA,15+,11,0.8,26.9
@@ -295,7 +295,7 @@ Cam Spencer,G,MEM,PHX,,RA,5+,10,0.95,10.4
 Cedric Coward,F,MEM,PHX,,THREES,1+,10,0.85,2.6
 Cormac Ryan,G,MIL,GS,,PTS,5+,10,0.85,16.3
 Cormac Ryan,G,MIL,GS,,THREES,2+,10,0.77,3.0
-Davion Mitchell,G,MIA,SAC,Questionable,AST,5+,10,0.95,9.3
+Davion Mitchell,G,MIA,SAC,,AST,5+,10,0.95,9.3
 De'Anthony Melton,G,GS,MIL,Questionable,AST,2+,10,0.85,4.4
 De'Anthony Melton,G,GS,MIL,Questionable,STL,1+,10,0.85,2.0
 Derrick White,G,BOS,DET,,PTS,10+,10,0.8,16.0

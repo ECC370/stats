@@ -1,4 +1,303 @@
 key,season,date,player,team,opp,home,starter,abs_margin,b2b,rk,MIN,PTS,REB,AST,THREES,STL,BLK,TOV,PRA,PR,PA,RA,DBL_DBL,TRP_DBL,FGA,FTA,FG3A
+Trey Jemison III|1,2026,2026-04-12,Trey Jemison III,NY,CHA,1,0,14,0,1,18,4,2,2,0,0,0,3,8,6,6,4,0,0,,,
+Trey Jemison III|2,2026,2026-04-10,Trey Jemison III,NY,TOR,1,0,17,1,2,3,0,0,0,0,0,0,1,0,0,0,0,0,0,,,
+Trey Jemison III|3,2026,2026-02-27,Trey Jemison III,NY,MIL,0,0,29,0,3,4,0,1,1,0,0,0,1,2,1,1,2,0,0,,,
+Trey Jemison III|4,2026,2026-02-08,Trey Jemison III,NY,BOS,0,0,22,0,4,3,0,1,0,0,0,0,0,1,1,0,1,0,0,,,
+Trey Jemison III|5,2026,2026-02-06,Trey Jemison III,NY,DET,0,0,38,0,5,6,2,0,0,0,1,0,1,2,2,2,0,0,0,,,
+Trey Jemison III|6,2026,2026-02-03,Trey Jemison III,NY,WSH,0,0,31,0,6,9,0,2,1,0,0,0,1,3,2,1,3,0,0,,,
+Trey Jemison III|7,2026,2026-02-01,Trey Jemison III,NY,LAL,1,0,12,0,7,1,0,2,0,0,0,0,0,2,2,0,2,0,0,,,
+Trey Jemison III|8,2026,2026-01-02,Trey Jemison III,NY,ATL,1,0,12,0,8,5,0,1,0,0,0,1,0,1,1,0,1,0,0,,,
+Trey Jemison III|9,2026,2025-12-29,Trey Jemison III,NY,NO,0,0,5,0,9,4,2,1,0,0,0,0,0,3,3,2,1,0,0,,,
+Trey Jemison III|10,2026,2025-12-18,Trey Jemison III,NY,IND,0,0,1,0,10,18,5,5,1,0,0,1,2,11,10,6,6,0,0,,,
+Trey Jemison III|11,2026,2025-11-24,Trey Jemison III,NY,BKN,0,0,13,0,11,3,0,0,0,0,0,0,1,0,0,0,0,0,0,,,
+Trey Jemison III|12,2026,2025-10-22,Trey Jemison III,NY,CLE,1,0,8,0,12,8,0,2,0,0,0,0,0,2,2,0,2,0,0,,,
+Trey Lyles|1,2027,2026-12-18,Trey Lyles,MIN,LAL,1,0,15,0,1,17,2,4,4,0,0,0,0,10,6,6,8,0,0,3,2,2
+Trey Lyles|2,2027,2026-12-16,Trey Lyles,MIN,LAL,1,0,3,0,2,26,21,7,2,4,1,2,3,30,28,23,9,0,0,9,4,6
+Trey Lyles|3,2027,2026-12-14,Trey Lyles,MIN,UTAH,0,0,4,0,3,18,11,4,0,2,0,1,3,15,15,11,4,0,0,8,2,4
+Trey Lyles|4,2027,2026-12-12,Trey Lyles,MIN,PHX,0,0,12,0,4,29,2,6,0,0,2,0,0,8,8,2,6,0,0,7,0,3
+Trey Lyles|5,2027,2026-12-10,Trey Lyles,MIN,SAC,0,0,3,0,5,23,10,7,1,2,1,2,3,18,17,11,8,0,0,8,0,6
+Trey Lyles|6,2027,2026-12-06,Trey Lyles,MIN,LAC,1,1,1,0,6,36,17,10,0,3,0,0,1,27,27,17,10,1,0,14,0,6
+Trey Lyles|7,2027,2026-12-02,Trey Lyles,MIN,LAC,0,0,2,1,7,20,5,3,0,1,0,0,0,8,8,5,3,0,0,8,4,4
+Trey Lyles|8,2027,2026-12-01,Trey Lyles,MIN,POR,0,0,9,0,8,24,11,9,3,3,0,0,0,23,20,14,12,0,0,7,0,5
+Trey Lyles|9,2027,2026-11-29,Trey Lyles,MIN,SAC,0,0,18,0,9,21,9,6,2,1,0,1,0,17,15,11,8,0,0,8,0,4
+Trey Lyles|10,2027,2026-11-27,Trey Lyles,MIN,MEM,1,0,5,0,10,23,5,3,2,1,1,0,1,10,8,7,5,0,0,3,2,2
+Trey Lyles|11,2027,2026-11-25,Trey Lyles,MIN,OKC,0,0,7,0,11,23,9,10,1,3,0,0,0,20,19,10,11,0,0,6,0,6
+Trey Lyles|12,2027,2026-11-23,Trey Lyles,MIN,BKN,1,0,26,0,12,24,9,3,2,0,2,0,2,14,12,11,5,0,0,5,3,2
+Trey Lyles|13,2027,2026-11-21,Trey Lyles,MIN,MEM,1,0,9,0,13,12,3,3,1,1,0,0,2,7,6,4,4,0,0,3,0,3
+Trey Lyles|14,2027,2026-11-19,Trey Lyles,MIN,NY,1,0,3,0,14,16,8,5,1,2,0,0,1,14,13,9,6,0,0,5,0,4
+Trey Lyles|15,2027,2026-11-17,Trey Lyles,MIN,POR,1,0,1,1,15,31,8,7,4,2,0,1,1,19,15,12,11,0,0,5,4,5
+Trey Lyles|16,2027,2026-11-16,Trey Lyles,MIN,POR,1,0,8,0,16,19,9,3,1,2,0,0,0,13,12,10,4,0,0,5,2,3
+Trey Lyles|17,2027,2026-11-14,Trey Lyles,MIN,CHI,1,0,11,0,17,19,5,1,2,0,0,1,0,8,6,7,3,0,0,4,4,3
+Trey Lyles|18,2027,2026-11-12,Trey Lyles,MIN,DAL,1,0,39,0,18,15,2,0,0,0,0,0,0,2,2,2,0,0,0,1,0,0
+Trey Lyles|19,2027,2026-11-08,Trey Lyles,MIN,UTAH,1,0,15,0,19,21,9,6,2,1,1,0,0,17,15,11,8,0,0,6,3,3
+Trey Lyles|20,2027,2026-11-06,Trey Lyles,MIN,NO,0,0,6,0,20,29,5,13,2,0,3,1,1,20,18,7,15,0,0,7,2,4
+Trey Lyles|21,2027,2026-11-04,Trey Lyles,MIN,HOU,0,0,10,0,21,20,5,2,0,1,0,1,0,7,7,5,2,0,0,3,0,2
+Trey Lyles|22,2027,2026-11-02,Trey Lyles,MIN,MIL,1,0,12,0,22,21,12,4,0,2,0,0,0,16,16,12,4,0,0,9,2,7
+Trey Lyles|23,2027,2026-10-31,Trey Lyles,MIN,SA,0,0,10,1,23,17,6,0,0,1,0,0,3,6,6,6,0,0,0,3,4,3
+Trey Lyles|24,2027,2026-10-30,Trey Lyles,MIN,LAC,1,0,26,0,24,17,10,5,0,1,0,0,0,15,15,10,5,0,0,7,2,3
+Trey Lyles|25,2027,2026-10-28,Trey Lyles,MIN,GS,1,0,5,0,25,22,7,3,1,1,1,1,0,11,10,8,4,0,0,5,0,3
+Trey Lyles|26,2027,2026-10-26,Trey Lyles,MIN,CLE,0,0,2,1,26,13,3,1,1,1,0,0,0,5,4,4,2,0,0,1,0,1
+Trey Lyles|27,2027,2026-10-25,Trey Lyles,MIN,TOR,1,0,23,0,27,14,3,6,2,1,1,0,2,11,9,5,8,0,0,3,0,3
+Trey Lyles|28,2027,2026-10-23,Trey Lyles,MIN,ORL,0,0,22,0,28,17,9,6,2,2,0,0,0,17,15,11,8,0,0,6,3,5
+Trey Lyles|29,2027,2026-10-21,Trey Lyles,MIN,MIA,0,0,25,0,29,12,1,1,0,0,0,0,0,2,2,1,1,0,0,1,2,0
+Trey Murphy III|1,2027,2026-12-20,Trey Murphy III,BKN,WSH,1,1,3,0,1,33,22,0,2,5,2,0,1,24,22,24,2,0,0,9,6,8
+Trey Murphy III|2,2027,2026-12-18,Trey Murphy III,BKN,ORL,1,1,4,0,2,35,13,5,2,3,2,1,1,20,18,15,7,0,0,13,1,9
+Trey Murphy III|3,2027,2026-12-16,Trey Murphy III,BKN,DAL,1,1,6,0,3,33,19,5,3,4,0,1,4,27,24,22,8,0,0,14,3,11
+Trey Murphy III|4,2027,2026-12-13,Trey Murphy III,BKN,BOS,1,1,10,0,4,34,12,4,3,2,0,0,2,19,16,15,7,0,0,9,4,7
+Trey Murphy III|5,2027,2026-12-10,Trey Murphy III,NO,BKN,0,1,5,0,5,34,22,5,2,5,1,0,1,29,27,24,7,0,0,14,4,9
+Trey Murphy III|6,2027,2026-12-07,Trey Murphy III,NO,GS,1,1,1,0,6,30,12,2,2,1,4,1,2,16,14,14,4,0,0,9,5,5
+Trey Murphy III|7,2027,2026-12-02,Trey Murphy III,NO,LAL,1,1,6,0,7,35,21,6,3,3,1,0,5,30,27,24,9,0,0,17,8,10
+Trey Murphy III|8,2027,2026-11-29,Trey Murphy III,NO,POR,0,1,3,0,8,35,30,5,3,4,1,0,0,38,35,33,8,0,0,16,8,8
+Trey Murphy III|9,2027,2026-11-27,Trey Murphy III,NO,LAC,0,1,1,0,9,34,25,2,0,3,6,0,1,27,27,25,2,0,0,16,4,9
+Trey Murphy III|10,2027,2026-11-23,Trey Murphy III,NO,PHX,1,1,4,0,10,35,9,9,2,1,2,0,1,20,18,11,11,0,0,14,0,6
+Trey Murphy III|11,2027,2026-11-20,Trey Murphy III,NO,OKC,0,0,6,0,11,29,17,4,1,3,2,1,0,22,21,18,5,0,0,10,5,8
+Trey Murphy III|12,2027,2026-11-08,Trey Murphy III,NO,LAC,0,1,16,0,12,30,26,7,3,4,1,0,3,36,33,29,10,0,0,17,4,9
+Trey Murphy III|13,2027,2026-11-06,Trey Murphy III,NO,MIN,1,1,6,0,13,34,10,4,5,1,2,1,2,19,14,15,9,0,0,7,3,5
+Trey Murphy III|14,2027,2026-11-02,Trey Murphy III,NO,MEM,0,1,1,0,14,40,18,5,5,3,0,0,0,28,23,23,10,0,0,11,5,5
+Trey Murphy III|15,2027,2026-10-31,Trey Murphy III,NO,ATL,1,1,22,0,15,29,15,5,5,1,1,1,2,25,20,20,10,0,0,10,6,3
+Trey Murphy III|16,2027,2026-10-29,Trey Murphy III,NO,SAC,1,1,12,1,16,32,19,5,3,2,1,0,0,27,24,22,8,0,0,12,8,7
+Trey Murphy III|17,2027,2026-10-28,Trey Murphy III,NO,DEN,1,1,13,0,17,30,6,1,3,2,2,0,2,10,7,9,4,0,0,7,1,7
+Trey Murphy III|18,2027,2026-10-24,Trey Murphy III,NO,DEN,0,1,6,1,18,37,26,6,4,4,1,0,4,36,32,30,10,0,0,17,2,8
+Trey Murphy III|19,2027,2026-10-23,Trey Murphy III,NO,UTAH,0,1,1,0,19,31,9,6,3,1,1,0,2,18,15,12,9,0,0,9,0,4
+Trey Murphy III|20,2027,2026-10-21,Trey Murphy III,NO,IND,1,1,3,0,20,32,11,4,1,2,0,0,0,16,15,12,5,0,0,11,1,5
+Trey Murphy III|21,2026,2026-04-03,Trey Murphy III,NO,SAC,0,1,4,1,21,32,13,4,4,1,0,2,3,21,17,17,8,0,0,,,
+Trey Murphy III|22,2026,2026-04-02,Trey Murphy III,NO,POR,0,1,12,0,22,36,19,8,2,1,1,0,1,29,27,21,10,0,0,,,
+Trey Murphy III|23,2026,2026-03-24,Trey Murphy III,NO,NY,0,1,5,0,23,36,16,6,2,4,1,0,0,24,22,18,8,0,0,,,
+Trey Murphy III|24,2026,2026-03-21,Trey Murphy III,NO,CLE,1,1,5,0,24,41,10,6,0,2,1,2,1,16,16,10,6,0,0,,,
+Trey Murphy III|25,2026,2026-03-19,Trey Murphy III,NO,LAC,1,1,6,1,25,35,27,5,2,5,1,0,3,34,32,29,7,0,0,,,
+Trey Murphy III|26,2026,2026-03-18,Trey Murphy III,NO,LAC,1,1,15,0,26,40,23,7,5,4,3,1,1,35,30,28,12,0,0,,,
+Trey Murphy III|27,2026,2026-03-16,Trey Murphy III,NO,DAL,1,1,18,0,27,33,17,7,7,2,2,1,2,31,24,24,14,0,0,,,
+Trey Murphy III|28,2026,2026-03-13,Trey Murphy III,NO,HOU,0,1,2,0,28,37,14,6,7,3,0,0,4,27,20,21,13,0,0,,,
+Trey Murphy III|29,2026,2026-03-11,Trey Murphy III,NO,TOR,1,1,11,0,29,34,28,7,3,5,3,0,3,38,35,31,10,0,0,,,
+Trey Murphy III|30,2026,2026-03-08,Trey Murphy III,NO,WSH,1,1,20,0,30,29,24,5,4,4,1,0,0,33,29,28,9,0,0,,,
+Trey Murphy III|31,2026,2026-03-06,Trey Murphy III,NO,PHX,0,1,2,1,31,41,22,2,4,4,2,1,0,28,24,26,6,0,0,,,
+Trey Murphy III|32,2026,2026-03-05,Trey Murphy III,NO,SAC,0,1,10,0,32,32,21,7,4,4,2,1,1,32,28,25,11,0,0,,,
+Trey Murphy III|33,2026,2026-03-03,Trey Murphy III,NO,LAL,0,1,9,0,33,33,21,8,4,3,2,0,3,33,29,25,12,0,0,,,
+Trey Murphy III|34,2026,2026-03-01,Trey Murphy III,NO,LAC,0,1,20,1,34,31,16,2,3,4,2,0,3,21,18,19,5,0,0,,,
+Trey Murphy III|35,2026,2026-02-11,Trey Murphy III,NO,MIA,1,1,12,0,35,27,19,4,6,2,0,0,1,29,23,25,10,0,0,,,
+Trey Murphy III|36,2026,2026-02-09,Trey Murphy III,NO,SAC,1,1,26,0,36,29,21,2,7,5,1,0,0,30,23,28,9,0,0,,,
+Trey Murphy III|37,2026,2026-02-06,Trey Murphy III,NO,MIN,0,1,4,0,37,37,26,6,5,6,0,1,3,37,32,31,11,0,0,,,
+Trey Murphy III|38,2026,2026-02-04,Trey Murphy III,NO,MIL,0,1,4,0,38,40,44,6,6,12,3,0,4,56,50,50,12,0,0,,,
+Trey Murphy III|39,2026,2026-02-02,Trey Murphy III,NO,CHA,0,1,7,0,39,37,27,1,4,3,1,0,2,32,28,31,5,0,0,,,
+Trey Murphy III|40,2026,2026-01-31,Trey Murphy III,NO,PHI,0,1,10,1,40,38,19,9,2,3,0,1,0,30,28,21,11,0,0,,,
+Trey Murphy III|41,2026,2026-01-30,Trey Murphy III,NO,MEM,1,1,8,0,41,33,8,1,2,0,2,1,1,11,9,10,3,0,0,,,
+Trey Murphy III|42,2026,2026-01-27,Trey Murphy III,NO,OKC,0,1,9,0,42,39,10,5,5,1,3,1,0,20,15,15,10,0,0,,,
+Trey Murphy III|43,2026,2026-01-25,Trey Murphy III,NO,SA,0,1,9,0,43,38,17,6,9,3,0,0,1,32,23,26,15,0,0,,,
+Trey Murphy III|44,2026,2026-01-23,Trey Murphy III,NO,MEM,0,1,6,0,44,36,32,3,3,2,3,0,1,38,35,35,6,0,0,,,
+Trey Murphy III|45,2026,2026-01-21,Trey Murphy III,NO,DET,1,1,8,0,45,35,17,4,2,2,2,1,5,23,21,19,6,0,0,,,
+Trey Murphy III|46,2026,2026-01-18,Trey Murphy III,NO,HOU,0,1,9,0,46,35,21,3,4,3,1,1,2,28,24,25,7,0,0,,,
+Trey Murphy III|47,2026,2026-01-16,Trey Murphy III,NO,IND,0,1,8,0,47,38,22,4,5,5,1,1,1,31,26,27,9,0,0,,,
+Trey Murphy III|48,2026,2026-01-14,Trey Murphy III,NO,BKN,1,1,3,1,48,38,34,9,5,5,2,1,0,48,43,39,14,0,0,,,
+Trey Murphy III|49,2026,2026-01-13,Trey Murphy III,NO,DEN,1,1,6,0,49,34,31,5,2,4,1,0,4,38,36,33,7,0,0,,,
+Trey Murphy III|50,2026,2026-01-11,Trey Murphy III,NO,ORL,0,1,10,0,50,37,21,7,6,3,0,0,3,34,28,27,13,0,0,,,
+Trey Murphy III|51,2026,2026-01-09,Trey Murphy III,NO,WSH,0,1,21,0,51,36,35,8,4,7,4,0,1,47,43,39,12,0,0,,,
+Trey Murphy III|52,2026,2026-01-06,Trey Murphy III,NO,LAL,1,1,8,0,52,39,42,5,3,6,0,0,0,50,47,45,8,0,0,,,
+Trey Murphy III|53,2026,2026-01-04,Trey Murphy III,NO,MIA,0,1,19,0,53,38,27,8,5,7,1,1,2,40,35,32,13,0,0,,,
+Trey Murphy III|54,2026,2025-12-31,Trey Murphy III,NO,CHI,0,1,16,0,54,34,15,6,5,3,0,1,4,26,21,20,11,0,0,,,
+Trey Murphy III|55,2026,2025-12-29,Trey Murphy III,NO,NY,1,1,5,0,55,38,21,6,2,5,0,0,2,29,27,23,8,0,0,,,
+Trey Murphy III|56,2026,2025-12-27,Trey Murphy III,NO,PHX,1,1,9,1,56,37,24,6,1,6,1,0,1,31,30,25,7,0,0,,,
+Trey Murphy III|57,2026,2025-12-26,Trey Murphy III,NO,PHX,1,1,7,0,57,36,19,3,3,1,4,0,1,25,22,22,6,0,0,,,
+Trey Murphy III|58,2026,2025-12-23,Trey Murphy III,NO,CLE,0,1,23,1,58,26,14,3,5,2,1,0,2,22,17,19,8,0,0,,,
+Trey Murphy III|59,2026,2025-12-22,Trey Murphy III,NO,DAL,1,1,6,0,59,38,11,5,4,1,4,0,1,20,16,15,9,0,0,,,
+Trey Murphy III|60,2026,2025-12-20,Trey Murphy III,NO,IND,1,1,19,0,60,33,17,6,4,2,0,0,2,27,23,21,10,0,0,,,
+Trey Murphy III|61,2026,2025-12-18,Trey Murphy III,NO,HOU,1,1,5,0,61,38,27,3,2,2,1,1,0,32,30,29,5,0,0,,,
+Trey Murphy III|62,2026,2025-12-14,Trey Murphy III,NO,CHI,0,1,10,0,62,34,20,10,2,2,0,0,1,32,30,22,12,1,0,,,
+Trey Murphy III|63,2026,2025-12-11,Trey Murphy III,NO,POR,1,1,23,0,63,31,24,6,4,1,3,0,1,34,30,28,10,0,0,,,
+Trey Murphy III|64,2026,2025-12-08,Trey Murphy III,NO,SA,1,1,3,0,64,38,32,3,4,2,2,1,1,39,35,36,7,0,0,,,
+Trey Murphy III|65,2026,2025-12-06,Trey Murphy III,NO,BKN,0,1,18,0,65,35,23,5,5,2,2,0,4,33,28,28,10,0,0,,,
+Trey Murphy III|66,2026,2025-12-04,Trey Murphy III,NO,MIN,1,1,9,0,66,34,21,7,8,0,2,0,2,36,28,29,15,0,0,,,
+Trey Murphy III|67,2026,2025-12-02,Trey Murphy III,NO,MIN,1,1,7,0,67,41,33,15,4,4,0,0,1,52,48,37,19,1,0,,,
+Trey Murphy III|68,2026,2025-11-26,Trey Murphy III,NO,MEM,1,1,5,0,68,38,12,4,6,2,2,0,3,22,16,18,10,0,0,,,
+Trey Murphy III|69,2026,2025-11-24,Trey Murphy III,NO,CHI,1,1,13,0,69,36,20,4,4,4,2,0,1,28,24,24,8,0,0,,,
+Trey Murphy III|70,2026,2025-11-22,Trey Murphy III,NO,ATL,1,1,17,1,70,31,19,9,4,4,0,0,4,32,28,23,13,0,0,,,
+Trey Murphy III|71,2026,2025-11-21,Trey Murphy III,NO,DAL,0,1,3,0,71,35,25,3,0,1,3,1,0,28,28,25,3,0,0,,,
+Trey Murphy III|72,2026,2025-11-19,Trey Murphy III,NO,DEN,1,1,7,0,72,36,23,2,3,5,5,1,3,28,25,26,5,0,0,,,
+Trey Murphy III|73,2026,2025-11-17,Trey Murphy III,NO,OKC,1,1,17,1,73,33,18,5,1,4,3,0,3,24,23,19,6,0,0,,,
+Trey Murphy III|74,2026,2025-11-16,Trey Murphy III,NO,GS,1,1,18,0,74,31,20,8,2,2,3,0,5,30,28,22,10,0,0,,,
+Trey Murphy III|75,2026,2025-11-14,Trey Murphy III,NO,LAL,1,1,14,0,75,39,35,7,0,3,1,0,6,42,42,35,7,0,0,,,
+Trey Murphy III|76,2026,2025-11-12,Trey Murphy III,NO,POR,1,1,8,0,76,39,22,5,5,3,1,0,1,32,27,27,10,0,0,,,
+Trey Murphy III|77,2026,2025-11-10,Trey Murphy III,NO,PHX,0,1,23,0,77,33,21,10,4,2,2,0,6,35,31,25,14,1,0,,,
+Trey Murphy III|78,2026,2025-11-08,Trey Murphy III,NO,SA,0,1,7,0,78,38,41,9,3,5,1,0,1,53,50,44,12,0,0,,,
+Trey Murphy III|79,2026,2025-11-05,Trey Murphy III,NO,DAL,0,1,2,1,79,38,11,9,5,1,2,1,3,25,20,16,14,0,0,,,
+Trey Murphy III|80,2026,2025-11-04,Trey Murphy III,NO,CHA,1,1,4,0,80,37,21,3,3,5,1,1,1,27,24,24,6,0,0,,,
+Trey Murphy III|81,2026,2025-11-02,Trey Murphy III,NO,OKC,0,1,31,0,81,32,19,5,2,5,1,0,0,26,24,21,7,0,0,,,
+Trey Murphy III|82,2026,2025-10-31,Trey Murphy III,NO,LAC,0,1,2,0,82,34,17,5,6,5,2,0,1,28,22,23,11,0,0,,,
+Trey Murphy III|83,2026,2025-10-29,Trey Murphy III,NO,DEN,0,1,34,0,83,32,7,7,0,1,1,0,1,14,14,7,7,0,0,,,
+Trey Murphy III|84,2026,2025-10-27,Trey Murphy III,NO,BOS,1,1,32,0,84,34,7,5,5,0,0,0,0,17,12,12,10,0,0,,,
+Trey Murphy III|85,2026,2025-10-24,Trey Murphy III,NO,SA,1,1,4,0,85,46,24,10,5,3,3,0,1,39,34,29,15,1,0,,,
+Trey Murphy III|86,2026,2025-10-22,Trey Murphy III,NO,MEM,0,1,6,0,86,32,13,7,3,1,0,0,1,23,20,16,10,0,0,,,
+Tristan Enaruna|1,2027,2026-11-06,Tristan Enaruna,CLE,PHI,1,0,24,0,1,8,1,0,0,0,0,0,0,1,1,1,0,0,0,0,2,0
+Tristan Enaruna|2,2027,2026-11-04,Tristan Enaruna,CLE,OKC,0,0,8,0,2,16,4,4,1,0,1,0,0,9,8,5,5,0,0,7,0,3
+Tristan Enaruna|3,2027,2026-10-31,Tristan Enaruna,CLE,MIL,0,0,25,0,3,6,2,1,0,0,1,0,0,3,3,2,1,0,0,3,0,2
+Tristan Enaruna|4,2026,2026-04-12,Tristan Enaruna,CLE,WSH,1,0,13,0,4,28,15,3,3,2,3,0,1,21,18,18,6,0,0,,,
+Tristan Enaruna|5,2026,2026-04-10,Tristan Enaruna,CLE,ATL,0,0,22,0,5,12,7,1,1,0,1,0,0,9,8,8,2,0,0,,,
+Tristan Enaruna|6,2026,2026-04-06,Tristan Enaruna,CLE,MEM,0,0,16,1,6,11,2,1,0,0,0,0,0,3,3,2,1,0,0,,,
+Tristan Enaruna|7,2026,2026-03-13,Tristan Enaruna,CLE,DAL,0,0,33,0,7,7,2,1,0,0,1,0,1,3,3,2,1,0,0,,,
+Tristan Enaruna|8,2026,2026-03-09,Tristan Enaruna,CLE,PHI,1,0,14,1,8,4,3,1,1,1,0,0,0,5,4,4,2,0,0,,,
+Tristan Enaruna|9,2026,2026-02-19,Tristan Enaruna,CLE,BKN,1,0,28,0,9,9,2,1,0,0,0,0,1,3,3,2,1,0,0,,,
+Tristan Enaruna|10,2026,2026-02-11,Tristan Enaruna,CLE,WSH,1,0,25,0,10,5,2,1,0,0,0,0,0,3,3,2,1,0,0,,,
+Tristan Enaruna|11,2026,2026-02-04,Tristan Enaruna,CLE,LAC,0,0,33,0,11,7,2,3,1,0,0,0,0,6,5,3,4,0,0,,,
+Tristan Enaruna|12,2026,2026-02-01,Tristan Enaruna,CLE,POR,0,0,19,0,12,3,2,2,1,0,0,0,0,5,4,3,3,0,0,,,
+Tristan Vukcevic|1,2026,2026-04-01,Tristan Vukcevic,WSH,PHI,1,1,22,0,1,11,17,2,2,3,1,0,2,21,19,19,4,0,0,,,
+Tristan Vukcevic|2,2026,2026-03-30,Tristan Vukcevic,WSH,LAL,0,1,19,1,2,20,14,3,1,1,4,1,0,18,17,15,4,0,0,,,
+Tristan Vukcevic|3,2026,2026-03-29,Tristan Vukcevic,WSH,POR,0,1,35,0,3,16,10,2,0,2,1,1,0,12,12,10,2,0,0,,,
+Tristan Vukcevic|4,2026,2026-03-22,Tristan Vukcevic,WSH,NY,0,1,32,1,4,15,13,1,1,3,0,0,1,15,14,14,2,0,0,,,
+Tristan Vukcevic|5,2026,2026-03-21,Tristan Vukcevic,WSH,OKC,1,0,21,0,5,20,6,7,0,1,0,0,2,13,13,6,7,0,0,,,
+Tristan Vukcevic|6,2026,2026-03-19,Tristan Vukcevic,WSH,DET,1,0,22,0,6,18,21,4,1,3,0,1,4,26,25,22,5,0,0,,,
+Tristan Vukcevic|7,2026,2026-03-17,Tristan Vukcevic,WSH,DET,1,0,13,1,7,19,9,4,1,0,0,1,1,14,13,10,5,0,0,,,
+Tristan Vukcevic|8,2026,2026-03-16,Tristan Vukcevic,WSH,GS,1,0,8,0,8,15,11,2,1,2,0,1,2,14,13,12,3,0,0,,,
+Tristan Vukcevic|9,2026,2026-03-14,Tristan Vukcevic,WSH,BOS,0,0,11,0,9,20,22,3,1,6,1,0,2,26,25,23,4,0,0,,,
+Tristan Vukcevic|10,2026,2026-03-12,Tristan Vukcevic,WSH,ORL,0,0,5,0,10,21,11,11,1,1,0,1,2,23,22,12,12,1,0,,,
+Tristan Vukcevic|11,2026,2026-03-10,Tristan Vukcevic,WSH,MIA,0,0,21,0,11,7,3,2,1,1,0,0,2,6,5,4,3,0,0,,,
+Tristan Vukcevic|12,2026,2026-02-28,Tristan Vukcevic,WSH,TOR,1,1,9,0,12,19,13,3,3,3,0,1,1,19,16,16,6,0,0,,,
+Tristan Vukcevic|13,2026,2026-02-26,Tristan Vukcevic,WSH,ATL,0,1,30,0,13,17,11,3,2,1,0,0,1,16,14,13,5,0,0,,,
+Tristan Vukcevic|14,2026,2026-02-24,Tristan Vukcevic,WSH,ATL,0,1,21,0,14,22,5,6,1,1,0,1,3,12,11,6,7,0,0,,,
+Tristan Vukcevic|15,2026,2026-02-20,Tristan Vukcevic,WSH,IND,1,1,13,1,15,20,14,8,1,0,1,1,1,23,22,15,9,0,0,,,
+Tristan Vukcevic|16,2026,2026-02-19,Tristan Vukcevic,WSH,IND,1,1,7,0,16,17,12,5,2,2,5,1,0,19,17,14,7,0,0,,,
+Tristan Vukcevic|17,2026,2026-02-08,Tristan Vukcevic,WSH,MIA,1,0,31,1,17,20,14,5,2,4,0,0,4,21,19,16,7,0,0,,,
+Tristan Vukcevic|18,2026,2026-02-07,Tristan Vukcevic,WSH,BKN,0,1,14,0,18,20,14,2,2,1,1,1,1,18,16,16,4,0,0,,,
+Tristan Vukcevic|19,2026,2026-02-05,Tristan Vukcevic,WSH,DET,0,0,9,0,19,11,14,3,3,3,1,2,3,20,17,17,6,0,0,,,
+Tristan Vukcevic|20,2026,2026-01-14,Tristan Vukcevic,WSH,LAC,0,0,14,0,20,8,10,1,1,1,0,0,0,12,11,11,2,0,0,,,
+Tristan Vukcevic|21,2026,2026-01-11,Tristan Vukcevic,WSH,PHX,0,0,19,0,21,4,4,1,0,0,1,0,0,5,5,4,1,0,0,,,
+Tristan Vukcevic|22,2026,2026-01-09,Tristan Vukcevic,WSH,NO,1,0,21,0,22,23,15,4,2,0,0,5,2,21,19,17,6,0,0,,,
+Tristan Vukcevic|23,2026,2026-01-07,Tristan Vukcevic,WSH,PHI,0,0,21,1,23,5,2,0,1,0,0,1,1,3,2,3,1,0,0,,,
+Tristan Vukcevic|24,2026,2026-01-04,Tristan Vukcevic,WSH,MIN,1,0,26,0,24,13,8,2,2,0,0,1,1,12,10,10,4,0,0,,,
+Tristan Vukcevic|25,2026,2025-12-26,Tristan Vukcevic,WSH,TOR,1,0,21,0,25,3,0,1,1,0,0,0,1,2,1,1,2,0,0,,,
+Tristan Vukcevic|26,2026,2025-12-23,Tristan Vukcevic,WSH,CHA,0,0,17,0,26,2,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+Tristan Vukcevic|27,2026,2025-12-21,Tristan Vukcevic,WSH,SA,1,1,11,1,27,27,18,9,0,2,0,3,0,27,27,18,9,0,0,,,
+Tristan Vukcevic|28,2026,2025-12-18,Tristan Vukcevic,WSH,SA,0,0,25,0,28,5,6,2,0,0,0,0,0,8,8,6,2,0,0,,,
+Tristan Vukcevic|29,2026,2025-12-14,Tristan Vukcevic,WSH,IND,0,0,19,0,29,16,6,3,0,0,0,0,2,9,9,6,3,0,0,,,
+Tristan Vukcevic|30,2026,2025-12-12,Tristan Vukcevic,WSH,CLE,1,0,4,0,30,15,14,5,1,0,0,1,3,20,19,15,6,0,0,,,
+Tristan Vukcevic|31,2026,2025-12-06,Tristan Vukcevic,WSH,ATL,1,0,15,0,31,27,18,5,4,1,0,0,1,27,23,22,9,0,0,,,
+Tristan Vukcevic|32,2026,2025-12-04,Tristan Vukcevic,WSH,BOS,1,0,45,0,32,11,10,4,1,0,0,1,0,15,14,11,5,0,0,,,
+Tristan Vukcevic|33,2026,2025-12-02,Tristan Vukcevic,WSH,PHI,0,0,19,1,33,22,16,4,4,0,1,0,3,24,20,20,8,0,0,,,
+Tristan Vukcevic|34,2026,2025-12-01,Tristan Vukcevic,WSH,MIL,1,0,3,0,34,20,16,2,2,1,1,0,0,20,18,18,4,0,0,,,
+Tristan Vukcevic|35,2026,2025-11-28,Tristan Vukcevic,WSH,IND,0,0,33,0,35,15,5,1,2,0,0,1,2,8,6,7,3,0,0,,,
+Tristan Vukcevic|36,2026,2025-11-25,Tristan Vukcevic,WSH,ATL,1,0,19,0,36,10,7,2,0,1,1,1,2,9,9,7,2,0,0,,,
+Tristan Vukcevic|37,2026,2025-11-22,Tristan Vukcevic,WSH,CHI,0,0,1,1,37,20,12,8,2,2,2,2,2,22,20,14,10,0,0,,,
+Tristan Vukcevic|38,2026,2025-11-21,Tristan Vukcevic,WSH,TOR,0,1,30,0,38,17,4,3,1,0,1,0,2,8,7,5,4,0,0,,,
+Tristan Vukcevic|39,2026,2025-11-19,Tristan Vukcevic,WSH,MIN,0,0,11,0,39,20,7,5,1,1,0,0,3,13,12,8,6,0,0,,,
+Tristan Vukcevic|40,2026,2025-11-16,Tristan Vukcevic,WSH,BKN,1,0,23,0,40,7,2,2,0,0,0,1,1,4,4,2,2,0,0,,,
+Tristan Vukcevic|41,2026,2025-11-12,Tristan Vukcevic,WSH,HOU,0,0,23,0,41,7,3,1,0,1,0,0,0,4,4,3,1,0,0,,,
+Tristan Vukcevic|42,2026,2025-11-07,Tristan Vukcevic,WSH,CLE,1,0,33,0,42,6,4,0,0,1,0,1,2,4,4,4,0,0,0,,,
+Tristan Vukcevic|43,2026,2025-11-05,Tristan Vukcevic,WSH,BOS,0,0,29,0,43,6,5,1,1,0,0,0,0,7,6,6,2,0,0,,,
+Tristan Vukcevic|44,2026,2025-11-03,Tristan Vukcevic,WSH,NY,0,0,17,0,44,4,4,0,2,0,1,1,0,6,4,6,2,0,0,,,
+Tristan Vukcevic|45,2026,2025-11-01,Tristan Vukcevic,WSH,ORL,1,0,31,0,45,5,0,0,0,0,0,0,1,0,0,0,0,0,0,,,
+Tristan Vukcevic|46,2026,2025-10-30,Tristan Vukcevic,WSH,OKC,0,0,19,0,46,4,3,1,1,0,0,0,0,5,4,4,2,0,0,,,
+Tristan Vukcevic|47,2026,2025-10-26,Tristan Vukcevic,WSH,CHA,1,0,26,0,47,11,6,2,0,1,0,0,0,8,8,6,2,0,0,,,
+Tristan Vukcevic|48,2026,2025-10-24,Tristan Vukcevic,WSH,DAL,0,0,10,0,48,7,2,2,0,0,0,1,1,4,4,2,2,0,0,,,
+Tristan Vukcevic|49,2026,2025-10-22,Tristan Vukcevic,WSH,MIL,0,0,13,0,49,2,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+Tristan da Silva|1,2027,2026-12-19,Tristan da Silva,ORL,ATL,0,1,8,1,1,36,17,4,2,3,0,0,1,23,21,19,6,0,0,12,6,9
+Tristan da Silva|2,2027,2026-12-18,Tristan da Silva,ORL,BKN,0,1,4,0,2,33,12,4,1,3,0,0,0,17,16,13,5,0,0,12,2,9
+Tristan da Silva|3,2027,2026-12-16,Tristan da Silva,ORL,CLE,1,1,18,0,3,25,7,1,0,1,0,0,1,8,8,7,1,0,0,11,0,9
+Tristan da Silva|4,2027,2026-12-14,Tristan da Silva,ORL,PHI,1,1,32,0,4,33,17,5,5,3,0,0,4,27,22,22,10,0,0,12,2,8
+Tristan da Silva|5,2027,2026-12-12,Tristan da Silva,ORL,PHI,0,0,18,0,5,32,15,3,2,5,1,0,1,20,18,17,5,0,0,12,0,10
+Tristan da Silva|6,2027,2026-12-10,Tristan da Silva,ORL,CHI,1,0,5,0,6,28,5,1,0,1,1,0,0,6,6,5,1,0,0,6,0,4
+Tristan da Silva|7,2027,2026-12-06,Tristan da Silva,ORL,CLE,0,0,13,0,7,30,14,3,1,4,0,0,1,18,17,15,4,0,0,10,0,8
+Tristan da Silva|8,2027,2026-12-02,Tristan da Silva,ORL,DAL,0,0,8,0,8,31,23,8,1,7,1,1,0,32,31,24,9,0,0,9,0,7
+Tristan da Silva|9,2027,2026-11-29,Tristan da Silva,ORL,DET,0,0,7,1,9,29,9,4,2,3,1,0,1,15,13,11,6,0,0,9,0,7
+Tristan da Silva|10,2027,2026-11-28,Tristan da Silva,ORL,WSH,0,0,25,0,10,27,22,4,2,6,0,1,1,28,26,24,6,0,0,12,2,11
+Tristan da Silva|11,2027,2026-11-24,Tristan da Silva,ORL,DET,1,0,18,0,11,33,16,3,1,4,0,0,1,20,19,17,4,0,0,13,0,11
+Tristan da Silva|12,2027,2026-11-22,Tristan da Silva,ORL,WSH,0,0,20,0,12,27,18,3,0,4,0,0,1,21,21,18,3,0,0,10,2,7
+Tristan da Silva|13,2027,2026-11-20,Tristan da Silva,ORL,BKN,0,0,2,0,13,24,6,1,2,2,0,0,0,9,7,8,3,0,0,6,0,6
+Tristan da Silva|14,2027,2026-11-18,Tristan da Silva,ORL,PHI,1,0,5,0,14,27,12,2,0,2,0,0,0,14,14,12,2,0,0,7,0,4
+Tristan da Silva|15,2027,2026-11-16,Tristan da Silva,ORL,BOS,0,0,10,0,15,31,13,6,3,3,3,0,2,22,19,16,9,0,0,6,3,5
+Tristan da Silva|16,2027,2026-11-13,Tristan da Silva,ORL,MIL,1,1,8,0,16,31,12,6,2,2,0,0,1,20,18,14,8,0,0,11,2,8
+Tristan da Silva|17,2027,2026-11-07,Tristan da Silva,ORL,GS,0,1,7,0,17,39,19,7,2,5,1,0,1,28,26,21,9,0,0,21,0,16
+Tristan da Silva|18,2027,2026-11-05,Tristan da Silva,ORL,PHX,0,0,13,0,18,30,18,2,1,4,0,0,3,21,20,19,3,0,0,15,2,12
+Tristan da Silva|19,2027,2026-11-02,Tristan da Silva,ORL,WSH,1,0,9,1,19,32,10,4,3,2,0,0,4,17,14,13,7,0,0,14,0,10
+Tristan da Silva|20,2027,2026-11-01,Tristan da Silva,ORL,BOS,1,0,11,0,20,35,23,10,2,5,0,0,2,35,33,25,12,1,0,14,0,8
+Tristan da Silva|21,2027,2026-10-30,Tristan da Silva,ORL,TOR,0,0,7,0,21,23,8,0,0,2,0,1,1,8,8,8,0,0,0,5,0,3
+Tristan da Silva|22,2027,2026-10-28,Tristan da Silva,ORL,TOR,0,0,30,0,22,31,20,3,1,4,0,0,0,24,23,21,4,0,0,10,3,5
+Tristan da Silva|23,2027,2026-10-25,Tristan da Silva,ORL,NY,0,0,9,0,23,27,19,2,2,5,0,1,0,23,21,21,4,0,0,13,0,9
+Tristan da Silva|24,2027,2026-10-23,Tristan da Silva,ORL,MIN,1,0,22,0,24,29,5,3,1,1,1,0,0,9,8,6,4,0,0,9,0,7
+Tristan da Silva|25,2027,2026-10-21,Tristan da Silva,ORL,ATL,1,0,7,0,25,28,14,2,3,4,1,1,2,19,16,17,5,0,0,11,0,10
+Tristan da Silva|26,2026,2026-05-03,Tristan da Silva,ORL,DET,0,0,22,0,26,8,0,0,0,0,0,0,2,0,0,0,0,0,0,,,
+Tristan da Silva|27,2026,2026-05-01,Tristan da Silva,ORL,DET,1,0,14,0,27,23,10,6,0,2,0,0,1,16,16,10,6,0,0,,,
+Tristan da Silva|28,2026,2026-04-29,Tristan da Silva,ORL,DET,0,0,7,0,28,16,3,3,0,0,0,0,0,6,6,3,3,0,0,,,
+Tristan da Silva|29,2026,2026-04-27,Tristan da Silva,ORL,DET,1,0,6,0,29,14,6,4,1,1,0,0,0,11,10,7,5,0,0,,,
+Tristan da Silva|30,2026,2026-04-25,Tristan da Silva,ORL,DET,1,0,8,0,30,9,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+Tristan da Silva|31,2026,2026-04-22,Tristan da Silva,ORL,DET,0,0,15,0,31,17,3,3,0,1,1,0,1,6,6,3,3,0,0,,,
+Tristan da Silva|32,2026,2026-04-19,Tristan da Silva,ORL,DET,0,0,11,0,32,21,7,4,0,1,0,0,1,11,11,7,4,0,0,,,
+Tristan da Silva|33,2026,2026-04-17,Tristan da Silva,ORL,CHA,1,0,31,0,33,19,5,3,1,1,0,0,1,9,8,6,4,0,0,,,
+Tristan da Silva|34,2026,2026-04-15,Tristan da Silva,ORL,PHI,0,0,12,0,34,14,4,2,0,0,0,0,1,6,6,4,2,0,0,,,
+Tristan da Silva|35,2026,2026-04-12,Tristan da Silva,ORL,BOS,0,0,5,0,35,24,8,6,2,0,1,0,2,16,14,10,8,0,0,,,
+Tristan da Silva|36,2026,2026-04-10,Tristan da Silva,ORL,CHI,0,0,24,0,36,21,2,3,6,0,0,0,0,11,5,8,9,0,0,,,
+Tristan da Silva|37,2026,2026-04-08,Tristan da Silva,ORL,MIN,1,0,12,0,37,20,12,2,2,2,0,1,0,16,14,14,4,0,0,,,
+Tristan da Silva|38,2026,2026-04-06,Tristan da Silva,ORL,DET,1,1,16,1,38,33,12,4,1,1,1,0,4,17,16,13,5,0,0,,,
+Tristan da Silva|39,2026,2026-04-05,Tristan da Silva,ORL,NO,0,0,4,0,39,18,2,3,2,0,1,0,2,7,5,4,5,0,0,,,
+Tristan da Silva|40,2026,2026-04-03,Tristan da Silva,ORL,DAL,0,0,11,0,40,29,19,5,1,3,1,1,4,25,24,20,6,0,0,,,
+Tristan da Silva|41,2026,2026-04-01,Tristan da Silva,ORL,ATL,1,0,29,1,41,23,9,2,6,0,1,0,0,17,11,15,8,0,0,,,
+Tristan da Silva|42,2026,2026-03-31,Tristan da Silva,ORL,PHX,1,1,4,0,42,25,9,3,0,0,1,0,0,12,12,9,3,0,0,,,
+Tristan da Silva|43,2026,2026-03-29,Tristan da Silva,ORL,TOR,0,1,52,0,43,25,12,3,0,1,0,0,0,15,15,12,3,0,0,,,
+Tristan da Silva|44,2026,2026-03-26,Tristan da Silva,ORL,SAC,1,1,4,0,44,32,18,2,2,3,0,0,2,22,20,20,4,0,0,,,
+Tristan da Silva|45,2026,2026-03-24,Tristan da Silva,ORL,CLE,0,1,5,1,45,36,18,6,3,3,0,0,1,27,24,21,9,0,0,,,
+Tristan da Silva|46,2026,2026-03-23,Tristan da Silva,ORL,IND,1,1,2,0,46,34,21,3,5,3,2,0,0,29,24,26,8,0,0,,,
+Tristan da Silva|47,2026,2026-03-21,Tristan da Silva,ORL,LAL,1,1,1,0,47,21,12,2,0,2,0,0,0,14,14,12,2,0,0,,,
+Tristan da Silva|48,2026,2026-03-19,Tristan da Silva,ORL,CHA,0,1,19,0,48,22,4,2,1,0,1,1,0,7,6,5,3,0,0,,,
+Tristan da Silva|49,2026,2026-03-17,Tristan da Silva,ORL,OKC,1,1,5,1,49,32,13,4,1,1,0,1,2,18,17,14,5,0,0,,,
+Tristan da Silva|50,2026,2026-03-16,Tristan da Silva,ORL,ATL,0,1,12,0,50,28,7,2,1,1,0,0,0,10,9,8,3,0,0,,,
+Tristan da Silva|51,2026,2026-03-14,Tristan da Silva,ORL,MIA,0,1,4,0,51,31,11,8,2,1,3,0,3,21,19,13,10,0,0,,,
+Tristan da Silva|52,2026,2026-03-12,Tristan da Silva,ORL,WSH,1,1,5,1,52,41,26,7,2,3,4,2,2,35,33,28,9,0,0,,,
+Tristan da Silva|53,2026,2026-03-11,Tristan da Silva,ORL,CLE,1,1,6,0,53,34,23,4,3,3,0,1,0,30,27,26,7,0,0,,,
+Tristan da Silva|54,2026,2026-03-08,Tristan da Silva,ORL,MIL,0,1,39,1,54,27,5,6,5,1,1,0,1,16,11,10,11,0,0,,,
+Tristan da Silva|55,2026,2026-03-07,Tristan da Silva,ORL,MIN,0,0,27,0,55,31,11,7,4,1,2,0,0,22,18,15,11,0,0,,,
+Tristan da Silva|56,2026,2026-03-05,Tristan da Silva,ORL,DAL,1,0,1,0,56,25,19,3,3,4,3,0,1,25,22,22,6,0,0,,,
+Tristan da Silva|57,2026,2026-03-03,Tristan da Silva,ORL,WSH,1,1,17,0,57,27,8,9,1,2,0,1,1,18,17,9,10,0,0,,,
+Tristan da Silva|58,2026,2026-03-01,Tristan da Silva,ORL,DET,1,1,14,0,58,37,19,6,2,3,2,1,2,27,25,21,8,0,0,,,
+Tristan da Silva|59,2026,2026-02-26,Tristan da Silva,ORL,HOU,1,1,5,0,59,35,8,5,3,2,0,0,1,16,13,11,8,0,0,,,
+Tristan da Silva|60,2026,2026-02-24,Tristan da Silva,ORL,LAL,0,1,1,0,60,32,13,6,3,3,2,0,1,22,19,16,9,0,0,,,
+Tristan da Silva|61,2026,2026-02-22,Tristan da Silva,ORL,LAC,0,1,2,1,61,30,13,2,2,3,1,0,0,17,15,15,4,0,0,,,
+Tristan da Silva|62,2026,2026-02-21,Tristan da Silva,ORL,PHX,0,1,3,0,62,38,5,9,3,1,0,3,0,17,14,8,12,0,0,,,
+Tristan da Silva|63,2026,2026-02-19,Tristan da Silva,ORL,SAC,0,0,37,0,63,18,12,4,1,4,0,0,0,17,16,13,5,0,0,,,
+Tristan da Silva|64,2026,2026-02-11,Tristan da Silva,ORL,MIL,1,0,8,0,64,23,5,4,0,1,0,1,1,9,9,5,4,0,0,,,
+Tristan da Silva|65,2026,2026-02-09,Tristan da Silva,ORL,MIL,1,0,19,0,65,13,3,1,1,1,2,0,0,5,4,4,2,0,0,,,
+Tristan da Silva|66,2026,2026-02-07,Tristan da Silva,ORL,UTAH,1,0,3,0,66,20,8,2,2,2,0,0,0,12,10,10,4,0,0,,,
+Tristan da Silva|67,2026,2026-02-05,Tristan da Silva,ORL,BKN,1,0,20,0,67,18,2,2,0,0,1,2,0,4,4,2,2,0,0,,,
+Tristan da Silva|68,2026,2026-02-03,Tristan da Silva,ORL,OKC,0,0,36,0,68,26,3,2,2,1,0,0,1,7,5,5,4,0,0,,,
+Tristan da Silva|69,2026,2026-02-01,Tristan da Silva,ORL,SA,0,0,9,0,69,28,7,5,3,1,1,0,1,15,12,10,8,0,0,,,
+Tristan da Silva|70,2026,2026-01-30,Tristan da Silva,ORL,TOR,1,0,10,0,70,22,8,1,0,2,0,1,0,9,9,8,1,0,0,,,
+Tristan da Silva|71,2026,2026-01-28,Tristan da Silva,ORL,MIA,0,0,9,0,71,21,12,2,4,2,3,0,1,18,14,16,6,0,0,,,
+Tristan da Silva|72,2026,2026-01-26,Tristan da Silva,ORL,CLE,0,0,16,0,72,9,5,1,1,1,1,1,1,7,6,6,2,0,0,,,
+Tristan da Silva|73,2026,2026-01-24,Tristan da Silva,ORL,CLE,1,0,14,0,73,20,0,1,0,0,1,0,0,1,1,0,1,0,0,,,
+Tristan da Silva|74,2026,2026-01-22,Tristan da Silva,ORL,CHA,1,1,27,0,74,19,3,3,1,1,1,0,2,7,6,4,4,0,0,,,
+Tristan da Silva|75,2026,2026-01-18,Tristan da Silva,ORL,MEM,0,0,17,0,75,18,4,3,0,0,0,1,0,7,7,4,3,0,0,,,
+Tristan da Silva|76,2026,2026-01-15,Tristan da Silva,ORL,MEM,1,0,7,0,76,22,8,4,2,0,4,0,2,14,12,10,6,0,0,,,
+Tristan da Silva|77,2026,2026-01-11,Tristan da Silva,ORL,NO,1,0,10,0,77,19,16,0,1,4,0,0,0,17,16,17,1,0,0,,,
+Tristan da Silva|78,2026,2026-01-07,Tristan da Silva,ORL,BKN,0,1,1,1,78,24,14,3,2,2,1,0,0,19,17,16,5,0,0,,,
+Tristan da Silva|79,2026,2026-01-06,Tristan da Silva,ORL,WSH,0,1,8,0,79,22,13,1,1,3,2,0,2,15,14,14,2,0,0,,,
+Tristan da Silva|80,2026,2026-01-04,Tristan da Silva,ORL,IND,1,1,8,0,80,28,10,0,0,2,1,0,1,10,10,10,0,0,0,,,
+Tristan da Silva|81,2026,2026-01-02,Tristan da Silva,ORL,CHI,0,0,7,0,81,25,7,3,1,1,1,0,2,11,10,8,4,0,0,,,
+Tristan da Silva|82,2026,2025-12-31,Tristan da Silva,ORL,IND,0,0,2,0,82,15,0,4,3,0,0,0,1,7,4,3,7,0,0,,,
+Tristan da Silva|83,2026,2025-12-29,Tristan da Silva,ORL,TOR,0,0,1,0,83,27,6,6,1,0,0,0,0,13,12,7,7,0,0,,,
+Tristan da Silva|84,2026,2025-12-27,Tristan da Silva,ORL,DEN,1,0,1,1,84,30,17,5,0,2,1,0,0,22,22,17,5,0,0,,,
+Tristan da Silva|85,2026,2025-12-26,Tristan da Silva,ORL,CHA,1,0,15,0,85,22,8,2,2,1,0,1,0,12,10,10,4,0,0,,,
+Tristan da Silva|86,2026,2025-12-13,Tristan da Silva,ORL,NY,1,0,12,0,86,12,0,1,0,0,0,0,0,1,1,0,1,0,0,,,
+Tristan da Silva|87,2026,2025-12-09,Tristan da Silva,ORL,MIA,1,0,9,0,87,28,11,7,2,2,0,0,3,20,18,13,9,0,0,,,
+Tristan da Silva|88,2026,2025-12-07,Tristan da Silva,ORL,NY,0,0,6,0,88,18,0,5,1,0,1,0,1,6,5,1,6,0,0,,,
+Tristan da Silva|89,2026,2025-12-05,Tristan da Silva,ORL,MIA,1,0,1,0,89,25,3,5,0,1,1,0,2,8,8,3,5,0,0,,,
+Tristan da Silva|90,2026,2025-12-03,Tristan da Silva,ORL,SA,1,1,2,0,90,26,12,4,0,2,2,0,1,16,16,12,4,0,0,,,
+Tristan da Silva|91,2026,2025-12-01,Tristan da Silva,ORL,CHI,1,1,5,0,91,21,0,2,1,0,1,1,1,3,2,1,3,0,0,,,
+Tristan da Silva|92,2026,2025-11-28,Tristan da Silva,ORL,DET,0,1,3,0,92,21,8,3,0,0,1,0,2,11,11,8,3,0,0,,,
+Tristan da Silva|93,2026,2025-11-25,Tristan da Silva,ORL,PHI,0,1,41,0,93,17,10,4,3,2,0,1,0,17,14,13,7,0,0,,,
+Tristan da Silva|94,2026,2025-11-23,Tristan da Silva,ORL,BOS,0,1,9,1,94,23,9,1,2,1,1,1,0,12,10,11,3,0,0,,,
+Tristan da Silva|95,2026,2025-11-22,Tristan da Silva,ORL,NY,1,1,12,0,95,28,4,3,4,0,0,0,1,11,7,8,7,0,0,,,
+Tristan da Silva|96,2026,2025-11-20,Tristan da Silva,ORL,LAC,1,1,28,0,96,30,17,8,1,3,0,0,0,26,25,18,9,0,0,,,
+Tristan da Silva|97,2026,2025-11-18,Tristan da Silva,ORL,GS,1,1,8,0,97,29,15,4,2,3,1,0,2,21,19,17,6,0,0,,,
+Tristan da Silva|98,2026,2025-11-16,Tristan da Silva,ORL,HOU,0,1,4,0,98,40,13,6,2,2,3,1,0,21,19,15,8,0,0,,,
+Tristan da Silva|99,2026,2025-11-14,Tristan da Silva,ORL,BKN,1,1,7,0,99,32,22,9,1,5,0,1,3,32,31,23,10,0,0,,,
+Tristan da Silva|100,2026,2025-11-12,Tristan da Silva,ORL,NY,0,0,17,0,100,22,8,5,2,1,0,0,1,15,13,10,7,0,0,,,
+Tristan da Silva|101,2026,2025-11-10,Tristan da Silva,ORL,POR,1,0,3,1,101,17,2,3,0,0,0,0,0,5,5,2,3,0,0,,,
+Tristan da Silva|102,2026,2025-11-09,Tristan da Silva,ORL,BOS,1,0,4,0,102,23,12,5,0,2,0,0,0,17,17,12,5,0,0,,,
+Tristan da Silva|103,2026,2025-11-07,Tristan da Silva,ORL,BOS,1,0,13,0,103,18,11,2,0,3,0,0,0,13,13,11,2,0,0,,,
+Tristan da Silva|104,2026,2025-11-04,Tristan da Silva,ORL,ATL,0,0,15,0,104,25,20,4,2,4,2,0,3,26,24,22,6,0,0,,,
+Tristan da Silva|105,2026,2025-11-01,Tristan da Silva,ORL,WSH,0,0,31,0,105,22,2,2,1,0,1,0,1,5,4,3,3,0,0,,,
+Tristan da Silva|106,2026,2025-10-30,Tristan da Silva,ORL,CHA,0,0,16,1,106,22,19,3,1,3,3,0,2,23,22,20,4,0,0,,,
+Tristan da Silva|107,2026,2025-10-29,Tristan da Silva,ORL,DET,0,0,19,0,107,21,15,3,0,3,1,0,0,18,18,15,3,0,0,,,
+Tristan da Silva|108,2026,2025-10-27,Tristan da Silva,ORL,PHI,0,0,12,0,108,15,0,2,1,0,0,0,0,3,2,1,3,0,0,,,
+Tristan da Silva|109,2026,2025-10-25,Tristan da Silva,ORL,CHI,1,0,12,1,109,24,8,3,1,0,0,1,0,12,11,9,4,0,0,,,
+Tristan da Silva|110,2026,2025-10-24,Tristan da Silva,ORL,ATL,1,0,4,0,110,24,15,6,3,2,3,0,1,24,21,18,9,0,0,,,
+Tristan da Silva|111,2026,2025-10-22,Tristan da Silva,ORL,MIA,1,0,4,0,111,18,16,1,0,3,0,0,1,17,17,16,1,0,0,,,
 Tristen Newton|1,2026,2026-04-12,Tristen Newton,HOU,MEM,1,0,31,0,1,12,12,3,0,2,1,0,0,15,15,12,3,0,0,,,
 Ty Jerome|1,2027,2026-12-05,Ty Jerome,MEM,POR,0,1,14,0,1,27,15,3,3,1,0,0,0,21,18,18,6,0,0,17,0,5
 Ty Jerome|2,2027,2026-12-02,Ty Jerome,MEM,DET,0,1,8,1,2,28,17,4,4,1,1,0,1,25,21,21,8,0,0,14,2,4
@@ -700,121 +999,122 @@ VJ Edgecombe|111,2026,2025-10-28,VJ Edgecombe,PHI,WSH,0,1,5,1,111,40,14,6,4,4,1,
 VJ Edgecombe|112,2026,2025-10-27,VJ Edgecombe,PHI,ORL,1,1,12,0,112,39,26,4,7,2,1,1,2,37,30,33,11,0,0,,,
 VJ Edgecombe|113,2026,2025-10-25,VJ Edgecombe,PHI,CHA,1,1,4,0,113,40,15,6,8,1,3,1,2,29,21,23,14,0,0,,,
 VJ Edgecombe|114,2026,2025-10-22,VJ Edgecombe,PHI,BOS,0,1,1,0,114,42,34,7,3,5,1,0,2,44,41,37,10,0,0,,,
-Victor Wembanyama|1,2027,2026-12-18,Victor Wembanyama,SA,CHI,1,1,4,0,1,34,28,13,3,3,1,5,2,44,41,31,16,1,0,18,11,5
-Victor Wembanyama|2,2027,2026-12-16,Victor Wembanyama,SA,TOR,0,1,13,1,2,27,26,16,3,2,0,8,2,45,42,29,19,1,0,20,4,7
-Victor Wembanyama|3,2027,2026-12-15,Victor Wembanyama,SA,CLE,0,1,4,0,3,31,39,12,1,2,2,0,1,52,51,40,13,1,0,27,10,5
-Victor Wembanyama|4,2027,2026-12-13,Victor Wembanyama,SA,LAC,1,1,5,0,4,39,46,16,8,2,2,3,2,70,62,54,24,1,0,35,9,6
-Victor Wembanyama|5,2027,2026-12-11,Victor Wembanyama,SA,BOS,0,1,10,0,5,39,30,14,1,2,1,0,1,45,44,31,15,1,0,22,6,9
-Victor Wembanyama|6,2027,2026-12-08,Victor Wembanyama,SA,MEM,0,1,18,0,6,35,35,14,1,4,0,3,4,50,49,36,15,1,0,24,11,9
-Victor Wembanyama|7,2027,2026-12-04,Victor Wembanyama,SA,DAL,0,1,7,0,7,36,40,6,2,3,1,2,2,48,46,42,8,0,0,21,13,7
-Victor Wembanyama|8,2027,2026-12-02,Victor Wembanyama,SA,TOR,1,1,11,0,8,35,34,11,5,3,2,2,2,50,45,39,16,1,0,19,10,5
-Victor Wembanyama|9,2027,2026-11-29,Victor Wembanyama,SA,BOS,1,1,21,0,9,31,40,10,3,1,2,7,1,53,50,43,13,1,0,23,15,5
-Victor Wembanyama|10,2027,2026-11-27,Victor Wembanyama,SA,LAL,1,1,3,0,10,35,25,16,2,2,4,2,2,43,41,27,18,1,0,25,8,5
-Victor Wembanyama|11,2027,2026-11-25,Victor Wembanyama,SA,POR,0,1,5,0,11,35,44,16,3,3,1,2,3,63,60,47,19,1,0,30,10,9
-Victor Wembanyama|12,2027,2026-11-21,Victor Wembanyama,SA,NO,1,1,23,0,12,32,50,18,1,5,4,5,3,69,68,51,19,1,0,29,6,11
-Victor Wembanyama|13,2027,2026-11-19,Victor Wembanyama,SA,LAC,1,1,12,0,13,33,32,11,3,2,1,1,3,46,43,35,14,1,0,26,4,7
-Victor Wembanyama|14,2027,2026-11-17,Victor Wembanyama,SA,DET,1,1,12,0,14,34,25,18,4,1,1,1,3,47,43,29,22,1,0,23,2,8
-Victor Wembanyama|15,2027,2026-11-15,Victor Wembanyama,SA,UTAH,0,1,8,0,15,35,26,10,6,4,1,5,2,42,36,32,16,1,0,21,3,12
-Victor Wembanyama|16,2027,2026-11-13,Victor Wembanyama,SA,GS,1,1,38,0,16,21,12,12,6,0,1,2,2,30,24,18,18,1,0,11,3,2
-Victor Wembanyama|17,2027,2026-11-11,Victor Wembanyama,SA,CHI,0,1,5,0,17,32,32,9,1,2,2,5,1,42,41,33,10,0,0,18,5,6
-Victor Wembanyama|18,2027,2026-11-09,Victor Wembanyama,SA,PHX,0,1,26,0,18,25,40,11,3,2,0,8,1,54,51,43,14,1,0,19,10,3
-Victor Wembanyama|19,2027,2026-11-07,Victor Wembanyama,SA,POR,0,1,22,1,19,24,29,7,3,3,1,2,2,39,36,32,10,0,0,13,9,6
-Victor Wembanyama|20,2027,2026-11-06,Victor Wembanyama,SA,SAC,0,1,15,0,20,26,30,14,2,4,0,2,3,46,44,32,16,1,0,18,9,6
-Victor Wembanyama|21,2027,2026-11-04,Victor Wembanyama,SA,DAL,1,1,1,0,21,34,52,24,2,1,2,8,1,78,76,54,26,1,0,28,23,8
-Victor Wembanyama|22,2027,2026-11-02,Victor Wembanyama,SA,UTAH,1,1,22,0,22,24,12,11,5,0,1,3,5,28,23,17,16,1,0,15,3,5
-Victor Wembanyama|23,2027,2026-10-31,Victor Wembanyama,SA,MIN,1,1,10,0,23,34,43,7,4,3,1,6,3,54,50,47,11,0,0,34,9,8
-Victor Wembanyama|24,2027,2026-10-28,Victor Wembanyama,SA,UTAH,0,1,6,1,24,39,36,14,5,4,3,2,0,55,50,41,19,1,0,25,4,10
-Victor Wembanyama|25,2027,2026-10-27,Victor Wembanyama,SA,SAC,1,1,27,0,25,27,29,10,2,0,2,5,0,41,39,31,12,1,0,21,1,3
-Victor Wembanyama|26,2027,2026-10-24,Victor Wembanyama,SA,DAL,0,1,16,1,26,29,23,7,2,2,1,4,2,32,30,25,9,0,0,18,5,6
-Victor Wembanyama|27,2027,2026-10-23,Victor Wembanyama,SA,HOU,1,1,4,0,27,32,25,13,2,2,0,2,2,40,38,27,15,1,0,21,8,6
-Victor Wembanyama|28,2027,2026-10-20,Victor Wembanyama,SA,OKC,1,1,12,0,28,34,12,13,3,0,1,6,4,28,25,15,16,1,0,13,12,4
-Victor Wembanyama|29,2026,2026-06-13,Victor Wembanyama,SA,NY,1,1,4,0,29,38,19,14,2,1,0,5,2,35,33,21,16,1,0,,,
-Victor Wembanyama|30,2026,2026-06-10,Victor Wembanyama,SA,NY,0,1,1,0,30,44,24,13,1,2,0,3,0,38,37,25,14,1,0,,,
-Victor Wembanyama|31,2026,2026-06-08,Victor Wembanyama,SA,NY,0,1,4,0,31,39,32,8,6,2,2,3,1,46,40,38,14,0,0,,,
-Victor Wembanyama|32,2026,2026-06-05,Victor Wembanyama,SA,NY,1,1,1,0,32,40,29,9,2,2,2,4,4,40,38,31,11,0,0,,,
-Victor Wembanyama|33,2026,2026-06-03,Victor Wembanyama,SA,NY,1,1,10,0,33,38,26,12,2,2,1,3,6,40,38,28,14,1,0,,,
-Victor Wembanyama|34,2026,2026-05-30,Victor Wembanyama,SA,OKC,0,1,8,0,34,42,22,7,2,3,1,1,1,31,29,24,9,0,0,,,
-Victor Wembanyama|35,2026,2026-05-28,Victor Wembanyama,SA,OKC,1,1,27,0,35,28,28,10,2,4,2,3,3,40,38,30,12,1,0,,,
-Victor Wembanyama|36,2026,2026-05-26,Victor Wembanyama,SA,OKC,0,1,13,0,36,38,20,6,1,0,2,3,2,27,26,21,7,0,0,,,
-Victor Wembanyama|37,2026,2026-05-24,Victor Wembanyama,SA,OKC,1,1,21,0,37,31,33,8,5,3,2,3,4,46,41,38,13,0,0,,,
-Victor Wembanyama|38,2026,2026-05-22,Victor Wembanyama,SA,OKC,1,1,15,0,38,39,26,4,3,2,1,2,2,33,30,29,7,0,0,,,
-Victor Wembanyama|39,2026,2026-05-20,Victor Wembanyama,SA,OKC,0,1,9,0,39,37,21,17,6,3,1,4,4,44,38,27,23,1,0,,,
-Victor Wembanyama|40,2026,2026-05-18,Victor Wembanyama,SA,OKC,0,1,7,0,40,49,41,24,3,1,1,3,3,68,65,44,27,1,0,,,
-Victor Wembanyama|41,2026,2026-05-15,Victor Wembanyama,SA,MIN,0,1,30,0,41,27,19,6,2,0,0,3,4,27,25,21,8,0,0,,,
-Victor Wembanyama|42,2026,2026-05-12,Victor Wembanyama,SA,MIN,1,1,29,0,42,33,27,17,5,2,0,3,4,49,44,32,22,1,0,,,
-Victor Wembanyama|43,2026,2026-05-10,Victor Wembanyama,SA,MIN,0,1,5,0,43,12,4,4,1,0,0,0,2,9,8,5,5,0,0,,,
-Victor Wembanyama|44,2026,2026-05-08,Victor Wembanyama,SA,MIN,0,1,7,0,44,37,39,15,1,3,1,5,1,55,54,40,16,1,0,,,
-Victor Wembanyama|45,2026,2026-05-06,Victor Wembanyama,SA,MIN,1,1,38,0,45,26,19,15,2,2,1,2,2,36,34,21,17,1,0,,,
-Victor Wembanyama|46,2026,2026-05-04,Victor Wembanyama,SA,MIN,1,1,2,0,46,40,11,15,5,0,0,12,3,31,26,16,20,1,1,,,
-Victor Wembanyama|47,2026,2026-04-28,Victor Wembanyama,SA,POR,1,1,19,0,47,34,17,14,3,1,0,6,1,34,31,20,17,1,0,,,
-Victor Wembanyama|48,2026,2026-04-26,Victor Wembanyama,SA,POR,0,1,21,0,48,34,27,12,3,1,4,7,4,42,39,30,15,1,0,,,
-Victor Wembanyama|49,2026,2026-04-21,Victor Wembanyama,SA,POR,1,1,3,0,49,12,5,4,1,0,0,1,2,10,9,6,5,0,0,,,
-Victor Wembanyama|50,2026,2026-04-19,Victor Wembanyama,SA,POR,1,1,13,0,50,33,35,5,1,5,0,2,4,41,40,36,6,0,0,,,
-Victor Wembanyama|51,2026,2026-04-10,Victor Wembanyama,SA,DAL,1,1,19,0,51,26,40,13,5,2,1,2,2,58,53,45,18,1,0,,,
-Victor Wembanyama|52,2026,2026-04-06,Victor Wembanyama,SA,PHI,1,1,13,0,52,16,17,5,1,1,0,3,2,23,22,18,6,0,0,,,
-Victor Wembanyama|53,2026,2026-04-04,Victor Wembanyama,SA,DEN,0,1,2,0,53,40,34,18,7,2,1,5,1,59,52,41,25,1,0,,,
-Victor Wembanyama|54,2026,2026-04-01,Victor Wembanyama,SA,GS,0,1,14,0,54,29,41,18,3,2,0,3,0,62,59,44,21,1,0,,,
-Victor Wembanyama|55,2026,2026-03-30,Victor Wembanyama,SA,CHI,1,1,15,0,55,31,41,16,4,3,1,3,2,61,57,45,20,1,0,,,
-Victor Wembanyama|56,2026,2026-03-28,Victor Wembanyama,SA,MIL,0,1,32,0,56,31,23,15,6,0,2,1,3,44,38,29,21,1,0,,,
-Victor Wembanyama|57,2026,2026-03-25,Victor Wembanyama,SA,MEM,0,1,25,0,57,27,19,15,3,1,3,7,2,37,34,22,18,1,0,,,
-Victor Wembanyama|58,2026,2026-03-23,Victor Wembanyama,SA,MIA,0,1,25,0,58,26,26,15,4,1,0,5,2,45,41,30,19,1,0,,,
-Victor Wembanyama|59,2026,2026-03-21,Victor Wembanyama,SA,IND,1,1,15,0,59,26,20,8,6,1,1,5,2,34,28,26,14,0,0,,,
-Victor Wembanyama|60,2026,2026-03-19,Victor Wembanyama,SA,PHX,1,1,1,0,60,35,34,12,1,2,3,1,3,47,46,35,13,1,0,,,
-Victor Wembanyama|61,2026,2026-03-17,Victor Wembanyama,SA,SAC,0,1,28,1,61,22,18,8,3,2,0,1,0,29,26,21,11,0,0,,,
-Victor Wembanyama|62,2026,2026-03-16,Victor Wembanyama,SA,LAC,0,1,4,0,62,34,21,13,2,2,1,4,3,36,34,23,15,1,0,,,
-Victor Wembanyama|63,2026,2026-03-14,Victor Wembanyama,SA,CHA,1,1,13,0,63,31,32,12,8,5,2,4,2,52,44,40,20,1,0,,,
-Victor Wembanyama|64,2026,2026-03-10,Victor Wembanyama,SA,BOS,1,1,9,0,64,37,39,11,3,8,1,2,6,53,50,42,14,1,0,,,
-Victor Wembanyama|65,2026,2026-03-08,Victor Wembanyama,SA,HOU,1,1,25,0,65,30,29,8,1,2,2,4,0,38,37,30,9,0,0,,,
-Victor Wembanyama|66,2026,2026-03-06,Victor Wembanyama,SA,LAC,1,1,4,1,66,22,27,10,1,4,1,4,1,38,37,28,11,1,0,,,
-Victor Wembanyama|67,2026,2026-03-05,Victor Wembanyama,SA,DET,1,1,15,0,67,39,38,16,3,4,0,5,0,57,54,41,19,1,0,,,
-Victor Wembanyama|68,2026,2026-03-03,Victor Wembanyama,SA,PHI,0,1,40,0,68,24,10,8,4,1,3,6,3,22,18,14,12,0,0,,,
-Victor Wembanyama|69,2026,2026-03-01,Victor Wembanyama,SA,NY,0,1,25,0,69,34,25,13,2,1,0,4,7,40,38,27,15,1,0,,,
-Victor Wembanyama|70,2026,2026-02-26,Victor Wembanyama,SA,BKN,0,1,16,1,70,26,12,8,5,0,2,2,1,25,20,17,13,0,0,,,
-Victor Wembanyama|71,2026,2026-02-25,Victor Wembanyama,SA,TOR,0,1,3,0,71,30,12,8,3,1,1,5,3,23,20,15,11,0,0,,,
-Victor Wembanyama|72,2026,2026-02-23,Victor Wembanyama,SA,DET,0,1,11,0,72,36,21,17,4,2,1,6,3,42,38,25,21,1,0,,,
-Victor Wembanyama|73,2026,2026-02-21,Victor Wembanyama,SA,SAC,1,1,17,0,73,30,28,15,6,1,1,4,1,49,43,34,21,1,0,,,
-Victor Wembanyama|74,2026,2026-02-19,Victor Wembanyama,SA,PHX,1,1,27,0,74,25,17,11,4,1,1,5,1,32,28,21,15,1,0,,,
-Victor Wembanyama|75,2026,2026-02-11,Victor Wembanyama,SA,GS,0,1,13,1,75,33,26,9,4,2,1,2,1,39,35,30,13,0,0,,,
-Victor Wembanyama|76,2026,2026-02-10,Victor Wembanyama,SA,LAL,0,1,28,0,76,26,40,12,2,4,2,1,4,54,52,42,14,1,0,,,
-Victor Wembanyama|77,2026,2026-02-07,Victor Wembanyama,SA,DAL,1,1,13,0,77,27,16,11,1,1,0,3,0,28,27,17,12,1,0,,,
-Victor Wembanyama|78,2026,2026-02-05,Victor Wembanyama,SA,DAL,0,1,12,1,78,34,29,11,6,5,2,3,3,46,40,35,17,1,0,,,
-Victor Wembanyama|79,2026,2026-02-04,Victor Wembanyama,SA,OKC,1,1,10,0,79,28,22,14,2,1,0,2,2,38,36,24,16,1,0,,,
-Victor Wembanyama|80,2026,2026-02-01,Victor Wembanyama,SA,ORL,1,1,9,1,80,28,25,8,2,0,4,5,2,35,33,27,10,0,0,,,
-Victor Wembanyama|81,2026,2026-01-31,Victor Wembanyama,SA,CHA,0,1,5,0,81,31,16,8,1,0,1,0,2,25,24,17,9,0,0,,,
-Victor Wembanyama|82,2026,2026-01-28,Victor Wembanyama,SA,HOU,0,1,12,0,82,29,28,16,3,0,2,5,4,47,44,31,19,1,0,,,
-Victor Wembanyama|83,2026,2026-01-25,Victor Wembanyama,SA,NO,1,1,9,0,83,31,16,16,0,2,0,4,3,32,32,16,16,1,0,,,
-Victor Wembanyama|84,2026,2026-01-22,Victor Wembanyama,SA,UTAH,0,1,17,0,84,33,26,14,3,4,1,5,3,43,40,29,17,1,0,,,
-Victor Wembanyama|85,2026,2026-01-20,Victor Wembanyama,SA,HOU,0,1,5,1,85,30,14,10,2,0,0,0,1,26,24,16,12,1,0,,,
-Victor Wembanyama|86,2026,2026-01-19,Victor Wembanyama,SA,UTAH,1,1,13,0,86,26,33,10,1,7,2,2,1,44,43,34,11,1,0,,,
-Victor Wembanyama|87,2026,2026-01-17,Victor Wembanyama,SA,MIN,1,1,3,0,87,31,39,9,3,4,0,2,2,51,48,42,12,0,0,,,
-Victor Wembanyama|88,2026,2026-01-15,Victor Wembanyama,SA,MIL,1,1,18,0,88,22,22,10,1,5,0,2,1,33,32,23,11,1,0,,,
-Victor Wembanyama|89,2026,2026-01-13,Victor Wembanyama,SA,OKC,0,1,21,0,89,28,17,7,1,0,0,1,1,25,24,18,8,0,0,,,
-Victor Wembanyama|90,2026,2026-01-11,Victor Wembanyama,SA,MIN,0,1,1,1,90,27,29,7,1,3,3,0,1,37,36,30,8,0,0,,,
-Victor Wembanyama|91,2026,2026-01-10,Victor Wembanyama,SA,BOS,0,0,5,0,91,26,21,6,1,1,0,3,0,28,27,22,7,0,0,,,
-Victor Wembanyama|92,2026,2026-01-07,Victor Wembanyama,SA,LAL,1,0,16,1,92,26,16,14,2,0,2,4,4,32,30,18,16,1,0,,,
-Victor Wembanyama|93,2026,2026-01-06,Victor Wembanyama,SA,MEM,0,0,1,0,93,21,30,5,3,3,1,1,2,38,35,33,8,0,0,,,
-Victor Wembanyama|94,2026,2025-12-31,Victor Wembanyama,SA,NY,1,1,2,0,94,24,31,13,1,2,0,1,3,45,44,32,14,1,0,,,
-Victor Wembanyama|95,2026,2025-12-29,Victor Wembanyama,SA,CLE,1,1,12,0,95,27,26,14,3,2,1,1,2,43,40,29,17,1,0,,,
-Victor Wembanyama|96,2026,2025-12-27,Victor Wembanyama,SA,UTAH,1,1,13,0,96,28,32,7,3,0,0,5,3,42,39,35,10,0,0,,,
-Victor Wembanyama|97,2026,2025-12-25,Victor Wembanyama,SA,OKC,0,0,15,0,97,26,19,11,2,2,1,1,3,32,30,21,13,1,0,,,
-Victor Wembanyama|98,2026,2025-12-23,Victor Wembanyama,SA,OKC,1,0,20,0,98,23,12,5,3,1,0,0,3,20,17,15,8,0,0,,,
-Victor Wembanyama|99,2026,2025-12-21,Victor Wembanyama,SA,WSH,0,0,11,0,99,22,14,12,2,0,0,2,2,28,26,16,14,1,0,,,
-Victor Wembanyama|100,2026,2025-12-19,Victor Wembanyama,SA,ATL,0,0,28,1,100,21,26,12,3,2,1,2,2,41,38,29,15,1,0,,,
-Victor Wembanyama|101,2026,2025-12-18,Victor Wembanyama,SA,WSH,1,0,25,0,101,17,15,8,4,1,0,4,2,27,23,19,12,0,0,,,
-Victor Wembanyama|102,2026,2025-12-16,Victor Wembanyama,SA,NY,0,0,11,0,102,25,18,6,1,2,1,2,1,25,24,19,7,0,0,,,
-Victor Wembanyama|103,2026,2025-12-13,Victor Wembanyama,SA,OKC,0,0,2,0,103,21,22,9,2,1,1,2,5,33,31,24,11,0,0,,,
-Victor Wembanyama|104,2026,2025-11-14,Victor Wembanyama,SA,GS,1,1,1,0,104,38,26,12,4,3,1,3,3,42,38,30,16,1,0,,,
-Victor Wembanyama|105,2026,2025-11-12,Victor Wembanyama,SA,GS,1,1,5,0,105,36,31,15,10,3,0,1,8,56,46,41,25,1,1,,,
-Victor Wembanyama|106,2026,2025-11-10,Victor Wembanyama,SA,CHI,0,1,4,0,106,36,38,12,5,6,1,5,3,55,50,43,17,1,0,,,
-Victor Wembanyama|107,2026,2025-11-08,Victor Wembanyama,SA,NO,1,1,7,1,107,32,18,18,3,2,1,3,5,39,36,21,21,1,0,,,
-Victor Wembanyama|108,2026,2025-11-07,Victor Wembanyama,SA,HOU,1,1,11,0,108,37,22,8,4,0,1,2,4,34,30,26,12,0,0,,,
-Victor Wembanyama|109,2026,2025-11-05,Victor Wembanyama,SA,LAL,0,1,2,0,109,33,19,8,3,0,1,1,5,30,27,22,11,0,0,,,
-Victor Wembanyama|110,2026,2025-11-02,Victor Wembanyama,SA,PHX,0,1,12,0,110,34,9,9,2,1,1,4,6,20,18,11,11,0,0,,,
-Victor Wembanyama|111,2026,2025-10-30,Victor Wembanyama,SA,MIA,1,1,6,0,111,40,27,18,6,1,1,5,3,51,45,33,24,1,0,,,
-Victor Wembanyama|112,2026,2025-10-27,Victor Wembanyama,SA,TOR,1,1,18,1,112,31,24,15,4,0,1,1,4,43,39,28,19,1,0,,,
-Victor Wembanyama|113,2026,2025-10-26,Victor Wembanyama,SA,BKN,1,1,11,0,113,36,31,14,4,3,3,6,2,49,45,35,18,1,0,,,
-Victor Wembanyama|114,2026,2025-10-24,Victor Wembanyama,SA,NO,0,1,4,0,114,32,29,11,2,0,1,9,0,42,40,31,13,1,0,,,
-Victor Wembanyama|115,2026,2025-10-22,Victor Wembanyama,SA,DAL,0,1,33,0,115,30,40,15,1,1,1,3,0,56,55,41,16,1,0,,,
+Victor Wembanyama|1,2027,2026-12-20,Victor Wembanyama,SA,NO,0,1,13,0,1,35,27,12,1,0,0,4,3,40,39,28,13,1,0,17,12,3
+Victor Wembanyama|2,2027,2026-12-18,Victor Wembanyama,SA,CHI,1,1,4,0,2,34,28,13,3,3,1,5,2,44,41,31,16,1,0,18,11,5
+Victor Wembanyama|3,2027,2026-12-16,Victor Wembanyama,SA,TOR,0,1,13,1,3,27,26,16,3,2,0,8,2,45,42,29,19,1,0,20,4,7
+Victor Wembanyama|4,2027,2026-12-15,Victor Wembanyama,SA,CLE,0,1,4,0,4,31,39,12,1,2,2,0,1,52,51,40,13,1,0,27,10,5
+Victor Wembanyama|5,2027,2026-12-13,Victor Wembanyama,SA,LAC,1,1,5,0,5,39,46,16,8,2,2,3,2,70,62,54,24,1,0,35,9,6
+Victor Wembanyama|6,2027,2026-12-11,Victor Wembanyama,SA,BOS,0,1,10,0,6,39,30,14,1,2,1,0,1,45,44,31,15,1,0,22,6,9
+Victor Wembanyama|7,2027,2026-12-08,Victor Wembanyama,SA,MEM,0,1,18,0,7,35,35,14,1,4,0,3,4,50,49,36,15,1,0,24,11,9
+Victor Wembanyama|8,2027,2026-12-04,Victor Wembanyama,SA,DAL,0,1,7,0,8,36,40,6,2,3,1,2,2,48,46,42,8,0,0,21,13,7
+Victor Wembanyama|9,2027,2026-12-02,Victor Wembanyama,SA,TOR,1,1,11,0,9,35,34,11,5,3,2,2,2,50,45,39,16,1,0,19,10,5
+Victor Wembanyama|10,2027,2026-11-29,Victor Wembanyama,SA,BOS,1,1,21,0,10,31,40,10,3,1,2,7,1,53,50,43,13,1,0,23,15,5
+Victor Wembanyama|11,2027,2026-11-27,Victor Wembanyama,SA,LAL,1,1,3,0,11,35,25,16,2,2,4,2,2,43,41,27,18,1,0,25,8,5
+Victor Wembanyama|12,2027,2026-11-25,Victor Wembanyama,SA,POR,0,1,5,0,12,35,44,16,3,3,1,2,3,63,60,47,19,1,0,30,10,9
+Victor Wembanyama|13,2027,2026-11-21,Victor Wembanyama,SA,NO,1,1,23,0,13,32,50,18,1,5,4,5,3,69,68,51,19,1,0,29,6,11
+Victor Wembanyama|14,2027,2026-11-19,Victor Wembanyama,SA,LAC,1,1,12,0,14,33,32,11,3,2,1,1,3,46,43,35,14,1,0,26,4,7
+Victor Wembanyama|15,2027,2026-11-17,Victor Wembanyama,SA,DET,1,1,12,0,15,34,25,18,4,1,1,1,3,47,43,29,22,1,0,23,2,8
+Victor Wembanyama|16,2027,2026-11-15,Victor Wembanyama,SA,UTAH,0,1,8,0,16,35,26,10,6,4,1,5,2,42,36,32,16,1,0,21,3,12
+Victor Wembanyama|17,2027,2026-11-13,Victor Wembanyama,SA,GS,1,1,38,0,17,21,12,12,6,0,1,2,2,30,24,18,18,1,0,11,3,2
+Victor Wembanyama|18,2027,2026-11-11,Victor Wembanyama,SA,CHI,0,1,5,0,18,32,32,9,1,2,2,5,1,42,41,33,10,0,0,18,5,6
+Victor Wembanyama|19,2027,2026-11-09,Victor Wembanyama,SA,PHX,0,1,26,0,19,25,40,11,3,2,0,8,1,54,51,43,14,1,0,19,10,3
+Victor Wembanyama|20,2027,2026-11-07,Victor Wembanyama,SA,POR,0,1,22,1,20,24,29,7,3,3,1,2,2,39,36,32,10,0,0,13,9,6
+Victor Wembanyama|21,2027,2026-11-06,Victor Wembanyama,SA,SAC,0,1,15,0,21,26,30,14,2,4,0,2,3,46,44,32,16,1,0,18,9,6
+Victor Wembanyama|22,2027,2026-11-04,Victor Wembanyama,SA,DAL,1,1,1,0,22,34,52,24,2,1,2,8,1,78,76,54,26,1,0,28,23,8
+Victor Wembanyama|23,2027,2026-11-02,Victor Wembanyama,SA,UTAH,1,1,22,0,23,24,12,11,5,0,1,3,5,28,23,17,16,1,0,15,3,5
+Victor Wembanyama|24,2027,2026-10-31,Victor Wembanyama,SA,MIN,1,1,10,0,24,34,43,7,4,3,1,6,3,54,50,47,11,0,0,34,9,8
+Victor Wembanyama|25,2027,2026-10-28,Victor Wembanyama,SA,UTAH,0,1,6,1,25,39,36,14,5,4,3,2,0,55,50,41,19,1,0,25,4,10
+Victor Wembanyama|26,2027,2026-10-27,Victor Wembanyama,SA,SAC,1,1,27,0,26,27,29,10,2,0,2,5,0,41,39,31,12,1,0,21,1,3
+Victor Wembanyama|27,2027,2026-10-24,Victor Wembanyama,SA,DAL,0,1,16,1,27,29,23,7,2,2,1,4,2,32,30,25,9,0,0,18,5,6
+Victor Wembanyama|28,2027,2026-10-23,Victor Wembanyama,SA,HOU,1,1,4,0,28,32,25,13,2,2,0,2,2,40,38,27,15,1,0,21,8,6
+Victor Wembanyama|29,2027,2026-10-20,Victor Wembanyama,SA,OKC,1,1,12,0,29,34,12,13,3,0,1,6,4,28,25,15,16,1,0,13,12,4
+Victor Wembanyama|30,2026,2026-06-13,Victor Wembanyama,SA,NY,1,1,4,0,30,38,19,14,2,1,0,5,2,35,33,21,16,1,0,,,
+Victor Wembanyama|31,2026,2026-06-10,Victor Wembanyama,SA,NY,0,1,1,0,31,44,24,13,1,2,0,3,0,38,37,25,14,1,0,,,
+Victor Wembanyama|32,2026,2026-06-08,Victor Wembanyama,SA,NY,0,1,4,0,32,39,32,8,6,2,2,3,1,46,40,38,14,0,0,,,
+Victor Wembanyama|33,2026,2026-06-05,Victor Wembanyama,SA,NY,1,1,1,0,33,40,29,9,2,2,2,4,4,40,38,31,11,0,0,,,
+Victor Wembanyama|34,2026,2026-06-03,Victor Wembanyama,SA,NY,1,1,10,0,34,38,26,12,2,2,1,3,6,40,38,28,14,1,0,,,
+Victor Wembanyama|35,2026,2026-05-30,Victor Wembanyama,SA,OKC,0,1,8,0,35,42,22,7,2,3,1,1,1,31,29,24,9,0,0,,,
+Victor Wembanyama|36,2026,2026-05-28,Victor Wembanyama,SA,OKC,1,1,27,0,36,28,28,10,2,4,2,3,3,40,38,30,12,1,0,,,
+Victor Wembanyama|37,2026,2026-05-26,Victor Wembanyama,SA,OKC,0,1,13,0,37,38,20,6,1,0,2,3,2,27,26,21,7,0,0,,,
+Victor Wembanyama|38,2026,2026-05-24,Victor Wembanyama,SA,OKC,1,1,21,0,38,31,33,8,5,3,2,3,4,46,41,38,13,0,0,,,
+Victor Wembanyama|39,2026,2026-05-22,Victor Wembanyama,SA,OKC,1,1,15,0,39,39,26,4,3,2,1,2,2,33,30,29,7,0,0,,,
+Victor Wembanyama|40,2026,2026-05-20,Victor Wembanyama,SA,OKC,0,1,9,0,40,37,21,17,6,3,1,4,4,44,38,27,23,1,0,,,
+Victor Wembanyama|41,2026,2026-05-18,Victor Wembanyama,SA,OKC,0,1,7,0,41,49,41,24,3,1,1,3,3,68,65,44,27,1,0,,,
+Victor Wembanyama|42,2026,2026-05-15,Victor Wembanyama,SA,MIN,0,1,30,0,42,27,19,6,2,0,0,3,4,27,25,21,8,0,0,,,
+Victor Wembanyama|43,2026,2026-05-12,Victor Wembanyama,SA,MIN,1,1,29,0,43,33,27,17,5,2,0,3,4,49,44,32,22,1,0,,,
+Victor Wembanyama|44,2026,2026-05-10,Victor Wembanyama,SA,MIN,0,1,5,0,44,12,4,4,1,0,0,0,2,9,8,5,5,0,0,,,
+Victor Wembanyama|45,2026,2026-05-08,Victor Wembanyama,SA,MIN,0,1,7,0,45,37,39,15,1,3,1,5,1,55,54,40,16,1,0,,,
+Victor Wembanyama|46,2026,2026-05-06,Victor Wembanyama,SA,MIN,1,1,38,0,46,26,19,15,2,2,1,2,2,36,34,21,17,1,0,,,
+Victor Wembanyama|47,2026,2026-05-04,Victor Wembanyama,SA,MIN,1,1,2,0,47,40,11,15,5,0,0,12,3,31,26,16,20,1,1,,,
+Victor Wembanyama|48,2026,2026-04-28,Victor Wembanyama,SA,POR,1,1,19,0,48,34,17,14,3,1,0,6,1,34,31,20,17,1,0,,,
+Victor Wembanyama|49,2026,2026-04-26,Victor Wembanyama,SA,POR,0,1,21,0,49,34,27,12,3,1,4,7,4,42,39,30,15,1,0,,,
+Victor Wembanyama|50,2026,2026-04-21,Victor Wembanyama,SA,POR,1,1,3,0,50,12,5,4,1,0,0,1,2,10,9,6,5,0,0,,,
+Victor Wembanyama|51,2026,2026-04-19,Victor Wembanyama,SA,POR,1,1,13,0,51,33,35,5,1,5,0,2,4,41,40,36,6,0,0,,,
+Victor Wembanyama|52,2026,2026-04-10,Victor Wembanyama,SA,DAL,1,1,19,0,52,26,40,13,5,2,1,2,2,58,53,45,18,1,0,,,
+Victor Wembanyama|53,2026,2026-04-06,Victor Wembanyama,SA,PHI,1,1,13,0,53,16,17,5,1,1,0,3,2,23,22,18,6,0,0,,,
+Victor Wembanyama|54,2026,2026-04-04,Victor Wembanyama,SA,DEN,0,1,2,0,54,40,34,18,7,2,1,5,1,59,52,41,25,1,0,,,
+Victor Wembanyama|55,2026,2026-04-01,Victor Wembanyama,SA,GS,0,1,14,0,55,29,41,18,3,2,0,3,0,62,59,44,21,1,0,,,
+Victor Wembanyama|56,2026,2026-03-30,Victor Wembanyama,SA,CHI,1,1,15,0,56,31,41,16,4,3,1,3,2,61,57,45,20,1,0,,,
+Victor Wembanyama|57,2026,2026-03-28,Victor Wembanyama,SA,MIL,0,1,32,0,57,31,23,15,6,0,2,1,3,44,38,29,21,1,0,,,
+Victor Wembanyama|58,2026,2026-03-25,Victor Wembanyama,SA,MEM,0,1,25,0,58,27,19,15,3,1,3,7,2,37,34,22,18,1,0,,,
+Victor Wembanyama|59,2026,2026-03-23,Victor Wembanyama,SA,MIA,0,1,25,0,59,26,26,15,4,1,0,5,2,45,41,30,19,1,0,,,
+Victor Wembanyama|60,2026,2026-03-21,Victor Wembanyama,SA,IND,1,1,15,0,60,26,20,8,6,1,1,5,2,34,28,26,14,0,0,,,
+Victor Wembanyama|61,2026,2026-03-19,Victor Wembanyama,SA,PHX,1,1,1,0,61,35,34,12,1,2,3,1,3,47,46,35,13,1,0,,,
+Victor Wembanyama|62,2026,2026-03-17,Victor Wembanyama,SA,SAC,0,1,28,1,62,22,18,8,3,2,0,1,0,29,26,21,11,0,0,,,
+Victor Wembanyama|63,2026,2026-03-16,Victor Wembanyama,SA,LAC,0,1,4,0,63,34,21,13,2,2,1,4,3,36,34,23,15,1,0,,,
+Victor Wembanyama|64,2026,2026-03-14,Victor Wembanyama,SA,CHA,1,1,13,0,64,31,32,12,8,5,2,4,2,52,44,40,20,1,0,,,
+Victor Wembanyama|65,2026,2026-03-10,Victor Wembanyama,SA,BOS,1,1,9,0,65,37,39,11,3,8,1,2,6,53,50,42,14,1,0,,,
+Victor Wembanyama|66,2026,2026-03-08,Victor Wembanyama,SA,HOU,1,1,25,0,66,30,29,8,1,2,2,4,0,38,37,30,9,0,0,,,
+Victor Wembanyama|67,2026,2026-03-06,Victor Wembanyama,SA,LAC,1,1,4,1,67,22,27,10,1,4,1,4,1,38,37,28,11,1,0,,,
+Victor Wembanyama|68,2026,2026-03-05,Victor Wembanyama,SA,DET,1,1,15,0,68,39,38,16,3,4,0,5,0,57,54,41,19,1,0,,,
+Victor Wembanyama|69,2026,2026-03-03,Victor Wembanyama,SA,PHI,0,1,40,0,69,24,10,8,4,1,3,6,3,22,18,14,12,0,0,,,
+Victor Wembanyama|70,2026,2026-03-01,Victor Wembanyama,SA,NY,0,1,25,0,70,34,25,13,2,1,0,4,7,40,38,27,15,1,0,,,
+Victor Wembanyama|71,2026,2026-02-26,Victor Wembanyama,SA,BKN,0,1,16,1,71,26,12,8,5,0,2,2,1,25,20,17,13,0,0,,,
+Victor Wembanyama|72,2026,2026-02-25,Victor Wembanyama,SA,TOR,0,1,3,0,72,30,12,8,3,1,1,5,3,23,20,15,11,0,0,,,
+Victor Wembanyama|73,2026,2026-02-23,Victor Wembanyama,SA,DET,0,1,11,0,73,36,21,17,4,2,1,6,3,42,38,25,21,1,0,,,
+Victor Wembanyama|74,2026,2026-02-21,Victor Wembanyama,SA,SAC,1,1,17,0,74,30,28,15,6,1,1,4,1,49,43,34,21,1,0,,,
+Victor Wembanyama|75,2026,2026-02-19,Victor Wembanyama,SA,PHX,1,1,27,0,75,25,17,11,4,1,1,5,1,32,28,21,15,1,0,,,
+Victor Wembanyama|76,2026,2026-02-11,Victor Wembanyama,SA,GS,0,1,13,1,76,33,26,9,4,2,1,2,1,39,35,30,13,0,0,,,
+Victor Wembanyama|77,2026,2026-02-10,Victor Wembanyama,SA,LAL,0,1,28,0,77,26,40,12,2,4,2,1,4,54,52,42,14,1,0,,,
+Victor Wembanyama|78,2026,2026-02-07,Victor Wembanyama,SA,DAL,1,1,13,0,78,27,16,11,1,1,0,3,0,28,27,17,12,1,0,,,
+Victor Wembanyama|79,2026,2026-02-05,Victor Wembanyama,SA,DAL,0,1,12,1,79,34,29,11,6,5,2,3,3,46,40,35,17,1,0,,,
+Victor Wembanyama|80,2026,2026-02-04,Victor Wembanyama,SA,OKC,1,1,10,0,80,28,22,14,2,1,0,2,2,38,36,24,16,1,0,,,
+Victor Wembanyama|81,2026,2026-02-01,Victor Wembanyama,SA,ORL,1,1,9,1,81,28,25,8,2,0,4,5,2,35,33,27,10,0,0,,,
+Victor Wembanyama|82,2026,2026-01-31,Victor Wembanyama,SA,CHA,0,1,5,0,82,31,16,8,1,0,1,0,2,25,24,17,9,0,0,,,
+Victor Wembanyama|83,2026,2026-01-28,Victor Wembanyama,SA,HOU,0,1,12,0,83,29,28,16,3,0,2,5,4,47,44,31,19,1,0,,,
+Victor Wembanyama|84,2026,2026-01-25,Victor Wembanyama,SA,NO,1,1,9,0,84,31,16,16,0,2,0,4,3,32,32,16,16,1,0,,,
+Victor Wembanyama|85,2026,2026-01-22,Victor Wembanyama,SA,UTAH,0,1,17,0,85,33,26,14,3,4,1,5,3,43,40,29,17,1,0,,,
+Victor Wembanyama|86,2026,2026-01-20,Victor Wembanyama,SA,HOU,0,1,5,1,86,30,14,10,2,0,0,0,1,26,24,16,12,1,0,,,
+Victor Wembanyama|87,2026,2026-01-19,Victor Wembanyama,SA,UTAH,1,1,13,0,87,26,33,10,1,7,2,2,1,44,43,34,11,1,0,,,
+Victor Wembanyama|88,2026,2026-01-17,Victor Wembanyama,SA,MIN,1,1,3,0,88,31,39,9,3,4,0,2,2,51,48,42,12,0,0,,,
+Victor Wembanyama|89,2026,2026-01-15,Victor Wembanyama,SA,MIL,1,1,18,0,89,22,22,10,1,5,0,2,1,33,32,23,11,1,0,,,
+Victor Wembanyama|90,2026,2026-01-13,Victor Wembanyama,SA,OKC,0,1,21,0,90,28,17,7,1,0,0,1,1,25,24,18,8,0,0,,,
+Victor Wembanyama|91,2026,2026-01-11,Victor Wembanyama,SA,MIN,0,1,1,1,91,27,29,7,1,3,3,0,1,37,36,30,8,0,0,,,
+Victor Wembanyama|92,2026,2026-01-10,Victor Wembanyama,SA,BOS,0,0,5,0,92,26,21,6,1,1,0,3,0,28,27,22,7,0,0,,,
+Victor Wembanyama|93,2026,2026-01-07,Victor Wembanyama,SA,LAL,1,0,16,1,93,26,16,14,2,0,2,4,4,32,30,18,16,1,0,,,
+Victor Wembanyama|94,2026,2026-01-06,Victor Wembanyama,SA,MEM,0,0,1,0,94,21,30,5,3,3,1,1,2,38,35,33,8,0,0,,,
+Victor Wembanyama|95,2026,2025-12-31,Victor Wembanyama,SA,NY,1,1,2,0,95,24,31,13,1,2,0,1,3,45,44,32,14,1,0,,,
+Victor Wembanyama|96,2026,2025-12-29,Victor Wembanyama,SA,CLE,1,1,12,0,96,27,26,14,3,2,1,1,2,43,40,29,17,1,0,,,
+Victor Wembanyama|97,2026,2025-12-27,Victor Wembanyama,SA,UTAH,1,1,13,0,97,28,32,7,3,0,0,5,3,42,39,35,10,0,0,,,
+Victor Wembanyama|98,2026,2025-12-25,Victor Wembanyama,SA,OKC,0,0,15,0,98,26,19,11,2,2,1,1,3,32,30,21,13,1,0,,,
+Victor Wembanyama|99,2026,2025-12-23,Victor Wembanyama,SA,OKC,1,0,20,0,99,23,12,5,3,1,0,0,3,20,17,15,8,0,0,,,
+Victor Wembanyama|100,2026,2025-12-21,Victor Wembanyama,SA,WSH,0,0,11,0,100,22,14,12,2,0,0,2,2,28,26,16,14,1,0,,,
+Victor Wembanyama|101,2026,2025-12-19,Victor Wembanyama,SA,ATL,0,0,28,1,101,21,26,12,3,2,1,2,2,41,38,29,15,1,0,,,
+Victor Wembanyama|102,2026,2025-12-18,Victor Wembanyama,SA,WSH,1,0,25,0,102,17,15,8,4,1,0,4,2,27,23,19,12,0,0,,,
+Victor Wembanyama|103,2026,2025-12-16,Victor Wembanyama,SA,NY,0,0,11,0,103,25,18,6,1,2,1,2,1,25,24,19,7,0,0,,,
+Victor Wembanyama|104,2026,2025-12-13,Victor Wembanyama,SA,OKC,0,0,2,0,104,21,22,9,2,1,1,2,5,33,31,24,11,0,0,,,
+Victor Wembanyama|105,2026,2025-11-14,Victor Wembanyama,SA,GS,1,1,1,0,105,38,26,12,4,3,1,3,3,42,38,30,16,1,0,,,
+Victor Wembanyama|106,2026,2025-11-12,Victor Wembanyama,SA,GS,1,1,5,0,106,36,31,15,10,3,0,1,8,56,46,41,25,1,1,,,
+Victor Wembanyama|107,2026,2025-11-10,Victor Wembanyama,SA,CHI,0,1,4,0,107,36,38,12,5,6,1,5,3,55,50,43,17,1,0,,,
+Victor Wembanyama|108,2026,2025-11-08,Victor Wembanyama,SA,NO,1,1,7,1,108,32,18,18,3,2,1,3,5,39,36,21,21,1,0,,,
+Victor Wembanyama|109,2026,2025-11-07,Victor Wembanyama,SA,HOU,1,1,11,0,109,37,22,8,4,0,1,2,4,34,30,26,12,0,0,,,
+Victor Wembanyama|110,2026,2025-11-05,Victor Wembanyama,SA,LAL,0,1,2,0,110,33,19,8,3,0,1,1,5,30,27,22,11,0,0,,,
+Victor Wembanyama|111,2026,2025-11-02,Victor Wembanyama,SA,PHX,0,1,12,0,111,34,9,9,2,1,1,4,6,20,18,11,11,0,0,,,
+Victor Wembanyama|112,2026,2025-10-30,Victor Wembanyama,SA,MIA,1,1,6,0,112,40,27,18,6,1,1,5,3,51,45,33,24,1,0,,,
+Victor Wembanyama|113,2026,2025-10-27,Victor Wembanyama,SA,TOR,1,1,18,1,113,31,24,15,4,0,1,1,4,43,39,28,19,1,0,,,
+Victor Wembanyama|114,2026,2025-10-26,Victor Wembanyama,SA,BKN,1,1,11,0,114,36,31,14,4,3,3,6,2,49,45,35,18,1,0,,,
+Victor Wembanyama|115,2026,2025-10-24,Victor Wembanyama,SA,NO,0,1,4,0,115,32,29,11,2,0,1,9,0,42,40,31,13,1,0,,,
+Victor Wembanyama|116,2026,2025-10-22,Victor Wembanyama,SA,DAL,0,1,33,0,116,30,40,15,1,1,1,3,0,56,55,41,16,1,0,,,
 Vince Williams Jr.|1,2026,2026-02-23,Vince Williams Jr.,UTAH,HOU,0,0,20,0,1,8,1,3,1,0,1,0,1,5,4,2,4,0,0,,,
 Vince Williams Jr.|2,2026,2026-02-20,Vince Williams Jr.,UTAH,MEM,0,0,9,0,2,23,7,3,4,2,0,0,2,14,10,11,7,0,0,,,
 Vince Williams Jr.|3,2026,2026-02-12,Vince Williams Jr.,UTAH,POR,1,0,16,1,3,7,6,3,0,0,0,0,1,9,9,6,3,0,0,,,
@@ -1186,199 +1486,201 @@ Wendell Moore Jr.|3,2026,2026-02-05,Wendell Moore Jr.,DET,WSH,1,0,9,0,3,6,4,1,0,
 Wendell Moore Jr.|4,2026,2025-11-17,Wendell Moore Jr.,DET,IND,1,0,15,0,4,15,0,2,0,0,1,0,1,2,2,0,2,0,0,,,
 Wendell Moore Jr.|5,2026,2025-11-14,Wendell Moore Jr.,DET,PHI,1,0,9,0,5,18,4,2,2,0,0,0,0,8,6,6,4,0,0,,,
 Wendell Moore Jr.|6,2026,2025-11-12,Wendell Moore Jr.,DET,CHI,1,0,11,0,6,10,2,0,1,0,1,1,0,3,2,3,1,0,0,,,
-Will Richard|1,2027,2026-12-18,Will Richard,GS,TOR,0,0,3,0,1,13,12,1,1,4,1,0,0,14,13,13,2,0,0,4,0,4
-Will Richard|2,2027,2026-12-16,Will Richard,GS,IND,0,0,23,0,2,21,6,3,0,0,2,1,0,9,9,6,3,0,0,4,2,2
-Will Richard|3,2027,2026-12-10,Will Richard,GS,DEN,1,0,25,0,3,18,2,4,0,0,0,1,0,6,6,2,4,0,0,2,0,1
-Will Richard|4,2027,2026-12-07,Will Richard,GS,NO,0,0,1,0,4,9,0,0,3,0,1,0,0,3,0,3,3,0,0,1,0,1
-Will Richard|5,2027,2026-12-01,Will Richard,GS,UTAH,1,0,4,0,5,12,0,4,2,0,1,0,0,6,4,2,6,0,0,2,0,1
-Will Richard|6,2027,2026-11-29,Will Richard,GS,LAC,1,0,2,0,6,9,3,2,1,1,0,0,1,6,5,4,3,0,0,2,0,2
-Will Richard|7,2027,2026-11-27,Will Richard,GS,POR,0,0,22,0,7,22,2,2,2,0,0,0,0,6,4,4,4,0,0,5,0,4
-Will Richard|8,2027,2026-11-25,Will Richard,GS,SAC,1,0,19,0,8,17,3,2,1,1,1,0,0,6,5,4,3,0,0,2,0,2
-Will Richard|9,2027,2026-11-22,Will Richard,GS,BOS,1,0,1,0,9,17,3,2,2,1,1,0,2,7,5,5,4,0,0,7,0,5
-Will Richard|10,2027,2026-11-19,Will Richard,GS,MEM,0,0,28,1,10,27,15,5,0,1,0,0,2,20,20,15,5,0,0,8,4,3
-Will Richard|11,2027,2026-11-18,Will Richard,GS,DAL,0,0,22,0,11,27,20,0,3,1,4,0,2,23,20,23,3,0,0,13,2,5
-Will Richard|12,2027,2026-11-16,Will Richard,GS,NO,0,0,21,0,12,23,11,3,1,2,2,0,1,15,14,12,4,0,0,11,1,6
-Will Richard|13,2027,2026-11-13,Will Richard,GS,SA,0,1,38,0,13,30,7,4,1,1,0,0,2,12,11,8,5,0,0,4,2,2
-Will Richard|14,2027,2026-11-11,Will Richard,GS,HOU,0,0,7,0,14,19,9,4,0,2,1,0,2,13,13,9,4,0,0,6,2,3
-Will Richard|15,2027,2026-11-07,Will Richard,GS,ORL,1,0,7,0,15,12,4,2,1,0,0,0,0,7,6,5,3,0,0,1,2,0
-Will Richard|16,2027,2026-11-05,Will Richard,GS,MIA,1,1,20,0,16,16,10,0,2,2,0,1,1,12,10,12,2,0,0,6,0,4
-Will Richard|17,2027,2026-11-02,Will Richard,GS,PHX,1,1,3,1,17,28,6,5,0,2,0,1,1,11,11,6,5,0,0,7,0,5
-Will Richard|18,2027,2026-11-01,Will Richard,GS,LAC,1,0,12,0,18,22,3,0,3,1,0,0,0,6,3,6,3,0,0,3,0,3
-Will Richard|19,2027,2026-10-30,Will Richard,GS,LAL,1,0,17,0,19,13,3,3,2,1,0,0,0,8,6,5,5,0,0,3,0,1
-Will Richard|20,2027,2026-10-28,Will Richard,GS,MIN,0,0,5,0,20,23,6,3,0,0,0,0,0,9,9,6,3,0,0,5,2,2
-Will Richard|21,2027,2026-10-26,Will Richard,GS,DEN,0,0,20,0,21,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-Will Richard|22,2027,2026-10-24,Will Richard,GS,PHX,0,1,9,1,22,31,11,0,1,3,2,1,2,12,11,12,1,0,0,9,0,6
-Will Richard|23,2027,2026-10-23,Will Richard,GS,MEM,1,0,3,0,23,3,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0
-Will Richard|24,2027,2026-10-21,Will Richard,GS,LAL,0,0,22,0,24,20,8,5,1,0,1,0,0,14,13,9,6,0,0,5,1,0
-Will Richard|25,2026,2026-04-17,Will Richard,GS,PHX,0,0,15,0,25,1,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
-Will Richard|26,2026,2026-04-12,Will Richard,GS,LAC,0,0,5,0,26,20,0,2,1,0,1,0,0,3,2,1,3,0,0,,,
-Will Richard|27,2026,2026-04-10,Will Richard,GS,SAC,0,0,6,1,27,3,0,2,0,0,0,1,0,2,2,0,2,0,0,,,
-Will Richard|28,2026,2026-04-05,Will Richard,GS,HOU,1,0,1,0,28,6,0,0,1,0,0,0,0,1,0,1,1,0,0,,,
-Will Richard|29,2026,2026-04-02,Will Richard,GS,CLE,1,0,7,1,29,17,0,2,0,0,1,0,0,2,2,0,2,0,0,,,
-Will Richard|30,2026,2026-04-01,Will Richard,GS,SA,1,1,14,0,30,26,2,4,3,0,0,0,0,9,6,5,7,0,0,,,
-Will Richard|31,2026,2026-03-27,Will Richard,GS,WSH,1,1,5,0,31,25,8,2,2,2,0,0,0,12,10,10,4,0,0,,,
-Will Richard|32,2026,2026-03-25,Will Richard,GS,BKN,1,0,3,0,32,20,3,2,0,1,1,1,1,5,5,3,2,0,0,,,
-Will Richard|33,2026,2026-03-23,Will Richard,GS,DAL,0,0,6,0,33,12,12,0,1,4,1,0,0,13,12,13,1,0,0,,,
-Will Richard|34,2026,2026-03-21,Will Richard,GS,ATL,0,0,16,1,34,31,9,5,1,1,1,0,3,15,14,10,6,0,0,,,
-Will Richard|35,2026,2026-03-20,Will Richard,GS,DET,0,0,14,0,35,28,11,1,0,1,1,0,2,12,12,11,1,0,0,,,
-Will Richard|36,2026,2026-03-18,Will Richard,GS,BOS,0,0,21,0,36,25,7,2,2,0,2,0,0,11,9,9,4,0,0,,,
-Will Richard|37,2026,2026-03-16,Will Richard,GS,WSH,0,1,8,1,37,32,0,3,2,0,1,0,0,5,3,2,5,0,0,,,
-Will Richard|38,2026,2026-03-15,Will Richard,GS,NY,0,1,3,0,38,29,5,2,1,1,3,0,2,8,7,6,3,0,0,,,
-Will Richard|39,2026,2026-03-13,Will Richard,GS,MIN,1,0,10,0,39,29,0,5,0,0,1,0,1,5,5,0,5,0,0,,,
-Will Richard|40,2026,2026-03-10,Will Richard,GS,CHI,1,1,6,1,40,32,8,4,1,1,3,0,1,13,12,9,5,0,0,,,
-Will Richard|41,2026,2026-02-28,Will Richard,GS,LAL,1,0,28,0,41,5,4,1,0,0,0,1,1,5,5,4,1,0,0,,,
-Will Richard|42,2026,2026-02-25,Will Richard,GS,MEM,0,1,21,1,42,30,21,5,6,2,3,0,1,32,26,27,11,0,0,,,
-Will Richard|43,2026,2026-02-24,Will Richard,GS,NO,0,0,4,0,43,17,0,2,0,0,2,0,0,2,2,0,2,0,0,,,
-Will Richard|44,2026,2026-02-22,Will Richard,GS,DEN,1,0,11,0,44,30,11,2,3,1,1,0,0,16,13,14,5,0,0,,,
-Will Richard|45,2026,2026-02-19,Will Richard,GS,BOS,1,0,11,0,45,24,17,5,2,3,1,1,0,24,22,19,7,0,0,,,
-Will Richard|46,2026,2026-02-09,Will Richard,GS,MEM,1,0,1,0,46,15,3,4,0,1,0,0,2,7,7,3,4,0,0,,,
-Will Richard|47,2026,2026-02-07,Will Richard,GS,LAL,0,0,6,0,47,10,0,0,1,0,0,0,1,1,0,1,1,0,0,,,
-Will Richard|48,2026,2026-02-05,Will Richard,GS,PHX,0,0,4,0,48,27,7,3,2,1,1,0,0,12,10,9,5,0,0,,,
-Will Richard|49,2026,2026-02-03,Will Richard,GS,PHI,1,0,19,0,49,13,3,2,1,1,0,0,2,6,5,4,3,0,0,,,
-Will Richard|50,2026,2026-01-30,Will Richard,GS,DET,1,0,7,0,50,15,0,2,1,0,0,0,1,3,2,1,3,0,0,,,
-Will Richard|51,2026,2026-01-28,Will Richard,GS,UTAH,0,0,16,0,51,20,13,5,3,3,3,0,2,21,18,16,8,0,0,,,
-Will Richard|52,2026,2026-01-26,Will Richard,GS,MIN,0,0,25,1,52,28,4,2,3,0,6,0,1,9,6,7,5,0,0,,,
-Will Richard|53,2026,2026-01-25,Will Richard,GS,MIN,0,0,26,0,53,24,10,2,1,2,3,0,1,13,12,11,3,0,0,,,
-Will Richard|54,2026,2026-01-22,Will Richard,GS,DAL,0,0,8,0,54,13,0,0,2,0,3,0,0,2,0,2,2,0,0,,,
-Will Richard|55,2026,2026-01-20,Will Richard,GS,TOR,1,0,18,1,55,23,0,0,1,0,1,0,1,1,0,1,1,0,0,,,
-Will Richard|56,2026,2026-01-19,Will Richard,GS,MIA,1,1,23,0,56,26,5,3,7,1,2,1,0,15,8,12,10,0,0,,,
-Will Richard|57,2026,2026-01-17,Will Richard,GS,CHA,1,1,20,0,57,31,11,6,5,1,3,1,1,22,17,16,11,0,0,,,
-Will Richard|58,2026,2026-01-15,Will Richard,GS,NY,1,0,13,0,58,15,3,0,0,1,0,0,0,3,3,3,0,0,0,,,
-Will Richard|59,2026,2026-01-13,Will Richard,GS,POR,1,0,22,0,59,19,8,0,0,2,2,1,1,8,8,8,0,0,0,,,
-Will Richard|60,2026,2026-01-11,Will Richard,GS,ATL,1,0,13,0,60,12,0,1,2,0,0,0,3,3,1,2,3,0,0,,,
-Will Richard|61,2026,2026-01-09,Will Richard,GS,SAC,1,0,34,0,61,16,2,2,1,0,1,0,0,5,4,3,3,0,0,,,
-Will Richard|62,2026,2026-01-07,Will Richard,GS,MIL,1,0,7,0,62,13,0,1,0,0,0,0,0,1,1,0,1,0,0,,,
-Will Richard|63,2026,2026-01-05,Will Richard,GS,LAC,0,0,1,0,63,11,0,1,2,0,0,0,0,3,1,2,3,0,0,,,
-Will Richard|64,2026,2026-01-03,Will Richard,GS,UTAH,1,0,9,1,64,18,8,2,0,2,0,0,2,10,10,8,2,0,0,,,
-Will Richard|65,2026,2026-01-02,Will Richard,GS,OKC,1,1,37,0,65,27,13,5,1,2,1,0,1,19,18,14,6,0,0,,,
-Will Richard|66,2026,2025-12-31,Will Richard,GS,CHA,0,0,7,0,66,17,5,2,3,1,1,0,2,10,7,8,5,0,0,,,
-Will Richard|67,2026,2025-12-29,Will Richard,GS,BKN,0,0,13,1,67,23,10,1,3,1,2,0,1,14,11,13,4,0,0,,,
-Will Richard|68,2026,2025-12-28,Will Richard,GS,TOR,0,0,14,0,68,35,10,7,1,1,5,1,2,18,17,11,8,0,0,,,
-Will Richard|69,2026,2025-12-25,Will Richard,GS,DAL,1,0,10,0,69,13,5,2,1,1,0,0,0,8,7,6,3,0,0,,,
-Will Richard|70,2026,2025-12-22,Will Richard,GS,ORL,1,0,23,0,70,13,0,1,1,0,0,0,0,2,1,1,2,0,0,,,
-Will Richard|71,2026,2025-12-20,Will Richard,GS,PHX,1,0,3,0,71,19,20,5,0,4,0,0,2,25,25,20,5,0,0,,,
-Will Richard|72,2026,2025-12-07,Will Richard,GS,CHI,0,1,32,1,72,24,9,4,0,3,1,0,0,13,13,9,4,0,0,,,
-Will Richard|73,2026,2025-12-06,Will Richard,GS,CLE,0,1,5,0,73,21,4,3,0,0,1,0,1,7,7,4,3,0,0,,,
-Will Richard|74,2026,2025-12-04,Will Richard,GS,PHI,0,1,1,0,74,20,5,0,2,1,2,0,2,7,5,7,2,0,0,,,
-Will Richard|75,2026,2025-12-02,Will Richard,GS,OKC,1,1,12,0,75,25,5,4,2,1,0,0,0,11,9,7,6,0,0,,,
-Will Richard|76,2026,2025-11-29,Will Richard,GS,NO,1,0,8,0,76,20,3,2,0,1,0,0,0,5,5,3,2,0,0,,,
-Will Richard|77,2026,2025-11-26,Will Richard,GS,HOU,1,1,4,0,77,28,18,6,0,2,2,0,0,24,24,18,6,0,0,,,
-Will Richard|78,2026,2025-11-24,Will Richard,GS,UTAH,1,0,17,0,78,22,9,6,1,2,2,0,0,16,15,10,7,0,0,,,
-Will Richard|79,2026,2025-11-21,Will Richard,GS,POR,1,1,4,0,79,9,2,2,1,0,0,0,0,5,4,3,3,0,0,,,
-Will Richard|80,2026,2025-11-19,Will Richard,GS,MIA,0,1,14,1,80,18,0,3,0,0,0,0,1,3,3,0,3,0,0,,,
-Will Richard|81,2026,2025-11-18,Will Richard,GS,ORL,0,1,8,0,81,15,6,0,2,1,1,0,1,8,6,8,2,0,0,,,
-Will Richard|82,2026,2025-11-16,Will Richard,GS,NO,0,1,18,0,82,22,9,7,1,1,0,0,2,17,16,10,8,0,0,,,
-Will Richard|83,2026,2025-11-14,Will Richard,GS,SA,0,1,1,0,83,16,10,1,0,2,2,1,0,11,11,10,1,0,0,,,
-Will Richard|84,2026,2025-11-12,Will Richard,GS,SA,0,1,5,1,84,22,3,1,1,1,1,0,3,5,4,4,2,0,0,,,
-Will Richard|85,2026,2025-11-11,Will Richard,GS,OKC,0,0,24,0,85,22,9,0,1,3,1,0,0,10,9,10,1,0,0,,,
-Will Richard|86,2026,2025-11-09,Will Richard,GS,IND,1,0,31,0,86,19,15,3,1,0,1,0,0,19,18,16,4,0,0,,,
-Will Richard|87,2026,2025-11-07,Will Richard,GS,DEN,0,0,25,0,87,19,12,3,2,1,0,0,0,17,15,14,5,0,0,,,
-Will Richard|88,2026,2025-11-05,Will Richard,GS,SAC,0,1,5,1,88,35,30,7,3,5,1,0,1,40,37,33,10,0,0,,,
-Will Richard|89,2026,2025-10-30,Will Richard,GS,MIL,0,0,10,0,89,12,7,0,1,1,2,0,0,8,7,8,1,0,0,,,
-Will Richard|90,2026,2025-10-28,Will Richard,GS,LAC,1,0,19,1,90,6,5,0,0,1,1,0,1,5,5,5,0,0,0,,,
-Will Richard|91,2026,2025-10-27,Will Richard,GS,MEM,1,0,13,0,91,9,4,2,1,0,1,0,1,7,6,5,3,0,0,,,
-Will Richard|92,2026,2025-10-24,Will Richard,GS,POR,0,0,20,1,92,25,7,2,2,1,2,0,2,11,9,9,4,0,0,,,
-Will Richard|93,2026,2025-10-23,Will Richard,GS,DEN,1,0,6,0,93,17,6,5,3,1,1,0,0,14,11,9,8,0,0,,,
-Will Richard|94,2026,2025-10-21,Will Richard,GS,LAL,0,0,10,0,94,14,5,1,1,1,1,0,0,7,6,6,2,0,0,,,
-Will Riley|1,2027,2026-12-18,Will Riley,WSH,NY,1,1,3,0,1,28,10,2,1,2,1,1,0,13,12,11,3,0,0,6,2,4
-Will Riley|2,2027,2026-12-16,Will Riley,WSH,BOS,0,0,5,0,2,28,15,1,0,1,2,0,0,16,16,15,1,0,0,12,0,2
-Will Riley|3,2027,2026-12-14,Will Riley,WSH,BOS,0,0,31,0,3,18,5,1,2,1,1,0,0,8,6,7,3,0,0,5,0,4
-Will Riley|4,2027,2026-12-12,Will Riley,WSH,CHA,1,0,6,0,4,20,6,1,0,2,0,1,0,7,7,6,1,0,0,3,0,3
-Will Riley|5,2027,2026-12-10,Will Riley,WSH,IND,1,0,1,0,5,15,5,2,1,1,0,0,1,8,7,6,3,0,0,4,1,2
-Will Riley|6,2027,2026-12-06,Will Riley,WSH,NY,0,0,3,0,6,22,10,2,2,1,3,0,0,14,12,12,4,0,0,8,2,3
-Will Riley|7,2027,2026-12-03,Will Riley,WSH,MIA,0,0,4,0,7,21,7,2,2,1,0,0,1,11,9,9,4,0,0,6,2,4
-Will Riley|8,2027,2026-11-30,Will Riley,WSH,CHA,0,0,12,0,8,16,2,2,0,0,0,0,1,4,4,2,2,0,0,2,2,1
-Will Riley|9,2027,2026-11-28,Will Riley,WSH,ORL,1,0,25,0,9,17,6,2,0,0,0,0,0,8,8,6,2,0,0,7,0,2
-Will Riley|10,2027,2026-11-24,Will Riley,WSH,BOS,1,0,15,0,10,5,5,0,0,1,0,0,0,5,5,5,0,0,0,4,0,1
-Will Riley|11,2027,2026-11-22,Will Riley,WSH,ORL,1,0,20,0,11,9,4,3,1,0,0,0,0,8,7,5,4,0,0,4,0,1
-Will Riley|12,2027,2026-11-20,Will Riley,WSH,CHI,0,0,4,0,12,6,0,1,1,0,0,0,0,2,1,1,2,0,0,0,2,0
-Will Riley|13,2027,2026-11-18,Will Riley,WSH,TOR,0,0,4,0,13,10,0,3,0,0,0,0,2,3,3,0,3,0,0,2,0,2
-Will Riley|14,2027,2026-11-16,Will Riley,WSH,MEM,1,0,16,1,14,2,2,1,0,0,0,0,0,3,3,2,1,0,0,2,0,0
-Will Riley|15,2027,2026-11-15,Will Riley,WSH,HOU,1,0,28,0,15,16,14,3,0,2,1,0,0,17,17,14,3,0,0,6,5,3
-Will Riley|16,2027,2026-11-12,Will Riley,WSH,DET,1,0,4,1,16,3,3,0,0,1,0,0,0,3,3,3,0,0,0,1,0,1
-Will Riley|17,2027,2026-11-09,Will Riley,WSH,DET,0,0,11,0,17,4,0,0,1,0,0,0,0,1,0,1,1,0,0,0,0,0
-Will Riley|18,2027,2026-11-07,Will Riley,WSH,OKC,0,0,39,1,18,20,5,2,1,0,0,0,0,8,7,6,3,0,0,5,2,3
-Will Riley|19,2027,2026-11-06,Will Riley,WSH,ATL,0,0,7,0,19,9,7,0,0,1,0,0,0,7,7,7,0,0,0,4,0,1
-Will Riley|20,2027,2026-11-04,Will Riley,WSH,ATL,1,0,15,0,20,13,0,0,0,0,0,1,0,0,0,0,0,0,0,3,0,2
-Will Riley|21,2027,2026-11-02,Will Riley,WSH,ORL,0,0,9,0,21,4,0,0,1,0,0,0,0,1,0,1,1,0,0,0,0,0
-Will Riley|22,2027,2026-10-30,Will Riley,WSH,CHA,1,0,16,0,22,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
-Will Riley|23,2027,2026-10-26,Will Riley,WSH,CHA,0,0,7,0,23,4,2,0,0,0,0,0,2,2,2,2,0,0,0,1,0,0
-Will Riley|24,2027,2026-10-24,Will Riley,WSH,CHI,0,0,4,1,24,5,2,0,0,0,0,0,0,2,2,2,0,0,0,1,2,1
-Will Riley|25,2027,2026-10-23,Will Riley,WSH,TOR,1,0,10,0,25,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-Will Riley|26,2026,2026-04-12,Will Riley,WSH,CLE,0,1,13,0,26,34,6,5,4,0,0,0,2,15,11,10,9,0,0,,,
-Will Riley|27,2026,2026-04-10,Will Riley,WSH,MIA,1,0,23,1,27,28,16,3,2,2,1,0,3,21,19,18,5,0,0,,,
-Will Riley|28,2026,2026-04-09,Will Riley,WSH,CHI,1,1,11,0,28,38,23,9,7,1,3,3,3,39,32,30,16,0,0,,,
-Will Riley|29,2026,2026-04-07,Will Riley,WSH,CHI,1,0,31,0,29,31,2,6,3,0,2,0,2,11,8,5,9,0,0,,,
-Will Riley|30,2026,2026-04-05,Will Riley,WSH,BKN,0,0,6,1,30,35,30,4,6,3,0,0,4,40,34,36,10,0,0,,,
-Will Riley|31,2026,2026-04-04,Will Riley,WSH,MIA,0,1,16,0,31,37,31,5,0,2,5,0,0,36,36,31,5,0,0,,,
-Will Riley|32,2026,2026-04-01,Will Riley,WSH,PHI,1,1,22,0,32,32,18,1,3,2,0,0,2,22,19,21,4,0,0,,,
-Will Riley|33,2026,2026-03-30,Will Riley,WSH,LAL,0,1,19,1,33,36,20,2,2,1,1,0,2,24,22,22,4,0,0,,,
-Will Riley|34,2026,2026-03-29,Will Riley,WSH,POR,0,0,35,0,34,26,14,1,1,1,2,0,0,16,15,15,2,0,0,,,
-Will Riley|35,2026,2026-03-27,Will Riley,WSH,GS,0,0,5,0,35,29,22,5,5,3,2,0,1,32,27,27,10,0,0,,,
-Will Riley|36,2026,2026-03-25,Will Riley,WSH,UTAH,0,1,23,0,36,22,19,10,5,1,0,0,1,34,29,24,15,1,0,,,
-Will Riley|37,2026,2026-03-22,Will Riley,WSH,NY,0,1,32,1,37,29,11,1,4,1,0,0,2,16,12,15,5,0,0,,,
-Will Riley|38,2026,2026-03-21,Will Riley,WSH,OKC,1,1,21,0,38,28,9,1,4,0,0,0,4,14,10,13,5,0,0,,,
-Will Riley|39,2026,2026-03-19,Will Riley,WSH,DET,1,1,22,0,39,40,15,3,1,4,0,0,2,19,18,16,4,0,0,,,
-Will Riley|40,2026,2026-03-17,Will Riley,WSH,DET,1,1,13,1,40,37,21,3,1,1,2,0,0,25,24,22,4,0,0,,,
-Will Riley|41,2026,2026-03-16,Will Riley,WSH,GS,1,1,8,0,41,39,21,4,5,4,0,0,3,30,25,26,9,0,0,,,
-Will Riley|42,2026,2026-03-14,Will Riley,WSH,BOS,0,1,11,0,42,29,5,5,3,1,0,0,2,13,10,8,8,0,0,,,
-Will Riley|43,2026,2026-03-12,Will Riley,WSH,ORL,0,1,5,0,43,33,8,5,0,1,0,1,1,13,13,8,5,0,0,,,
-Will Riley|44,2026,2026-03-10,Will Riley,WSH,MIA,0,1,21,0,44,40,22,4,2,4,1,0,0,28,26,24,6,0,0,,,
-Will Riley|45,2026,2026-03-08,Will Riley,WSH,NO,0,0,20,0,45,25,19,3,0,0,0,0,4,22,22,19,3,0,0,,,
-Will Riley|46,2026,2026-03-05,Will Riley,WSH,UTAH,1,0,10,0,46,25,13,2,3,2,0,0,4,18,15,16,5,0,0,,,
-Will Riley|47,2026,2026-03-03,Will Riley,WSH,ORL,0,1,17,1,47,33,19,3,5,2,2,0,1,27,22,24,8,0,0,,,
-Will Riley|48,2026,2026-03-02,Will Riley,WSH,HOU,1,0,5,0,48,33,7,1,1,1,3,0,2,9,8,8,2,0,0,,,
-Will Riley|49,2026,2026-02-28,Will Riley,WSH,TOR,1,0,9,0,49,35,19,4,3,1,0,0,3,26,23,22,7,0,0,,,
-Will Riley|50,2026,2026-02-26,Will Riley,WSH,ATL,0,1,30,0,50,36,14,10,4,2,1,0,3,28,24,18,14,1,0,,,
-Will Riley|51,2026,2026-02-24,Will Riley,WSH,ATL,0,0,21,0,51,29,18,4,2,1,0,0,2,24,22,20,6,0,0,,,
-Will Riley|52,2026,2026-02-22,Will Riley,WSH,CHA,1,0,17,0,52,31,11,6,4,1,1,0,0,21,17,15,10,0,0,,,
-Will Riley|53,2026,2026-02-20,Will Riley,WSH,IND,1,0,13,1,53,12,12,1,2,0,1,0,1,15,13,14,3,0,0,,,
-Will Riley|54,2026,2026-02-19,Will Riley,WSH,IND,1,0,7,0,54,4,6,0,0,0,0,0,0,6,6,6,0,0,0,,,
-Will Riley|55,2026,2026-02-11,Will Riley,WSH,CLE,0,0,25,0,55,29,4,4,2,0,0,0,1,10,8,6,6,0,0,,,
-Will Riley|56,2026,2026-02-08,Will Riley,WSH,MIA,1,0,31,1,56,21,9,1,0,1,1,1,3,10,10,9,1,0,0,,,
-Will Riley|57,2026,2026-02-07,Will Riley,WSH,BKN,0,1,14,0,57,45,27,3,2,4,3,0,1,32,30,29,5,0,0,,,
-Will Riley|58,2026,2026-02-05,Will Riley,WSH,DET,0,0,9,0,58,29,20,6,5,2,2,0,0,31,26,25,11,0,0,,,
-Will Riley|59,2026,2026-02-03,Will Riley,WSH,NY,1,0,31,0,59,25,17,6,1,2,0,0,2,24,23,18,7,0,0,,,
-Will Riley|60,2026,2026-02-01,Will Riley,WSH,SAC,1,0,4,0,60,30,18,6,6,4,1,0,1,30,24,24,12,0,0,,,
-Will Riley|61,2026,2026-01-30,Will Riley,WSH,LAL,1,0,31,1,61,25,13,2,5,3,4,0,2,20,15,18,7,0,0,,,
-Will Riley|62,2026,2026-01-29,Will Riley,WSH,MIL,1,0,10,0,62,18,6,1,0,1,0,0,0,7,7,6,1,0,0,,,
-Will Riley|63,2026,2026-01-27,Will Riley,WSH,POR,1,0,4,0,63,11,6,1,2,2,0,0,1,9,7,8,3,0,0,,,
-Will Riley|64,2026,2026-01-24,Will Riley,WSH,CHA,0,1,4,0,64,23,7,0,2,1,1,0,0,9,7,9,2,0,0,,,
-Will Riley|65,2026,2026-01-22,Will Riley,WSH,DEN,1,0,10,0,65,21,13,4,0,3,1,0,2,17,17,13,4,0,0,,,
-Will Riley|66,2026,2026-01-19,Will Riley,WSH,LAC,1,0,4,0,66,18,1,2,0,0,0,0,0,3,3,1,2,0,0,,,
-Will Riley|67,2026,2026-01-17,Will Riley,WSH,DEN,0,0,6,1,67,16,7,2,0,0,1,0,0,9,9,7,2,0,0,,,
-Will Riley|68,2026,2026-01-16,Will Riley,WSH,SAC,0,0,13,0,68,22,6,1,2,2,0,0,2,9,7,8,3,0,0,,,
-Will Riley|69,2026,2026-01-14,Will Riley,WSH,LAC,0,0,14,0,69,27,12,2,1,1,1,0,2,15,14,13,3,0,0,,,
-Will Riley|70,2026,2026-01-11,Will Riley,WSH,PHX,0,0,19,0,70,19,9,4,1,0,1,0,2,14,13,10,5,0,0,,,
-Will Riley|71,2026,2026-01-06,Will Riley,WSH,ORL,1,0,8,0,71,12,4,2,0,0,0,0,1,6,6,4,2,0,0,,,
-Will Riley|72,2026,2026-01-04,Will Riley,WSH,MIN,1,0,26,0,72,14,6,3,1,0,1,0,3,10,9,7,4,0,0,,,
-Will Riley|73,2026,2026-01-02,Will Riley,WSH,BKN,1,0,20,0,73,19,9,3,4,1,0,1,3,16,12,13,7,0,0,,,
-Will Riley|74,2026,2025-12-31,Will Riley,WSH,MIL,0,0,1,0,74,12,3,2,2,1,1,0,0,7,5,5,4,0,0,,,
-Will Riley|75,2026,2025-12-29,Will Riley,WSH,PHX,1,0,14,1,75,21,10,5,1,2,1,0,1,16,15,11,6,0,0,,,
-Will Riley|76,2026,2025-12-28,Will Riley,WSH,MEM,1,0,4,0,76,19,0,4,4,0,0,1,0,8,4,4,8,0,0,,,
-Will Riley|77,2026,2025-12-26,Will Riley,WSH,TOR,1,0,21,0,77,16,8,2,2,0,1,0,0,12,10,10,4,0,0,,,
-Will Riley|78,2026,2025-12-23,Will Riley,WSH,CHA,0,0,17,0,78,2,2,0,0,0,0,0,0,2,2,2,0,0,0,,,
-Will Riley|79,2026,2025-12-21,Will Riley,WSH,SA,1,0,11,1,79,17,8,1,1,0,0,0,0,10,9,9,2,0,0,,,
-Will Riley|80,2026,2025-12-20,Will Riley,WSH,MEM,0,0,8,0,80,11,4,1,0,1,0,0,0,5,5,4,1,0,0,,,
-Will Riley|81,2026,2025-12-18,Will Riley,WSH,SA,0,0,25,0,81,17,2,1,3,0,2,0,0,6,3,5,4,0,0,,,
-Will Riley|82,2026,2025-12-14,Will Riley,WSH,IND,0,0,19,0,82,23,12,1,0,0,0,0,1,13,13,12,1,0,0,,,
-Will Riley|83,2026,2025-12-12,Will Riley,WSH,CLE,1,0,4,0,83,23,7,3,4,0,1,2,2,14,10,11,7,0,0,,,
-Will Riley|84,2026,2025-12-06,Will Riley,WSH,ATL,1,0,15,0,84,19,15,1,0,1,0,0,3,16,16,15,1,0,0,,,
-Will Riley|85,2026,2025-12-04,Will Riley,WSH,BOS,1,0,45,0,85,27,7,4,2,1,0,0,3,13,11,9,6,0,0,,,
-Will Riley|86,2026,2025-12-02,Will Riley,WSH,PHI,0,0,19,1,86,26,13,4,1,2,1,0,1,18,17,14,5,0,0,,,
-Will Riley|87,2026,2025-11-28,Will Riley,WSH,IND,0,0,33,0,87,10,4,4,0,0,0,0,0,8,8,4,4,0,0,,,
-Will Riley|88,2026,2025-11-25,Will Riley,WSH,ATL,1,0,19,0,88,3,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
-Will Riley|89,2026,2025-11-22,Will Riley,WSH,CHI,0,0,1,1,89,3,0,0,1,0,0,0,0,1,0,1,1,0,0,,,
-Will Riley|90,2026,2025-11-21,Will Riley,WSH,TOR,0,0,30,0,90,9,4,1,2,0,1,0,1,7,5,6,3,0,0,,,
-Will Riley|91,2026,2025-11-12,Will Riley,WSH,HOU,0,0,23,0,91,3,2,1,0,0,0,0,0,3,3,2,1,0,0,,,
-Will Riley|92,2026,2025-11-07,Will Riley,WSH,CLE,1,0,33,0,92,10,0,2,1,0,0,0,0,3,2,1,3,0,0,,,
-Will Riley|93,2026,2025-11-05,Will Riley,WSH,BOS,0,0,29,0,93,12,4,2,1,0,0,0,1,7,6,5,3,0,0,,,
-Will Riley|94,2026,2025-11-03,Will Riley,WSH,NY,0,0,17,0,94,10,0,2,2,0,0,0,1,4,2,2,4,0,0,,,
-Will Riley|95,2026,2025-11-01,Will Riley,WSH,ORL,1,0,31,0,95,6,2,2,1,0,0,0,0,5,4,3,3,0,0,,,
-Will Riley|96,2026,2025-10-30,Will Riley,WSH,OKC,0,0,19,0,96,5,2,0,1,0,0,0,0,3,2,3,1,0,0,,,
-Will Riley|97,2026,2025-10-26,Will Riley,WSH,CHA,1,0,26,0,97,9,5,1,0,1,0,0,0,6,6,5,1,0,0,,,
-Will Riley|98,2026,2025-10-24,Will Riley,WSH,DAL,0,0,10,0,98,4,3,3,0,0,1,0,0,6,6,3,3,0,0,,,
-Will Riley|99,2026,2025-10-22,Will Riley,WSH,MIL,0,0,13,0,99,4,2,1,1,0,1,0,0,4,3,3,2,0,0,,,
+Will Richard|1,2027,2026-12-20,Will Richard,GS,MIL,0,0,15,0,1,16,3,6,0,1,0,1,1,9,9,3,6,0,0,4,0,3
+Will Richard|2,2027,2026-12-18,Will Richard,GS,TOR,0,0,3,0,2,13,12,1,1,4,1,0,0,14,13,13,2,0,0,4,0,4
+Will Richard|3,2027,2026-12-16,Will Richard,GS,IND,0,0,23,0,3,21,6,3,0,0,2,1,0,9,9,6,3,0,0,4,2,2
+Will Richard|4,2027,2026-12-10,Will Richard,GS,DEN,1,0,25,0,4,18,2,4,0,0,0,1,0,6,6,2,4,0,0,2,0,1
+Will Richard|5,2027,2026-12-07,Will Richard,GS,NO,0,0,1,0,5,9,0,0,3,0,1,0,0,3,0,3,3,0,0,1,0,1
+Will Richard|6,2027,2026-12-01,Will Richard,GS,UTAH,1,0,4,0,6,12,0,4,2,0,1,0,0,6,4,2,6,0,0,2,0,1
+Will Richard|7,2027,2026-11-29,Will Richard,GS,LAC,1,0,2,0,7,9,3,2,1,1,0,0,1,6,5,4,3,0,0,2,0,2
+Will Richard|8,2027,2026-11-27,Will Richard,GS,POR,0,0,22,0,8,22,2,2,2,0,0,0,0,6,4,4,4,0,0,5,0,4
+Will Richard|9,2027,2026-11-25,Will Richard,GS,SAC,1,0,19,0,9,17,3,2,1,1,1,0,0,6,5,4,3,0,0,2,0,2
+Will Richard|10,2027,2026-11-22,Will Richard,GS,BOS,1,0,1,0,10,17,3,2,2,1,1,0,2,7,5,5,4,0,0,7,0,5
+Will Richard|11,2027,2026-11-19,Will Richard,GS,MEM,0,0,28,1,11,27,15,5,0,1,0,0,2,20,20,15,5,0,0,8,4,3
+Will Richard|12,2027,2026-11-18,Will Richard,GS,DAL,0,0,22,0,12,27,20,0,3,1,4,0,2,23,20,23,3,0,0,13,2,5
+Will Richard|13,2027,2026-11-16,Will Richard,GS,NO,0,0,21,0,13,23,11,3,1,2,2,0,1,15,14,12,4,0,0,11,1,6
+Will Richard|14,2027,2026-11-13,Will Richard,GS,SA,0,1,38,0,14,30,7,4,1,1,0,0,2,12,11,8,5,0,0,4,2,2
+Will Richard|15,2027,2026-11-11,Will Richard,GS,HOU,0,0,7,0,15,19,9,4,0,2,1,0,2,13,13,9,4,0,0,6,2,3
+Will Richard|16,2027,2026-11-07,Will Richard,GS,ORL,1,0,7,0,16,12,4,2,1,0,0,0,0,7,6,5,3,0,0,1,2,0
+Will Richard|17,2027,2026-11-05,Will Richard,GS,MIA,1,1,20,0,17,16,10,0,2,2,0,1,1,12,10,12,2,0,0,6,0,4
+Will Richard|18,2027,2026-11-02,Will Richard,GS,PHX,1,1,3,1,18,28,6,5,0,2,0,1,1,11,11,6,5,0,0,7,0,5
+Will Richard|19,2027,2026-11-01,Will Richard,GS,LAC,1,0,12,0,19,22,3,0,3,1,0,0,0,6,3,6,3,0,0,3,0,3
+Will Richard|20,2027,2026-10-30,Will Richard,GS,LAL,1,0,17,0,20,13,3,3,2,1,0,0,0,8,6,5,5,0,0,3,0,1
+Will Richard|21,2027,2026-10-28,Will Richard,GS,MIN,0,0,5,0,21,23,6,3,0,0,0,0,0,9,9,6,3,0,0,5,2,2
+Will Richard|22,2027,2026-10-26,Will Richard,GS,DEN,0,0,20,0,22,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Will Richard|23,2027,2026-10-24,Will Richard,GS,PHX,0,1,9,1,23,31,11,0,1,3,2,1,2,12,11,12,1,0,0,9,0,6
+Will Richard|24,2027,2026-10-23,Will Richard,GS,MEM,1,0,3,0,24,3,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0
+Will Richard|25,2027,2026-10-21,Will Richard,GS,LAL,0,0,22,0,25,20,8,5,1,0,1,0,0,14,13,9,6,0,0,5,1,0
+Will Richard|26,2026,2026-04-17,Will Richard,GS,PHX,0,0,15,0,26,1,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+Will Richard|27,2026,2026-04-12,Will Richard,GS,LAC,0,0,5,0,27,20,0,2,1,0,1,0,0,3,2,1,3,0,0,,,
+Will Richard|28,2026,2026-04-10,Will Richard,GS,SAC,0,0,6,1,28,3,0,2,0,0,0,1,0,2,2,0,2,0,0,,,
+Will Richard|29,2026,2026-04-05,Will Richard,GS,HOU,1,0,1,0,29,6,0,0,1,0,0,0,0,1,0,1,1,0,0,,,
+Will Richard|30,2026,2026-04-02,Will Richard,GS,CLE,1,0,7,1,30,17,0,2,0,0,1,0,0,2,2,0,2,0,0,,,
+Will Richard|31,2026,2026-04-01,Will Richard,GS,SA,1,1,14,0,31,26,2,4,3,0,0,0,0,9,6,5,7,0,0,,,
+Will Richard|32,2026,2026-03-27,Will Richard,GS,WSH,1,1,5,0,32,25,8,2,2,2,0,0,0,12,10,10,4,0,0,,,
+Will Richard|33,2026,2026-03-25,Will Richard,GS,BKN,1,0,3,0,33,20,3,2,0,1,1,1,1,5,5,3,2,0,0,,,
+Will Richard|34,2026,2026-03-23,Will Richard,GS,DAL,0,0,6,0,34,12,12,0,1,4,1,0,0,13,12,13,1,0,0,,,
+Will Richard|35,2026,2026-03-21,Will Richard,GS,ATL,0,0,16,1,35,31,9,5,1,1,1,0,3,15,14,10,6,0,0,,,
+Will Richard|36,2026,2026-03-20,Will Richard,GS,DET,0,0,14,0,36,28,11,1,0,1,1,0,2,12,12,11,1,0,0,,,
+Will Richard|37,2026,2026-03-18,Will Richard,GS,BOS,0,0,21,0,37,25,7,2,2,0,2,0,0,11,9,9,4,0,0,,,
+Will Richard|38,2026,2026-03-16,Will Richard,GS,WSH,0,1,8,1,38,32,0,3,2,0,1,0,0,5,3,2,5,0,0,,,
+Will Richard|39,2026,2026-03-15,Will Richard,GS,NY,0,1,3,0,39,29,5,2,1,1,3,0,2,8,7,6,3,0,0,,,
+Will Richard|40,2026,2026-03-13,Will Richard,GS,MIN,1,0,10,0,40,29,0,5,0,0,1,0,1,5,5,0,5,0,0,,,
+Will Richard|41,2026,2026-03-10,Will Richard,GS,CHI,1,1,6,1,41,32,8,4,1,1,3,0,1,13,12,9,5,0,0,,,
+Will Richard|42,2026,2026-02-28,Will Richard,GS,LAL,1,0,28,0,42,5,4,1,0,0,0,1,1,5,5,4,1,0,0,,,
+Will Richard|43,2026,2026-02-25,Will Richard,GS,MEM,0,1,21,1,43,30,21,5,6,2,3,0,1,32,26,27,11,0,0,,,
+Will Richard|44,2026,2026-02-24,Will Richard,GS,NO,0,0,4,0,44,17,0,2,0,0,2,0,0,2,2,0,2,0,0,,,
+Will Richard|45,2026,2026-02-22,Will Richard,GS,DEN,1,0,11,0,45,30,11,2,3,1,1,0,0,16,13,14,5,0,0,,,
+Will Richard|46,2026,2026-02-19,Will Richard,GS,BOS,1,0,11,0,46,24,17,5,2,3,1,1,0,24,22,19,7,0,0,,,
+Will Richard|47,2026,2026-02-09,Will Richard,GS,MEM,1,0,1,0,47,15,3,4,0,1,0,0,2,7,7,3,4,0,0,,,
+Will Richard|48,2026,2026-02-07,Will Richard,GS,LAL,0,0,6,0,48,10,0,0,1,0,0,0,1,1,0,1,1,0,0,,,
+Will Richard|49,2026,2026-02-05,Will Richard,GS,PHX,0,0,4,0,49,27,7,3,2,1,1,0,0,12,10,9,5,0,0,,,
+Will Richard|50,2026,2026-02-03,Will Richard,GS,PHI,1,0,19,0,50,13,3,2,1,1,0,0,2,6,5,4,3,0,0,,,
+Will Richard|51,2026,2026-01-30,Will Richard,GS,DET,1,0,7,0,51,15,0,2,1,0,0,0,1,3,2,1,3,0,0,,,
+Will Richard|52,2026,2026-01-28,Will Richard,GS,UTAH,0,0,16,0,52,20,13,5,3,3,3,0,2,21,18,16,8,0,0,,,
+Will Richard|53,2026,2026-01-26,Will Richard,GS,MIN,0,0,25,1,53,28,4,2,3,0,6,0,1,9,6,7,5,0,0,,,
+Will Richard|54,2026,2026-01-25,Will Richard,GS,MIN,0,0,26,0,54,24,10,2,1,2,3,0,1,13,12,11,3,0,0,,,
+Will Richard|55,2026,2026-01-22,Will Richard,GS,DAL,0,0,8,0,55,13,0,0,2,0,3,0,0,2,0,2,2,0,0,,,
+Will Richard|56,2026,2026-01-20,Will Richard,GS,TOR,1,0,18,1,56,23,0,0,1,0,1,0,1,1,0,1,1,0,0,,,
+Will Richard|57,2026,2026-01-19,Will Richard,GS,MIA,1,1,23,0,57,26,5,3,7,1,2,1,0,15,8,12,10,0,0,,,
+Will Richard|58,2026,2026-01-17,Will Richard,GS,CHA,1,1,20,0,58,31,11,6,5,1,3,1,1,22,17,16,11,0,0,,,
+Will Richard|59,2026,2026-01-15,Will Richard,GS,NY,1,0,13,0,59,15,3,0,0,1,0,0,0,3,3,3,0,0,0,,,
+Will Richard|60,2026,2026-01-13,Will Richard,GS,POR,1,0,22,0,60,19,8,0,0,2,2,1,1,8,8,8,0,0,0,,,
+Will Richard|61,2026,2026-01-11,Will Richard,GS,ATL,1,0,13,0,61,12,0,1,2,0,0,0,3,3,1,2,3,0,0,,,
+Will Richard|62,2026,2026-01-09,Will Richard,GS,SAC,1,0,34,0,62,16,2,2,1,0,1,0,0,5,4,3,3,0,0,,,
+Will Richard|63,2026,2026-01-07,Will Richard,GS,MIL,1,0,7,0,63,13,0,1,0,0,0,0,0,1,1,0,1,0,0,,,
+Will Richard|64,2026,2026-01-05,Will Richard,GS,LAC,0,0,1,0,64,11,0,1,2,0,0,0,0,3,1,2,3,0,0,,,
+Will Richard|65,2026,2026-01-03,Will Richard,GS,UTAH,1,0,9,1,65,18,8,2,0,2,0,0,2,10,10,8,2,0,0,,,
+Will Richard|66,2026,2026-01-02,Will Richard,GS,OKC,1,1,37,0,66,27,13,5,1,2,1,0,1,19,18,14,6,0,0,,,
+Will Richard|67,2026,2025-12-31,Will Richard,GS,CHA,0,0,7,0,67,17,5,2,3,1,1,0,2,10,7,8,5,0,0,,,
+Will Richard|68,2026,2025-12-29,Will Richard,GS,BKN,0,0,13,1,68,23,10,1,3,1,2,0,1,14,11,13,4,0,0,,,
+Will Richard|69,2026,2025-12-28,Will Richard,GS,TOR,0,0,14,0,69,35,10,7,1,1,5,1,2,18,17,11,8,0,0,,,
+Will Richard|70,2026,2025-12-25,Will Richard,GS,DAL,1,0,10,0,70,13,5,2,1,1,0,0,0,8,7,6,3,0,0,,,
+Will Richard|71,2026,2025-12-22,Will Richard,GS,ORL,1,0,23,0,71,13,0,1,1,0,0,0,0,2,1,1,2,0,0,,,
+Will Richard|72,2026,2025-12-20,Will Richard,GS,PHX,1,0,3,0,72,19,20,5,0,4,0,0,2,25,25,20,5,0,0,,,
+Will Richard|73,2026,2025-12-07,Will Richard,GS,CHI,0,1,32,1,73,24,9,4,0,3,1,0,0,13,13,9,4,0,0,,,
+Will Richard|74,2026,2025-12-06,Will Richard,GS,CLE,0,1,5,0,74,21,4,3,0,0,1,0,1,7,7,4,3,0,0,,,
+Will Richard|75,2026,2025-12-04,Will Richard,GS,PHI,0,1,1,0,75,20,5,0,2,1,2,0,2,7,5,7,2,0,0,,,
+Will Richard|76,2026,2025-12-02,Will Richard,GS,OKC,1,1,12,0,76,25,5,4,2,1,0,0,0,11,9,7,6,0,0,,,
+Will Richard|77,2026,2025-11-29,Will Richard,GS,NO,1,0,8,0,77,20,3,2,0,1,0,0,0,5,5,3,2,0,0,,,
+Will Richard|78,2026,2025-11-26,Will Richard,GS,HOU,1,1,4,0,78,28,18,6,0,2,2,0,0,24,24,18,6,0,0,,,
+Will Richard|79,2026,2025-11-24,Will Richard,GS,UTAH,1,0,17,0,79,22,9,6,1,2,2,0,0,16,15,10,7,0,0,,,
+Will Richard|80,2026,2025-11-21,Will Richard,GS,POR,1,1,4,0,80,9,2,2,1,0,0,0,0,5,4,3,3,0,0,,,
+Will Richard|81,2026,2025-11-19,Will Richard,GS,MIA,0,1,14,1,81,18,0,3,0,0,0,0,1,3,3,0,3,0,0,,,
+Will Richard|82,2026,2025-11-18,Will Richard,GS,ORL,0,1,8,0,82,15,6,0,2,1,1,0,1,8,6,8,2,0,0,,,
+Will Richard|83,2026,2025-11-16,Will Richard,GS,NO,0,1,18,0,83,22,9,7,1,1,0,0,2,17,16,10,8,0,0,,,
+Will Richard|84,2026,2025-11-14,Will Richard,GS,SA,0,1,1,0,84,16,10,1,0,2,2,1,0,11,11,10,1,0,0,,,
+Will Richard|85,2026,2025-11-12,Will Richard,GS,SA,0,1,5,1,85,22,3,1,1,1,1,0,3,5,4,4,2,0,0,,,
+Will Richard|86,2026,2025-11-11,Will Richard,GS,OKC,0,0,24,0,86,22,9,0,1,3,1,0,0,10,9,10,1,0,0,,,
+Will Richard|87,2026,2025-11-09,Will Richard,GS,IND,1,0,31,0,87,19,15,3,1,0,1,0,0,19,18,16,4,0,0,,,
+Will Richard|88,2026,2025-11-07,Will Richard,GS,DEN,0,0,25,0,88,19,12,3,2,1,0,0,0,17,15,14,5,0,0,,,
+Will Richard|89,2026,2025-11-05,Will Richard,GS,SAC,0,1,5,1,89,35,30,7,3,5,1,0,1,40,37,33,10,0,0,,,
+Will Richard|90,2026,2025-10-30,Will Richard,GS,MIL,0,0,10,0,90,12,7,0,1,1,2,0,0,8,7,8,1,0,0,,,
+Will Richard|91,2026,2025-10-28,Will Richard,GS,LAC,1,0,19,1,91,6,5,0,0,1,1,0,1,5,5,5,0,0,0,,,
+Will Richard|92,2026,2025-10-27,Will Richard,GS,MEM,1,0,13,0,92,9,4,2,1,0,1,0,1,7,6,5,3,0,0,,,
+Will Richard|93,2026,2025-10-24,Will Richard,GS,POR,0,0,20,1,93,25,7,2,2,1,2,0,2,11,9,9,4,0,0,,,
+Will Richard|94,2026,2025-10-23,Will Richard,GS,DEN,1,0,6,0,94,17,6,5,3,1,1,0,0,14,11,9,8,0,0,,,
+Will Richard|95,2026,2025-10-21,Will Richard,GS,LAL,0,0,10,0,95,14,5,1,1,1,1,0,0,7,6,6,2,0,0,,,
+Will Riley|1,2027,2026-12-20,Will Riley,WSH,BKN,0,0,3,0,1,22,4,1,0,0,0,0,0,5,5,4,1,0,0,4,0,1
+Will Riley|2,2027,2026-12-18,Will Riley,WSH,NY,1,1,3,0,2,28,10,2,1,2,1,1,0,13,12,11,3,0,0,6,2,4
+Will Riley|3,2027,2026-12-16,Will Riley,WSH,BOS,0,0,5,0,3,28,15,1,0,1,2,0,0,16,16,15,1,0,0,12,0,2
+Will Riley|4,2027,2026-12-14,Will Riley,WSH,BOS,0,0,31,0,4,18,5,1,2,1,1,0,0,8,6,7,3,0,0,5,0,4
+Will Riley|5,2027,2026-12-12,Will Riley,WSH,CHA,1,0,6,0,5,20,6,1,0,2,0,1,0,7,7,6,1,0,0,3,0,3
+Will Riley|6,2027,2026-12-10,Will Riley,WSH,IND,1,0,1,0,6,15,5,2,1,1,0,0,1,8,7,6,3,0,0,4,1,2
+Will Riley|7,2027,2026-12-06,Will Riley,WSH,NY,0,0,3,0,7,22,10,2,2,1,3,0,0,14,12,12,4,0,0,8,2,3
+Will Riley|8,2027,2026-12-03,Will Riley,WSH,MIA,0,0,4,0,8,21,7,2,2,1,0,0,1,11,9,9,4,0,0,6,2,4
+Will Riley|9,2027,2026-11-30,Will Riley,WSH,CHA,0,0,12,0,9,16,2,2,0,0,0,0,1,4,4,2,2,0,0,2,2,1
+Will Riley|10,2027,2026-11-28,Will Riley,WSH,ORL,1,0,25,0,10,17,6,2,0,0,0,0,0,8,8,6,2,0,0,7,0,2
+Will Riley|11,2027,2026-11-24,Will Riley,WSH,BOS,1,0,15,0,11,5,5,0,0,1,0,0,0,5,5,5,0,0,0,4,0,1
+Will Riley|12,2027,2026-11-22,Will Riley,WSH,ORL,1,0,20,0,12,9,4,3,1,0,0,0,0,8,7,5,4,0,0,4,0,1
+Will Riley|13,2027,2026-11-20,Will Riley,WSH,CHI,0,0,4,0,13,6,0,1,1,0,0,0,0,2,1,1,2,0,0,0,2,0
+Will Riley|14,2027,2026-11-18,Will Riley,WSH,TOR,0,0,4,0,14,10,0,3,0,0,0,0,2,3,3,0,3,0,0,2,0,2
+Will Riley|15,2027,2026-11-16,Will Riley,WSH,MEM,1,0,16,1,15,2,2,1,0,0,0,0,0,3,3,2,1,0,0,2,0,0
+Will Riley|16,2027,2026-11-15,Will Riley,WSH,HOU,1,0,28,0,16,16,14,3,0,2,1,0,0,17,17,14,3,0,0,6,5,3
+Will Riley|17,2027,2026-11-12,Will Riley,WSH,DET,1,0,4,1,17,3,3,0,0,1,0,0,0,3,3,3,0,0,0,1,0,1
+Will Riley|18,2027,2026-11-09,Will Riley,WSH,DET,0,0,11,0,18,4,0,0,1,0,0,0,0,1,0,1,1,0,0,0,0,0
+Will Riley|19,2027,2026-11-07,Will Riley,WSH,OKC,0,0,39,1,19,20,5,2,1,0,0,0,0,8,7,6,3,0,0,5,2,3
+Will Riley|20,2027,2026-11-06,Will Riley,WSH,ATL,0,0,7,0,20,9,7,0,0,1,0,0,0,7,7,7,0,0,0,4,0,1
+Will Riley|21,2027,2026-11-04,Will Riley,WSH,ATL,1,0,15,0,21,13,0,0,0,0,0,1,0,0,0,0,0,0,0,3,0,2
+Will Riley|22,2027,2026-11-02,Will Riley,WSH,ORL,0,0,9,0,22,4,0,0,1,0,0,0,0,1,0,1,1,0,0,0,0,0
+Will Riley|23,2027,2026-10-30,Will Riley,WSH,CHA,1,0,16,0,23,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+Will Riley|24,2027,2026-10-26,Will Riley,WSH,CHA,0,0,7,0,24,4,2,0,0,0,0,0,2,2,2,2,0,0,0,1,0,0
+Will Riley|25,2027,2026-10-24,Will Riley,WSH,CHI,0,0,4,1,25,5,2,0,0,0,0,0,0,2,2,2,0,0,0,1,2,1
+Will Riley|26,2027,2026-10-23,Will Riley,WSH,TOR,1,0,10,0,26,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Will Riley|27,2026,2026-04-12,Will Riley,WSH,CLE,0,1,13,0,27,34,6,5,4,0,0,0,2,15,11,10,9,0,0,,,
+Will Riley|28,2026,2026-04-10,Will Riley,WSH,MIA,1,0,23,1,28,28,16,3,2,2,1,0,3,21,19,18,5,0,0,,,
+Will Riley|29,2026,2026-04-09,Will Riley,WSH,CHI,1,1,11,0,29,38,23,9,7,1,3,3,3,39,32,30,16,0,0,,,
+Will Riley|30,2026,2026-04-07,Will Riley,WSH,CHI,1,0,31,0,30,31,2,6,3,0,2,0,2,11,8,5,9,0,0,,,
+Will Riley|31,2026,2026-04-05,Will Riley,WSH,BKN,0,0,6,1,31,35,30,4,6,3,0,0,4,40,34,36,10,0,0,,,
+Will Riley|32,2026,2026-04-04,Will Riley,WSH,MIA,0,1,16,0,32,37,31,5,0,2,5,0,0,36,36,31,5,0,0,,,
+Will Riley|33,2026,2026-04-01,Will Riley,WSH,PHI,1,1,22,0,33,32,18,1,3,2,0,0,2,22,19,21,4,0,0,,,
+Will Riley|34,2026,2026-03-30,Will Riley,WSH,LAL,0,1,19,1,34,36,20,2,2,1,1,0,2,24,22,22,4,0,0,,,
+Will Riley|35,2026,2026-03-29,Will Riley,WSH,POR,0,0,35,0,35,26,14,1,1,1,2,0,0,16,15,15,2,0,0,,,
+Will Riley|36,2026,2026-03-27,Will Riley,WSH,GS,0,0,5,0,36,29,22,5,5,3,2,0,1,32,27,27,10,0,0,,,
+Will Riley|37,2026,2026-03-25,Will Riley,WSH,UTAH,0,1,23,0,37,22,19,10,5,1,0,0,1,34,29,24,15,1,0,,,
+Will Riley|38,2026,2026-03-22,Will Riley,WSH,NY,0,1,32,1,38,29,11,1,4,1,0,0,2,16,12,15,5,0,0,,,
+Will Riley|39,2026,2026-03-21,Will Riley,WSH,OKC,1,1,21,0,39,28,9,1,4,0,0,0,4,14,10,13,5,0,0,,,
+Will Riley|40,2026,2026-03-19,Will Riley,WSH,DET,1,1,22,0,40,40,15,3,1,4,0,0,2,19,18,16,4,0,0,,,
+Will Riley|41,2026,2026-03-17,Will Riley,WSH,DET,1,1,13,1,41,37,21,3,1,1,2,0,0,25,24,22,4,0,0,,,
+Will Riley|42,2026,2026-03-16,Will Riley,WSH,GS,1,1,8,0,42,39,21,4,5,4,0,0,3,30,25,26,9,0,0,,,
+Will Riley|43,2026,2026-03-14,Will Riley,WSH,BOS,0,1,11,0,43,29,5,5,3,1,0,0,2,13,10,8,8,0,0,,,
+Will Riley|44,2026,2026-03-12,Will Riley,WSH,ORL,0,1,5,0,44,33,8,5,0,1,0,1,1,13,13,8,5,0,0,,,
+Will Riley|45,2026,2026-03-10,Will Riley,WSH,MIA,0,1,21,0,45,40,22,4,2,4,1,0,0,28,26,24,6,0,0,,,
+Will Riley|46,2026,2026-03-08,Will Riley,WSH,NO,0,0,20,0,46,25,19,3,0,0,0,0,4,22,22,19,3,0,0,,,
+Will Riley|47,2026,2026-03-05,Will Riley,WSH,UTAH,1,0,10,0,47,25,13,2,3,2,0,0,4,18,15,16,5,0,0,,,
+Will Riley|48,2026,2026-03-03,Will Riley,WSH,ORL,0,1,17,1,48,33,19,3,5,2,2,0,1,27,22,24,8,0,0,,,
+Will Riley|49,2026,2026-03-02,Will Riley,WSH,HOU,1,0,5,0,49,33,7,1,1,1,3,0,2,9,8,8,2,0,0,,,
+Will Riley|50,2026,2026-02-28,Will Riley,WSH,TOR,1,0,9,0,50,35,19,4,3,1,0,0,3,26,23,22,7,0,0,,,
+Will Riley|51,2026,2026-02-26,Will Riley,WSH,ATL,0,1,30,0,51,36,14,10,4,2,1,0,3,28,24,18,14,1,0,,,
+Will Riley|52,2026,2026-02-24,Will Riley,WSH,ATL,0,0,21,0,52,29,18,4,2,1,0,0,2,24,22,20,6,0,0,,,
+Will Riley|53,2026,2026-02-22,Will Riley,WSH,CHA,1,0,17,0,53,31,11,6,4,1,1,0,0,21,17,15,10,0,0,,,
+Will Riley|54,2026,2026-02-20,Will Riley,WSH,IND,1,0,13,1,54,12,12,1,2,0,1,0,1,15,13,14,3,0,0,,,
+Will Riley|55,2026,2026-02-19,Will Riley,WSH,IND,1,0,7,0,55,4,6,0,0,0,0,0,0,6,6,6,0,0,0,,,
+Will Riley|56,2026,2026-02-11,Will Riley,WSH,CLE,0,0,25,0,56,29,4,4,2,0,0,0,1,10,8,6,6,0,0,,,
+Will Riley|57,2026,2026-02-08,Will Riley,WSH,MIA,1,0,31,1,57,21,9,1,0,1,1,1,3,10,10,9,1,0,0,,,
+Will Riley|58,2026,2026-02-07,Will Riley,WSH,BKN,0,1,14,0,58,45,27,3,2,4,3,0,1,32,30,29,5,0,0,,,
+Will Riley|59,2026,2026-02-05,Will Riley,WSH,DET,0,0,9,0,59,29,20,6,5,2,2,0,0,31,26,25,11,0,0,,,
+Will Riley|60,2026,2026-02-03,Will Riley,WSH,NY,1,0,31,0,60,25,17,6,1,2,0,0,2,24,23,18,7,0,0,,,
+Will Riley|61,2026,2026-02-01,Will Riley,WSH,SAC,1,0,4,0,61,30,18,6,6,4,1,0,1,30,24,24,12,0,0,,,
+Will Riley|62,2026,2026-01-30,Will Riley,WSH,LAL,1,0,31,1,62,25,13,2,5,3,4,0,2,20,15,18,7,0,0,,,
+Will Riley|63,2026,2026-01-29,Will Riley,WSH,MIL,1,0,10,0,63,18,6,1,0,1,0,0,0,7,7,6,1,0,0,,,
+Will Riley|64,2026,2026-01-27,Will Riley,WSH,POR,1,0,4,0,64,11,6,1,2,2,0,0,1,9,7,8,3,0,0,,,
+Will Riley|65,2026,2026-01-24,Will Riley,WSH,CHA,0,1,4,0,65,23,7,0,2,1,1,0,0,9,7,9,2,0,0,,,
+Will Riley|66,2026,2026-01-22,Will Riley,WSH,DEN,1,0,10,0,66,21,13,4,0,3,1,0,2,17,17,13,4,0,0,,,
+Will Riley|67,2026,2026-01-19,Will Riley,WSH,LAC,1,0,4,0,67,18,1,2,0,0,0,0,0,3,3,1,2,0,0,,,
+Will Riley|68,2026,2026-01-17,Will Riley,WSH,DEN,0,0,6,1,68,16,7,2,0,0,1,0,0,9,9,7,2,0,0,,,
+Will Riley|69,2026,2026-01-16,Will Riley,WSH,SAC,0,0,13,0,69,22,6,1,2,2,0,0,2,9,7,8,3,0,0,,,
+Will Riley|70,2026,2026-01-14,Will Riley,WSH,LAC,0,0,14,0,70,27,12,2,1,1,1,0,2,15,14,13,3,0,0,,,
+Will Riley|71,2026,2026-01-11,Will Riley,WSH,PHX,0,0,19,0,71,19,9,4,1,0,1,0,2,14,13,10,5,0,0,,,
+Will Riley|72,2026,2026-01-06,Will Riley,WSH,ORL,1,0,8,0,72,12,4,2,0,0,0,0,1,6,6,4,2,0,0,,,
+Will Riley|73,2026,2026-01-04,Will Riley,WSH,MIN,1,0,26,0,73,14,6,3,1,0,1,0,3,10,9,7,4,0,0,,,
+Will Riley|74,2026,2026-01-02,Will Riley,WSH,BKN,1,0,20,0,74,19,9,3,4,1,0,1,3,16,12,13,7,0,0,,,
+Will Riley|75,2026,2025-12-31,Will Riley,WSH,MIL,0,0,1,0,75,12,3,2,2,1,1,0,0,7,5,5,4,0,0,,,
+Will Riley|76,2026,2025-12-29,Will Riley,WSH,PHX,1,0,14,1,76,21,10,5,1,2,1,0,1,16,15,11,6,0,0,,,
+Will Riley|77,2026,2025-12-28,Will Riley,WSH,MEM,1,0,4,0,77,19,0,4,4,0,0,1,0,8,4,4,8,0,0,,,
+Will Riley|78,2026,2025-12-26,Will Riley,WSH,TOR,1,0,21,0,78,16,8,2,2,0,1,0,0,12,10,10,4,0,0,,,
+Will Riley|79,2026,2025-12-23,Will Riley,WSH,CHA,0,0,17,0,79,2,2,0,0,0,0,0,0,2,2,2,0,0,0,,,
+Will Riley|80,2026,2025-12-21,Will Riley,WSH,SA,1,0,11,1,80,17,8,1,1,0,0,0,0,10,9,9,2,0,0,,,
+Will Riley|81,2026,2025-12-20,Will Riley,WSH,MEM,0,0,8,0,81,11,4,1,0,1,0,0,0,5,5,4,1,0,0,,,
+Will Riley|82,2026,2025-12-18,Will Riley,WSH,SA,0,0,25,0,82,17,2,1,3,0,2,0,0,6,3,5,4,0,0,,,
+Will Riley|83,2026,2025-12-14,Will Riley,WSH,IND,0,0,19,0,83,23,12,1,0,0,0,0,1,13,13,12,1,0,0,,,
+Will Riley|84,2026,2025-12-12,Will Riley,WSH,CLE,1,0,4,0,84,23,7,3,4,0,1,2,2,14,10,11,7,0,0,,,
+Will Riley|85,2026,2025-12-06,Will Riley,WSH,ATL,1,0,15,0,85,19,15,1,0,1,0,0,3,16,16,15,1,0,0,,,
+Will Riley|86,2026,2025-12-04,Will Riley,WSH,BOS,1,0,45,0,86,27,7,4,2,1,0,0,3,13,11,9,6,0,0,,,
+Will Riley|87,2026,2025-12-02,Will Riley,WSH,PHI,0,0,19,1,87,26,13,4,1,2,1,0,1,18,17,14,5,0,0,,,
+Will Riley|88,2026,2025-11-28,Will Riley,WSH,IND,0,0,33,0,88,10,4,4,0,0,0,0,0,8,8,4,4,0,0,,,
+Will Riley|89,2026,2025-11-25,Will Riley,WSH,ATL,1,0,19,0,89,3,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+Will Riley|90,2026,2025-11-22,Will Riley,WSH,CHI,0,0,1,1,90,3,0,0,1,0,0,0,0,1,0,1,1,0,0,,,
+Will Riley|91,2026,2025-11-21,Will Riley,WSH,TOR,0,0,30,0,91,9,4,1,2,0,1,0,1,7,5,6,3,0,0,,,
+Will Riley|92,2026,2025-11-12,Will Riley,WSH,HOU,0,0,23,0,92,3,2,1,0,0,0,0,0,3,3,2,1,0,0,,,
+Will Riley|93,2026,2025-11-07,Will Riley,WSH,CLE,1,0,33,0,93,10,0,2,1,0,0,0,0,3,2,1,3,0,0,,,
+Will Riley|94,2026,2025-11-05,Will Riley,WSH,BOS,0,0,29,0,94,12,4,2,1,0,0,0,1,7,6,5,3,0,0,,,
+Will Riley|95,2026,2025-11-03,Will Riley,WSH,NY,0,0,17,0,95,10,0,2,2,0,0,0,1,4,2,2,4,0,0,,,
+Will Riley|96,2026,2025-11-01,Will Riley,WSH,ORL,1,0,31,0,96,6,2,2,1,0,0,0,0,5,4,3,3,0,0,,,
+Will Riley|97,2026,2025-10-30,Will Riley,WSH,OKC,0,0,19,0,97,5,2,0,1,0,0,0,0,3,2,3,1,0,0,,,
+Will Riley|98,2026,2025-10-26,Will Riley,WSH,CHA,1,0,26,0,98,9,5,1,0,1,0,0,0,6,6,5,1,0,0,,,
+Will Riley|99,2026,2025-10-24,Will Riley,WSH,DAL,0,0,10,0,99,4,3,3,0,0,1,0,0,6,6,3,3,0,0,,,
+Will Riley|100,2026,2025-10-22,Will Riley,WSH,MIL,0,0,13,0,100,4,2,1,1,0,1,0,0,4,3,3,2,0,0,,,
 Xavier Tillman|1,2026,2026-04-17,Xavier Tillman,CHA,ORL,0,0,31,0,1,7,2,2,0,0,0,0,0,4,4,2,2,0,0,,,
 Xavier Tillman|2,2026,2026-04-10,Xavier Tillman,CHA,DET,1,0,18,0,2,4,2,2,0,0,0,0,0,4,4,2,2,0,0,,,
 Xavier Tillman|3,2026,2026-04-05,Xavier Tillman,CHA,MIN,0,0,14,0,3,2,4,0,0,0,1,0,0,4,4,4,0,0,0,,,
@@ -1512,33 +1814,34 @@ Yanic Konan Niederhauser|43,2026,2025-11-04,Yanic Konan Niederhauser,LAC,OKC,1,0
 Yanic Konan Niederhauser|44,2026,2025-10-28,Yanic Konan Niederhauser,LAC,GS,0,0,19,0,44,5,0,1,2,0,0,0,0,3,1,2,3,0,0,,,
 Yanic Konan Niederhauser|45,2026,2025-10-24,Yanic Konan Niederhauser,LAC,PHX,1,0,27,0,45,5,6,1,0,0,0,0,0,7,7,6,1,0,0,,,
 Yanic Konan Niederhauser|46,2026,2025-10-22,Yanic Konan Niederhauser,LAC,UTAH,0,0,21,0,46,4,4,1,0,0,0,0,0,5,5,4,1,0,0,,,
-Yaxel Lendeborg|1,2027,2026-12-18,Yaxel Lendeborg,GS,TOR,0,1,3,0,1,29,6,2,6,0,0,2,4,14,8,12,8,0,0,10,0,5
-Yaxel Lendeborg|2,2027,2026-12-16,Yaxel Lendeborg,GS,IND,0,1,23,0,2,29,15,5,4,1,0,0,5,24,20,19,9,0,0,16,4,4
-Yaxel Lendeborg|3,2027,2026-12-14,Yaxel Lendeborg,GS,MEM,0,1,6,0,3,33,12,8,3,2,0,0,0,23,20,15,11,0,0,11,2,7
-Yaxel Lendeborg|4,2027,2026-12-12,Yaxel Lendeborg,GS,CLE,0,1,10,0,4,36,27,7,9,3,2,2,3,43,34,36,16,0,0,20,0,7
-Yaxel Lendeborg|5,2027,2026-12-10,Yaxel Lendeborg,GS,DEN,1,1,25,0,5,33,25,9,8,0,1,0,3,42,34,33,17,0,0,13,3,2
-Yaxel Lendeborg|6,2027,2026-12-07,Yaxel Lendeborg,GS,NO,0,1,1,0,6,26,8,9,4,0,0,0,2,21,17,12,13,0,0,13,4,1
-Yaxel Lendeborg|7,2027,2026-12-01,Yaxel Lendeborg,GS,UTAH,1,1,4,0,7,34,22,8,3,4,2,0,6,33,30,25,11,0,0,15,7,9
-Yaxel Lendeborg|8,2027,2026-11-29,Yaxel Lendeborg,GS,LAC,1,1,2,0,8,38,26,8,6,3,0,0,4,40,34,32,14,0,0,18,4,7
-Yaxel Lendeborg|9,2027,2026-11-27,Yaxel Lendeborg,GS,POR,0,1,22,0,9,30,18,7,2,1,1,2,1,27,25,20,9,0,0,14,9,4
-Yaxel Lendeborg|10,2027,2026-11-25,Yaxel Lendeborg,GS,SAC,1,1,19,0,10,31,15,8,2,0,3,1,4,25,23,17,10,0,0,11,4,3
-Yaxel Lendeborg|11,2027,2026-11-22,Yaxel Lendeborg,GS,BOS,1,1,1,0,11,34,12,8,3,1,0,0,3,23,20,15,11,0,0,13,2,4
-Yaxel Lendeborg|12,2027,2026-11-19,Yaxel Lendeborg,GS,MEM,0,1,28,1,12,33,11,8,7,1,1,2,3,26,19,18,15,0,0,11,4,4
-Yaxel Lendeborg|13,2027,2026-11-18,Yaxel Lendeborg,GS,DAL,0,1,22,0,13,30,13,5,4,0,2,0,0,22,18,17,9,0,0,18,2,3
-Yaxel Lendeborg|14,2027,2026-11-16,Yaxel Lendeborg,GS,NO,0,1,21,0,14,33,28,8,3,2,1,2,4,39,36,31,11,0,0,23,8,9
-Yaxel Lendeborg|15,2027,2026-11-13,Yaxel Lendeborg,GS,SA,0,1,38,0,15,24,3,7,1,0,0,1,3,11,10,4,8,0,0,13,2,2
-Yaxel Lendeborg|16,2027,2026-11-11,Yaxel Lendeborg,GS,HOU,0,1,7,0,16,36,25,10,0,2,2,0,2,35,35,25,10,1,0,19,8,7
-Yaxel Lendeborg|17,2027,2026-11-09,Yaxel Lendeborg,GS,NO,1,1,51,0,17,27,23,7,4,4,1,0,2,34,30,27,11,0,0,10,4,4
-Yaxel Lendeborg|18,2027,2026-11-07,Yaxel Lendeborg,GS,ORL,1,1,7,0,18,37,23,8,3,2,0,3,6,34,31,26,11,0,0,15,4,4
-Yaxel Lendeborg|19,2027,2026-11-05,Yaxel Lendeborg,GS,MIA,1,1,20,0,19,30,17,8,6,1,3,1,2,31,25,23,14,0,0,14,6,3
-Yaxel Lendeborg|20,2027,2026-11-02,Yaxel Lendeborg,GS,PHX,1,1,3,1,20,29,16,5,5,2,1,1,2,26,21,21,10,0,0,10,9,6
-Yaxel Lendeborg|21,2027,2026-11-01,Yaxel Lendeborg,GS,LAC,1,1,12,0,21,34,37,4,6,6,1,0,2,47,41,43,10,0,0,19,6,11
-Yaxel Lendeborg|22,2027,2026-10-30,Yaxel Lendeborg,GS,LAL,1,1,17,0,22,24,6,1,0,1,0,0,5,7,7,6,1,0,0,3,2,2
-Yaxel Lendeborg|23,2027,2026-10-28,Yaxel Lendeborg,GS,MIN,0,1,5,0,23,35,26,9,1,2,1,1,7,36,35,27,10,0,0,20,4,5
-Yaxel Lendeborg|24,2027,2026-10-26,Yaxel Lendeborg,GS,DEN,0,1,20,0,24,31,31,12,6,1,0,1,3,49,43,37,18,1,0,19,13,8
-Yaxel Lendeborg|25,2027,2026-10-24,Yaxel Lendeborg,GS,PHX,0,1,9,1,25,36,26,9,5,6,0,1,2,40,35,31,14,0,0,19,3,11
-Yaxel Lendeborg|26,2027,2026-10-23,Yaxel Lendeborg,GS,MEM,1,1,3,0,26,37,18,13,6,1,3,0,6,37,31,24,19,1,0,11,12,3
-Yaxel Lendeborg|27,2027,2026-10-21,Yaxel Lendeborg,GS,LAL,0,1,22,0,27,29,12,3,2,1,1,0,0,17,15,14,5,0,0,11,3,4
+Yaxel Lendeborg|1,2027,2026-12-20,Yaxel Lendeborg,GS,MIL,0,1,15,0,1,34,26,6,4,2,0,2,1,36,32,30,10,0,0,16,6,5
+Yaxel Lendeborg|2,2027,2026-12-18,Yaxel Lendeborg,GS,TOR,0,1,3,0,2,29,6,2,6,0,0,2,4,14,8,12,8,0,0,10,0,5
+Yaxel Lendeborg|3,2027,2026-12-16,Yaxel Lendeborg,GS,IND,0,1,23,0,3,29,15,5,4,1,0,0,5,24,20,19,9,0,0,16,4,4
+Yaxel Lendeborg|4,2027,2026-12-14,Yaxel Lendeborg,GS,MEM,0,1,6,0,4,33,12,8,3,2,0,0,0,23,20,15,11,0,0,11,2,7
+Yaxel Lendeborg|5,2027,2026-12-12,Yaxel Lendeborg,GS,CLE,0,1,10,0,5,36,27,7,9,3,2,2,3,43,34,36,16,0,0,20,0,7
+Yaxel Lendeborg|6,2027,2026-12-10,Yaxel Lendeborg,GS,DEN,1,1,25,0,6,33,25,9,8,0,1,0,3,42,34,33,17,0,0,13,3,2
+Yaxel Lendeborg|7,2027,2026-12-07,Yaxel Lendeborg,GS,NO,0,1,1,0,7,26,8,9,4,0,0,0,2,21,17,12,13,0,0,13,4,1
+Yaxel Lendeborg|8,2027,2026-12-01,Yaxel Lendeborg,GS,UTAH,1,1,4,0,8,34,22,8,3,4,2,0,6,33,30,25,11,0,0,15,7,9
+Yaxel Lendeborg|9,2027,2026-11-29,Yaxel Lendeborg,GS,LAC,1,1,2,0,9,38,26,8,6,3,0,0,4,40,34,32,14,0,0,18,4,7
+Yaxel Lendeborg|10,2027,2026-11-27,Yaxel Lendeborg,GS,POR,0,1,22,0,10,30,18,7,2,1,1,2,1,27,25,20,9,0,0,14,9,4
+Yaxel Lendeborg|11,2027,2026-11-25,Yaxel Lendeborg,GS,SAC,1,1,19,0,11,31,15,8,2,0,3,1,4,25,23,17,10,0,0,11,4,3
+Yaxel Lendeborg|12,2027,2026-11-22,Yaxel Lendeborg,GS,BOS,1,1,1,0,12,34,12,8,3,1,0,0,3,23,20,15,11,0,0,13,2,4
+Yaxel Lendeborg|13,2027,2026-11-19,Yaxel Lendeborg,GS,MEM,0,1,28,1,13,33,11,8,7,1,1,2,3,26,19,18,15,0,0,11,4,4
+Yaxel Lendeborg|14,2027,2026-11-18,Yaxel Lendeborg,GS,DAL,0,1,22,0,14,30,13,5,4,0,2,0,0,22,18,17,9,0,0,18,2,3
+Yaxel Lendeborg|15,2027,2026-11-16,Yaxel Lendeborg,GS,NO,0,1,21,0,15,33,28,8,3,2,1,2,4,39,36,31,11,0,0,23,8,9
+Yaxel Lendeborg|16,2027,2026-11-13,Yaxel Lendeborg,GS,SA,0,1,38,0,16,24,3,7,1,0,0,1,3,11,10,4,8,0,0,13,2,2
+Yaxel Lendeborg|17,2027,2026-11-11,Yaxel Lendeborg,GS,HOU,0,1,7,0,17,36,25,10,0,2,2,0,2,35,35,25,10,1,0,19,8,7
+Yaxel Lendeborg|18,2027,2026-11-09,Yaxel Lendeborg,GS,NO,1,1,51,0,18,27,23,7,4,4,1,0,2,34,30,27,11,0,0,10,4,4
+Yaxel Lendeborg|19,2027,2026-11-07,Yaxel Lendeborg,GS,ORL,1,1,7,0,19,37,23,8,3,2,0,3,6,34,31,26,11,0,0,15,4,4
+Yaxel Lendeborg|20,2027,2026-11-05,Yaxel Lendeborg,GS,MIA,1,1,20,0,20,30,17,8,6,1,3,1,2,31,25,23,14,0,0,14,6,3
+Yaxel Lendeborg|21,2027,2026-11-02,Yaxel Lendeborg,GS,PHX,1,1,3,1,21,29,16,5,5,2,1,1,2,26,21,21,10,0,0,10,9,6
+Yaxel Lendeborg|22,2027,2026-11-01,Yaxel Lendeborg,GS,LAC,1,1,12,0,22,34,37,4,6,6,1,0,2,47,41,43,10,0,0,19,6,11
+Yaxel Lendeborg|23,2027,2026-10-30,Yaxel Lendeborg,GS,LAL,1,1,17,0,23,24,6,1,0,1,0,0,5,7,7,6,1,0,0,3,2,2
+Yaxel Lendeborg|24,2027,2026-10-28,Yaxel Lendeborg,GS,MIN,0,1,5,0,24,35,26,9,1,2,1,1,7,36,35,27,10,0,0,20,4,5
+Yaxel Lendeborg|25,2027,2026-10-26,Yaxel Lendeborg,GS,DEN,0,1,20,0,25,31,31,12,6,1,0,1,3,49,43,37,18,1,0,19,13,8
+Yaxel Lendeborg|26,2027,2026-10-24,Yaxel Lendeborg,GS,PHX,0,1,9,1,26,36,26,9,5,6,0,1,2,40,35,31,14,0,0,19,3,11
+Yaxel Lendeborg|27,2027,2026-10-23,Yaxel Lendeborg,GS,MEM,1,1,3,0,27,37,18,13,6,1,3,0,6,37,31,24,19,1,0,11,12,3
+Yaxel Lendeborg|28,2027,2026-10-21,Yaxel Lendeborg,GS,LAL,0,1,22,0,28,29,12,3,2,1,1,0,0,17,15,14,5,0,0,11,3,4
 Yuki Kawamura|1,2026,2026-04-12,Yuki Kawamura,CHI,DAL,0,0,21,0,1,15,14,2,1,3,0,0,0,17,16,15,3,0,0,,,
 Yuki Kawamura|2,2026,2026-04-10,Yuki Kawamura,CHI,ORL,1,0,24,1,2,9,0,0,2,0,0,0,2,2,0,2,2,0,0,,,
 Yuki Kawamura|3,2026,2026-04-09,Yuki Kawamura,CHI,WSH,0,0,11,0,3,22,6,4,4,0,0,0,0,14,10,10,8,0,0,,,
@@ -1557,89 +1860,90 @@ Yuki Kawamura|15,2026,2026-02-05,Yuki Kawamura,CHI,TOR,0,0,16,0,15,12,3,2,7,1,1,
 Yuki Kawamura|16,2026,2026-02-03,Yuki Kawamura,CHI,MIL,0,0,16,0,16,26,5,5,7,1,2,0,0,17,10,12,12,0,0,,,
 Yuki Kawamura|17,2026,2026-02-01,Yuki Kawamura,CHI,MIA,0,0,43,1,17,27,6,6,6,0,0,0,1,18,12,12,12,0,0,,,
 Yuki Kawamura|18,2026,2026-01-31,Yuki Kawamura,CHI,MIA,0,0,7,0,18,11,6,3,2,2,2,0,0,11,9,8,5,0,0,,,
-Yves Missi|1,2027,2026-12-18,Yves Missi,NO,SAC,1,1,11,0,1,19,9,4,3,0,0,1,0,16,13,12,7,0,0,5,4,0
-Yves Missi|2,2027,2026-12-16,Yves Missi,NO,NY,1,1,1,0,2,20,4,1,0,0,1,1,0,5,5,4,1,0,0,2,2,0
-Yves Missi|3,2027,2026-12-14,Yves Missi,NO,LAL,0,1,8,1,3,17,6,8,1,0,0,0,3,15,14,7,9,0,0,5,0,0
-Yves Missi|4,2027,2026-12-13,Yves Missi,NO,SAC,0,1,12,0,4,19,8,10,2,0,0,2,0,20,18,10,12,0,0,6,3,0
-Yves Missi|5,2027,2026-12-10,Yves Missi,NO,BKN,0,1,5,0,5,20,7,5,0,0,0,1,0,12,12,7,5,0,0,4,2,0
-Yves Missi|6,2027,2026-12-07,Yves Missi,NO,GS,1,1,1,0,6,13,2,5,0,0,0,0,0,7,7,2,5,0,0,2,2,0
-Yves Missi|7,2027,2026-12-02,Yves Missi,NO,LAL,1,1,6,0,7,17,2,9,1,0,0,1,2,12,11,3,10,0,0,6,2,0
-Yves Missi|8,2027,2026-11-29,Yves Missi,NO,POR,0,1,3,0,8,12,2,5,0,0,0,0,0,7,7,2,5,0,0,9,0,0
-Yves Missi|9,2027,2026-11-27,Yves Missi,NO,LAC,0,1,1,0,9,31,2,12,4,0,0,1,0,18,14,6,16,0,0,6,0,0
-Yves Missi|10,2027,2026-11-23,Yves Missi,NO,PHX,1,1,4,0,10,22,4,8,0,0,0,2,1,12,12,4,8,0,0,4,0,0
-Yves Missi|11,2027,2026-11-21,Yves Missi,NO,SA,0,1,23,1,11,35,9,14,1,0,2,1,0,24,23,10,15,0,0,8,6,0
-Yves Missi|12,2027,2026-11-20,Yves Missi,NO,OKC,0,1,6,0,12,23,4,8,0,0,0,0,2,12,12,4,8,0,0,2,2,0
-Yves Missi|13,2027,2026-11-18,Yves Missi,NO,DET,1,1,13,0,13,17,4,5,2,0,0,0,1,11,9,6,7,0,0,3,0,0
-Yves Missi|14,2027,2026-11-16,Yves Missi,NO,GS,1,1,21,0,14,23,6,14,1,0,3,1,2,21,20,7,15,0,0,7,1,0
-Yves Missi|15,2027,2026-11-14,Yves Missi,NO,DEN,1,1,8,1,15,22,3,8,1,0,0,4,1,12,11,4,9,0,0,4,4,0
-Yves Missi|16,2027,2026-10-23,Yves Missi,NO,UTAH,0,1,1,0,16,9,6,1,0,0,0,1,0,7,7,6,1,0,0,3,0,0
-Yves Missi|17,2027,2026-10-21,Yves Missi,NO,IND,1,1,3,0,17,30,13,14,5,0,2,3,1,32,27,18,19,1,0,6,4,0
-Yves Missi|18,2026,2026-04-05,Yves Missi,NO,ORL,1,1,4,0,18,40,18,13,3,0,0,4,3,34,31,21,16,1,0,,,
-Yves Missi|19,2026,2026-04-03,Yves Missi,NO,SAC,0,1,4,1,19,20,6,7,2,0,0,0,0,15,13,8,9,0,0,,,
-Yves Missi|20,2026,2026-04-02,Yves Missi,NO,POR,0,0,12,0,20,20,6,7,0,0,0,1,1,13,13,6,7,0,0,,,
-Yves Missi|21,2026,2026-03-29,Yves Missi,NO,HOU,1,1,32,0,21,31,8,5,1,0,0,4,0,14,13,9,6,0,0,,,
-Yves Missi|22,2026,2026-03-27,Yves Missi,NO,TOR,0,1,13,1,22,19,7,2,1,0,0,1,1,10,9,8,3,0,0,,,
-Yves Missi|23,2026,2026-03-26,Yves Missi,NO,DET,0,0,21,0,23,16,2,4,1,0,0,2,0,7,6,3,5,0,0,,,
-Yves Missi|24,2026,2026-03-24,Yves Missi,NO,NY,0,0,5,0,24,17,2,4,2,0,0,0,0,8,6,4,6,0,0,,,
-Yves Missi|25,2026,2026-03-21,Yves Missi,NO,CLE,1,0,5,0,25,24,6,10,3,0,1,3,1,19,16,9,13,0,0,,,
-Yves Missi|26,2026,2026-03-19,Yves Missi,NO,LAC,1,1,6,1,26,27,11,11,4,0,0,1,4,26,22,15,15,1,0,,,
-Yves Missi|27,2026,2026-03-18,Yves Missi,NO,LAC,1,0,15,0,27,19,4,6,1,0,0,3,1,11,10,5,7,0,0,,,
-Yves Missi|28,2026,2026-03-16,Yves Missi,NO,DAL,1,1,18,0,28,28,4,10,5,0,0,5,2,19,14,9,15,0,0,,,
-Yves Missi|29,2026,2026-03-13,Yves Missi,NO,HOU,0,0,2,0,29,25,5,7,0,0,1,1,0,12,12,5,7,0,0,,,
-Yves Missi|30,2026,2026-03-11,Yves Missi,NO,TOR,1,0,11,0,30,19,6,10,2,0,0,2,1,18,16,8,12,0,0,,,
-Yves Missi|31,2026,2026-03-08,Yves Missi,NO,WSH,1,0,20,0,31,15,2,2,0,0,0,2,0,4,4,2,2,0,0,,,
-Yves Missi|32,2026,2026-03-06,Yves Missi,NO,PHX,0,0,2,1,32,16,4,8,0,0,0,0,1,12,12,4,8,0,0,,,
-Yves Missi|33,2026,2026-03-05,Yves Missi,NO,SAC,0,1,10,0,33,16,7,2,1,0,2,4,2,10,9,8,3,0,0,,,
-Yves Missi|34,2026,2026-03-03,Yves Missi,NO,LAL,0,0,9,0,34,6,2,1,0,0,0,0,0,3,3,2,1,0,0,,,
-Yves Missi|35,2026,2026-03-01,Yves Missi,NO,LAC,0,0,20,1,35,20,9,8,0,0,1,1,1,17,17,9,8,0,0,,,
-Yves Missi|36,2026,2026-02-28,Yves Missi,NO,UTAH,0,0,10,0,36,12,5,3,1,0,0,3,0,9,8,6,4,0,0,,,
-Yves Missi|37,2026,2026-02-09,Yves Missi,NO,SAC,1,0,26,0,37,22,7,5,1,0,0,1,2,13,12,8,6,0,0,,,
-Yves Missi|38,2026,2026-02-06,Yves Missi,NO,MIN,0,0,4,0,38,15,2,4,1,0,1,1,0,7,6,3,5,0,0,,,
-Yves Missi|39,2026,2026-02-04,Yves Missi,NO,MIL,0,0,4,0,39,31,7,7,1,0,0,2,0,15,14,8,8,0,0,,,
-Yves Missi|40,2026,2026-02-02,Yves Missi,NO,CHA,0,0,7,0,40,11,4,1,0,0,0,0,1,5,5,4,1,0,0,,,
-Yves Missi|41,2026,2026-01-31,Yves Missi,NO,PHI,0,0,10,1,41,28,7,8,3,0,0,4,0,18,15,10,11,0,0,,,
-Yves Missi|42,2026,2026-01-30,Yves Missi,NO,MEM,1,0,8,0,42,14,0,4,1,0,0,0,0,5,4,1,5,0,0,,,
-Yves Missi|43,2026,2026-01-27,Yves Missi,NO,OKC,0,0,9,0,43,21,9,6,2,0,0,4,2,17,15,11,8,0,0,,,
-Yves Missi|44,2026,2026-01-25,Yves Missi,NO,SA,0,0,9,0,44,30,10,14,2,0,1,2,1,26,24,12,16,1,0,,,
-Yves Missi|45,2026,2026-01-23,Yves Missi,NO,MEM,0,0,6,0,45,21,8,8,0,0,0,0,1,16,16,8,8,0,0,,,
-Yves Missi|46,2026,2026-01-21,Yves Missi,NO,DET,1,0,8,0,46,26,4,6,2,0,0,2,1,12,10,6,8,0,0,,,
-Yves Missi|47,2026,2026-01-18,Yves Missi,NO,HOU,0,0,9,0,47,30,10,6,3,0,1,2,0,19,16,13,9,0,0,,,
-Yves Missi|48,2026,2026-01-16,Yves Missi,NO,IND,0,0,8,0,48,20,2,3,0,0,0,3,2,5,5,2,3,0,0,,,
-Yves Missi|49,2026,2026-01-14,Yves Missi,NO,BKN,1,0,3,1,49,34,12,12,4,0,0,1,0,28,24,16,16,1,0,,,
-Yves Missi|50,2026,2026-01-13,Yves Missi,NO,DEN,1,0,6,0,50,19,8,7,0,0,1,1,0,15,15,8,7,0,0,,,
-Yves Missi|51,2026,2026-01-11,Yves Missi,NO,ORL,0,0,10,0,51,18,7,5,0,0,0,4,0,12,12,7,5,0,0,,,
-Yves Missi|52,2026,2026-01-09,Yves Missi,NO,WSH,0,0,21,0,52,13,3,9,2,0,0,1,0,14,12,5,11,0,0,,,
-Yves Missi|53,2026,2026-01-07,Yves Missi,NO,ATL,0,0,17,1,53,24,5,4,2,0,1,0,1,11,9,7,6,0,0,,,
-Yves Missi|54,2026,2026-01-06,Yves Missi,NO,LAL,1,0,8,0,54,16,8,6,2,0,0,0,0,16,14,10,8,0,0,,,
-Yves Missi|55,2026,2026-01-04,Yves Missi,NO,MIA,0,0,19,0,55,17,6,5,1,0,0,1,1,12,11,7,6,0,0,,,
-Yves Missi|56,2026,2026-01-02,Yves Missi,NO,POR,1,1,13,0,56,21,5,3,2,0,1,3,0,10,8,7,5,0,0,,,
-Yves Missi|57,2026,2025-12-31,Yves Missi,NO,CHI,0,0,16,0,57,23,3,6,0,0,2,3,0,9,9,3,6,0,0,,,
-Yves Missi|58,2026,2025-12-29,Yves Missi,NO,NY,1,0,5,0,58,14,2,6,2,0,0,0,1,10,8,4,8,0,0,,,
-Yves Missi|59,2026,2025-12-27,Yves Missi,NO,PHX,1,0,9,1,59,21,4,8,1,0,2,4,0,13,12,5,9,0,0,,,
-Yves Missi|60,2026,2025-12-26,Yves Missi,NO,PHX,1,0,7,0,60,18,7,3,0,0,0,0,0,10,10,7,3,0,0,,,
-Yves Missi|61,2026,2025-12-23,Yves Missi,NO,CLE,0,0,23,1,61,13,7,2,2,0,1,2,1,11,9,9,4,0,0,,,
-Yves Missi|62,2026,2025-12-20,Yves Missi,NO,IND,1,0,19,0,62,3,4,1,0,0,0,0,0,5,5,4,1,0,0,,,
-Yves Missi|63,2026,2025-12-18,Yves Missi,NO,HOU,1,0,5,0,63,6,0,2,0,0,0,0,1,2,2,0,2,0,0,,,
-Yves Missi|64,2026,2025-12-14,Yves Missi,NO,CHI,0,0,10,0,64,11,4,8,0,0,0,2,2,12,12,4,8,0,0,,,
-Yves Missi|65,2026,2025-12-11,Yves Missi,NO,POR,1,0,23,0,65,13,5,8,0,0,1,3,0,13,13,5,8,0,0,,,
-Yves Missi|66,2026,2025-12-08,Yves Missi,NO,SA,1,0,3,0,66,8,2,0,1,0,0,0,0,3,2,3,1,0,0,,,
-Yves Missi|67,2026,2025-12-06,Yves Missi,NO,BKN,0,0,18,0,67,18,4,6,2,0,0,0,1,12,10,6,8,0,0,,,
-Yves Missi|68,2026,2025-11-30,Yves Missi,NO,LAL,0,1,12,1,68,24,2,6,1,0,0,0,2,9,8,3,7,0,0,,,
-Yves Missi|69,2026,2025-11-29,Yves Missi,NO,GS,0,0,8,0,69,20,9,10,0,0,0,0,2,19,19,9,10,0,0,,,
-Yves Missi|70,2026,2025-11-26,Yves Missi,NO,MEM,1,0,5,0,70,29,6,6,3,0,0,3,1,15,12,9,9,0,0,,,
-Yves Missi|71,2026,2025-11-24,Yves Missi,NO,CHI,1,0,13,0,71,29,14,14,0,0,0,3,2,28,28,14,14,1,0,,,
-Yves Missi|72,2026,2025-11-22,Yves Missi,NO,ATL,1,0,17,1,72,21,2,3,2,0,0,2,0,7,5,4,5,0,0,,,
-Yves Missi|73,2026,2025-11-21,Yves Missi,NO,DAL,0,0,3,0,73,16,4,2,0,0,0,1,0,6,6,4,2,0,0,,,
-Yves Missi|74,2026,2025-11-19,Yves Missi,NO,DEN,1,0,7,0,74,12,7,8,2,0,0,0,0,17,15,9,10,0,0,,,
-Yves Missi|75,2026,2025-11-17,Yves Missi,NO,OKC,1,1,17,1,75,22,6,2,2,0,1,1,2,10,8,8,4,0,0,,,
-Yves Missi|76,2026,2025-11-16,Yves Missi,NO,GS,1,0,18,0,76,25,8,7,2,0,1,1,1,17,15,10,9,0,0,,,
-Yves Missi|77,2026,2025-11-14,Yves Missi,NO,LAL,1,0,14,0,77,10,0,1,1,0,0,0,0,2,1,1,2,0,0,,,
-Yves Missi|78,2026,2025-11-12,Yves Missi,NO,POR,1,0,8,0,78,2,0,0,0,0,0,1,0,0,0,0,0,0,0,,,
-Yves Missi|79,2026,2025-11-02,Yves Missi,NO,OKC,0,1,31,0,79,22,7,6,0,0,0,2,1,13,13,7,6,0,0,,,
-Yves Missi|80,2026,2025-10-31,Yves Missi,NO,LAC,0,1,2,0,80,28,6,9,3,0,0,1,3,18,15,9,12,0,0,,,
-Yves Missi|81,2026,2025-10-29,Yves Missi,NO,DEN,0,0,34,0,81,24,10,4,0,0,0,2,0,14,14,10,4,0,0,,,
-Yves Missi|82,2026,2025-10-27,Yves Missi,NO,BOS,1,1,32,0,82,19,11,7,3,0,0,0,1,21,18,14,10,0,0,,,
-Yves Missi|83,2026,2025-10-22,Yves Missi,NO,MEM,0,1,6,0,83,23,5,7,1,0,1,1,3,13,12,6,8,0,0,,,
+Yves Missi|1,2027,2026-12-20,Yves Missi,NO,SA,1,1,13,0,1,19,9,9,1,0,0,1,1,19,18,10,10,0,0,8,2,0
+Yves Missi|2,2027,2026-12-18,Yves Missi,NO,SAC,1,1,11,0,2,19,9,4,3,0,0,1,0,16,13,12,7,0,0,5,4,0
+Yves Missi|3,2027,2026-12-16,Yves Missi,NO,NY,1,1,1,0,3,20,4,1,0,0,1,1,0,5,5,4,1,0,0,2,2,0
+Yves Missi|4,2027,2026-12-14,Yves Missi,NO,LAL,0,1,8,1,4,17,6,8,1,0,0,0,3,15,14,7,9,0,0,5,0,0
+Yves Missi|5,2027,2026-12-13,Yves Missi,NO,SAC,0,1,12,0,5,19,8,10,2,0,0,2,0,20,18,10,12,0,0,6,3,0
+Yves Missi|6,2027,2026-12-10,Yves Missi,NO,BKN,0,1,5,0,6,20,7,5,0,0,0,1,0,12,12,7,5,0,0,4,2,0
+Yves Missi|7,2027,2026-12-07,Yves Missi,NO,GS,1,1,1,0,7,13,2,5,0,0,0,0,0,7,7,2,5,0,0,2,2,0
+Yves Missi|8,2027,2026-12-02,Yves Missi,NO,LAL,1,1,6,0,8,17,2,9,1,0,0,1,2,12,11,3,10,0,0,6,2,0
+Yves Missi|9,2027,2026-11-29,Yves Missi,NO,POR,0,1,3,0,9,12,2,5,0,0,0,0,0,7,7,2,5,0,0,9,0,0
+Yves Missi|10,2027,2026-11-27,Yves Missi,NO,LAC,0,1,1,0,10,31,2,12,4,0,0,1,0,18,14,6,16,0,0,6,0,0
+Yves Missi|11,2027,2026-11-23,Yves Missi,NO,PHX,1,1,4,0,11,22,4,8,0,0,0,2,1,12,12,4,8,0,0,4,0,0
+Yves Missi|12,2027,2026-11-21,Yves Missi,NO,SA,0,1,23,1,12,35,9,14,1,0,2,1,0,24,23,10,15,0,0,8,6,0
+Yves Missi|13,2027,2026-11-20,Yves Missi,NO,OKC,0,1,6,0,13,23,4,8,0,0,0,0,2,12,12,4,8,0,0,2,2,0
+Yves Missi|14,2027,2026-11-18,Yves Missi,NO,DET,1,1,13,0,14,17,4,5,2,0,0,0,1,11,9,6,7,0,0,3,0,0
+Yves Missi|15,2027,2026-11-16,Yves Missi,NO,GS,1,1,21,0,15,23,6,14,1,0,3,1,2,21,20,7,15,0,0,7,1,0
+Yves Missi|16,2027,2026-11-14,Yves Missi,NO,DEN,1,1,8,1,16,22,3,8,1,0,0,4,1,12,11,4,9,0,0,4,4,0
+Yves Missi|17,2027,2026-10-23,Yves Missi,NO,UTAH,0,1,1,0,17,9,6,1,0,0,0,1,0,7,7,6,1,0,0,3,0,0
+Yves Missi|18,2027,2026-10-21,Yves Missi,NO,IND,1,1,3,0,18,30,13,14,5,0,2,3,1,32,27,18,19,1,0,6,4,0
+Yves Missi|19,2026,2026-04-05,Yves Missi,NO,ORL,1,1,4,0,19,40,18,13,3,0,0,4,3,34,31,21,16,1,0,,,
+Yves Missi|20,2026,2026-04-03,Yves Missi,NO,SAC,0,1,4,1,20,20,6,7,2,0,0,0,0,15,13,8,9,0,0,,,
+Yves Missi|21,2026,2026-04-02,Yves Missi,NO,POR,0,0,12,0,21,20,6,7,0,0,0,1,1,13,13,6,7,0,0,,,
+Yves Missi|22,2026,2026-03-29,Yves Missi,NO,HOU,1,1,32,0,22,31,8,5,1,0,0,4,0,14,13,9,6,0,0,,,
+Yves Missi|23,2026,2026-03-27,Yves Missi,NO,TOR,0,1,13,1,23,19,7,2,1,0,0,1,1,10,9,8,3,0,0,,,
+Yves Missi|24,2026,2026-03-26,Yves Missi,NO,DET,0,0,21,0,24,16,2,4,1,0,0,2,0,7,6,3,5,0,0,,,
+Yves Missi|25,2026,2026-03-24,Yves Missi,NO,NY,0,0,5,0,25,17,2,4,2,0,0,0,0,8,6,4,6,0,0,,,
+Yves Missi|26,2026,2026-03-21,Yves Missi,NO,CLE,1,0,5,0,26,24,6,10,3,0,1,3,1,19,16,9,13,0,0,,,
+Yves Missi|27,2026,2026-03-19,Yves Missi,NO,LAC,1,1,6,1,27,27,11,11,4,0,0,1,4,26,22,15,15,1,0,,,
+Yves Missi|28,2026,2026-03-18,Yves Missi,NO,LAC,1,0,15,0,28,19,4,6,1,0,0,3,1,11,10,5,7,0,0,,,
+Yves Missi|29,2026,2026-03-16,Yves Missi,NO,DAL,1,1,18,0,29,28,4,10,5,0,0,5,2,19,14,9,15,0,0,,,
+Yves Missi|30,2026,2026-03-13,Yves Missi,NO,HOU,0,0,2,0,30,25,5,7,0,0,1,1,0,12,12,5,7,0,0,,,
+Yves Missi|31,2026,2026-03-11,Yves Missi,NO,TOR,1,0,11,0,31,19,6,10,2,0,0,2,1,18,16,8,12,0,0,,,
+Yves Missi|32,2026,2026-03-08,Yves Missi,NO,WSH,1,0,20,0,32,15,2,2,0,0,0,2,0,4,4,2,2,0,0,,,
+Yves Missi|33,2026,2026-03-06,Yves Missi,NO,PHX,0,0,2,1,33,16,4,8,0,0,0,0,1,12,12,4,8,0,0,,,
+Yves Missi|34,2026,2026-03-05,Yves Missi,NO,SAC,0,1,10,0,34,16,7,2,1,0,2,4,2,10,9,8,3,0,0,,,
+Yves Missi|35,2026,2026-03-03,Yves Missi,NO,LAL,0,0,9,0,35,6,2,1,0,0,0,0,0,3,3,2,1,0,0,,,
+Yves Missi|36,2026,2026-03-01,Yves Missi,NO,LAC,0,0,20,1,36,20,9,8,0,0,1,1,1,17,17,9,8,0,0,,,
+Yves Missi|37,2026,2026-02-28,Yves Missi,NO,UTAH,0,0,10,0,37,12,5,3,1,0,0,3,0,9,8,6,4,0,0,,,
+Yves Missi|38,2026,2026-02-09,Yves Missi,NO,SAC,1,0,26,0,38,22,7,5,1,0,0,1,2,13,12,8,6,0,0,,,
+Yves Missi|39,2026,2026-02-06,Yves Missi,NO,MIN,0,0,4,0,39,15,2,4,1,0,1,1,0,7,6,3,5,0,0,,,
+Yves Missi|40,2026,2026-02-04,Yves Missi,NO,MIL,0,0,4,0,40,31,7,7,1,0,0,2,0,15,14,8,8,0,0,,,
+Yves Missi|41,2026,2026-02-02,Yves Missi,NO,CHA,0,0,7,0,41,11,4,1,0,0,0,0,1,5,5,4,1,0,0,,,
+Yves Missi|42,2026,2026-01-31,Yves Missi,NO,PHI,0,0,10,1,42,28,7,8,3,0,0,4,0,18,15,10,11,0,0,,,
+Yves Missi|43,2026,2026-01-30,Yves Missi,NO,MEM,1,0,8,0,43,14,0,4,1,0,0,0,0,5,4,1,5,0,0,,,
+Yves Missi|44,2026,2026-01-27,Yves Missi,NO,OKC,0,0,9,0,44,21,9,6,2,0,0,4,2,17,15,11,8,0,0,,,
+Yves Missi|45,2026,2026-01-25,Yves Missi,NO,SA,0,0,9,0,45,30,10,14,2,0,1,2,1,26,24,12,16,1,0,,,
+Yves Missi|46,2026,2026-01-23,Yves Missi,NO,MEM,0,0,6,0,46,21,8,8,0,0,0,0,1,16,16,8,8,0,0,,,
+Yves Missi|47,2026,2026-01-21,Yves Missi,NO,DET,1,0,8,0,47,26,4,6,2,0,0,2,1,12,10,6,8,0,0,,,
+Yves Missi|48,2026,2026-01-18,Yves Missi,NO,HOU,0,0,9,0,48,30,10,6,3,0,1,2,0,19,16,13,9,0,0,,,
+Yves Missi|49,2026,2026-01-16,Yves Missi,NO,IND,0,0,8,0,49,20,2,3,0,0,0,3,2,5,5,2,3,0,0,,,
+Yves Missi|50,2026,2026-01-14,Yves Missi,NO,BKN,1,0,3,1,50,34,12,12,4,0,0,1,0,28,24,16,16,1,0,,,
+Yves Missi|51,2026,2026-01-13,Yves Missi,NO,DEN,1,0,6,0,51,19,8,7,0,0,1,1,0,15,15,8,7,0,0,,,
+Yves Missi|52,2026,2026-01-11,Yves Missi,NO,ORL,0,0,10,0,52,18,7,5,0,0,0,4,0,12,12,7,5,0,0,,,
+Yves Missi|53,2026,2026-01-09,Yves Missi,NO,WSH,0,0,21,0,53,13,3,9,2,0,0,1,0,14,12,5,11,0,0,,,
+Yves Missi|54,2026,2026-01-07,Yves Missi,NO,ATL,0,0,17,1,54,24,5,4,2,0,1,0,1,11,9,7,6,0,0,,,
+Yves Missi|55,2026,2026-01-06,Yves Missi,NO,LAL,1,0,8,0,55,16,8,6,2,0,0,0,0,16,14,10,8,0,0,,,
+Yves Missi|56,2026,2026-01-04,Yves Missi,NO,MIA,0,0,19,0,56,17,6,5,1,0,0,1,1,12,11,7,6,0,0,,,
+Yves Missi|57,2026,2026-01-02,Yves Missi,NO,POR,1,1,13,0,57,21,5,3,2,0,1,3,0,10,8,7,5,0,0,,,
+Yves Missi|58,2026,2025-12-31,Yves Missi,NO,CHI,0,0,16,0,58,23,3,6,0,0,2,3,0,9,9,3,6,0,0,,,
+Yves Missi|59,2026,2025-12-29,Yves Missi,NO,NY,1,0,5,0,59,14,2,6,2,0,0,0,1,10,8,4,8,0,0,,,
+Yves Missi|60,2026,2025-12-27,Yves Missi,NO,PHX,1,0,9,1,60,21,4,8,1,0,2,4,0,13,12,5,9,0,0,,,
+Yves Missi|61,2026,2025-12-26,Yves Missi,NO,PHX,1,0,7,0,61,18,7,3,0,0,0,0,0,10,10,7,3,0,0,,,
+Yves Missi|62,2026,2025-12-23,Yves Missi,NO,CLE,0,0,23,1,62,13,7,2,2,0,1,2,1,11,9,9,4,0,0,,,
+Yves Missi|63,2026,2025-12-20,Yves Missi,NO,IND,1,0,19,0,63,3,4,1,0,0,0,0,0,5,5,4,1,0,0,,,
+Yves Missi|64,2026,2025-12-18,Yves Missi,NO,HOU,1,0,5,0,64,6,0,2,0,0,0,0,1,2,2,0,2,0,0,,,
+Yves Missi|65,2026,2025-12-14,Yves Missi,NO,CHI,0,0,10,0,65,11,4,8,0,0,0,2,2,12,12,4,8,0,0,,,
+Yves Missi|66,2026,2025-12-11,Yves Missi,NO,POR,1,0,23,0,66,13,5,8,0,0,1,3,0,13,13,5,8,0,0,,,
+Yves Missi|67,2026,2025-12-08,Yves Missi,NO,SA,1,0,3,0,67,8,2,0,1,0,0,0,0,3,2,3,1,0,0,,,
+Yves Missi|68,2026,2025-12-06,Yves Missi,NO,BKN,0,0,18,0,68,18,4,6,2,0,0,0,1,12,10,6,8,0,0,,,
+Yves Missi|69,2026,2025-11-30,Yves Missi,NO,LAL,0,1,12,1,69,24,2,6,1,0,0,0,2,9,8,3,7,0,0,,,
+Yves Missi|70,2026,2025-11-29,Yves Missi,NO,GS,0,0,8,0,70,20,9,10,0,0,0,0,2,19,19,9,10,0,0,,,
+Yves Missi|71,2026,2025-11-26,Yves Missi,NO,MEM,1,0,5,0,71,29,6,6,3,0,0,3,1,15,12,9,9,0,0,,,
+Yves Missi|72,2026,2025-11-24,Yves Missi,NO,CHI,1,0,13,0,72,29,14,14,0,0,0,3,2,28,28,14,14,1,0,,,
+Yves Missi|73,2026,2025-11-22,Yves Missi,NO,ATL,1,0,17,1,73,21,2,3,2,0,0,2,0,7,5,4,5,0,0,,,
+Yves Missi|74,2026,2025-11-21,Yves Missi,NO,DAL,0,0,3,0,74,16,4,2,0,0,0,1,0,6,6,4,2,0,0,,,
+Yves Missi|75,2026,2025-11-19,Yves Missi,NO,DEN,1,0,7,0,75,12,7,8,2,0,0,0,0,17,15,9,10,0,0,,,
+Yves Missi|76,2026,2025-11-17,Yves Missi,NO,OKC,1,1,17,1,76,22,6,2,2,0,1,1,2,10,8,8,4,0,0,,,
+Yves Missi|77,2026,2025-11-16,Yves Missi,NO,GS,1,0,18,0,77,25,8,7,2,0,1,1,1,17,15,10,9,0,0,,,
+Yves Missi|78,2026,2025-11-14,Yves Missi,NO,LAL,1,0,14,0,78,10,0,1,1,0,0,0,0,2,1,1,2,0,0,,,
+Yves Missi|79,2026,2025-11-12,Yves Missi,NO,POR,1,0,8,0,79,2,0,0,0,0,0,1,0,0,0,0,0,0,0,,,
+Yves Missi|80,2026,2025-11-02,Yves Missi,NO,OKC,0,1,31,0,80,22,7,6,0,0,0,2,1,13,13,7,6,0,0,,,
+Yves Missi|81,2026,2025-10-31,Yves Missi,NO,LAC,0,1,2,0,81,28,6,9,3,0,0,1,3,18,15,9,12,0,0,,,
+Yves Missi|82,2026,2025-10-29,Yves Missi,NO,DEN,0,0,34,0,82,24,10,4,0,0,0,2,0,14,14,10,4,0,0,,,
+Yves Missi|83,2026,2025-10-27,Yves Missi,NO,BOS,1,1,32,0,83,19,11,7,3,0,0,0,1,21,18,14,10,0,0,,,
+Yves Missi|84,2026,2025-10-22,Yves Missi,NO,MEM,0,1,6,0,84,23,5,7,1,0,1,1,3,13,12,6,8,0,0,,,
 Zaccharie Risacher|1,2027,2026-12-19,Zaccharie Risacher,DAL,CHI,1,1,21,0,1,33,15,5,2,1,1,0,0,22,20,17,7,0,0,10,0,3
 Zaccharie Risacher|2,2027,2026-12-17,Zaccharie Risacher,DAL,PHI,0,1,3,1,2,22,12,3,1,2,0,1,0,16,15,13,4,0,0,8,2,4
 Zaccharie Risacher|3,2027,2026-12-16,Zaccharie Risacher,DAL,BKN,0,0,6,0,3,26,13,3,1,1,1,0,0,17,16,14,4,0,0,6,3,2
@@ -1763,98 +2067,100 @@ Zach Collins|23,2026,2025-12-14,Zach Collins,CHI,NO,1,0,10,0,23,12,2,2,0,0,0,0,1
 Zach Collins|24,2026,2025-12-12,Zach Collins,CHI,CHA,0,0,3,0,24,20,16,8,2,2,0,1,1,26,24,18,10,0,0,,,
 Zach Collins|25,2026,2025-12-07,Zach Collins,CHI,GS,1,0,32,0,25,19,3,4,1,0,0,1,0,8,7,4,5,0,0,,,
 Zach Collins|26,2026,2025-12-05,Zach Collins,CHI,IND,1,0,15,0,26,21,8,6,1,1,0,0,0,15,14,9,7,0,0,,,
-Zach Edey|1,2027,2026-12-18,Zach Edey,MEM,HOU,1,1,27,0,1,19,9,6,0,1,1,1,2,15,15,9,6,0,0,3,4,1
-Zach Edey|2,2027,2026-12-16,Zach Edey,MEM,MIA,1,1,7,0,2,26,6,6,0,0,0,1,0,12,12,6,6,0,0,5,2,0
-Zach Edey|3,2027,2026-12-14,Zach Edey,MEM,GS,1,1,6,0,3,26,10,6,2,0,1,0,0,18,16,12,8,0,0,6,2,0
-Zach Edey|4,2027,2026-12-12,Zach Edey,MEM,MIL,1,1,33,0,4,23,19,8,2,0,0,0,1,29,27,21,10,0,0,8,5,0
-Zach Edey|5,2027,2026-12-08,Zach Edey,MEM,SA,1,1,18,0,5,19,5,11,1,0,1,0,2,17,16,6,12,0,0,6,2,0
-Zach Edey|6,2027,2026-12-05,Zach Edey,MEM,POR,0,1,14,0,6,22,9,7,1,0,0,0,0,17,16,10,8,0,0,8,4,0
-Zach Edey|7,2027,2026-12-02,Zach Edey,MEM,DET,0,1,8,1,7,22,8,5,0,0,0,2,1,13,13,8,5,0,0,6,2,0
-Zach Edey|8,2027,2026-11-27,Zach Edey,MEM,MIN,0,1,5,0,8,12,5,6,0,0,0,0,1,11,11,5,6,0,0,3,1,0
-Zach Edey|9,2027,2026-11-25,Zach Edey,MEM,LAC,1,1,18,0,9,9,7,4,2,0,0,2,0,13,11,9,6,0,0,4,1,0
-Zach Edey|10,2027,2026-11-23,Zach Edey,MEM,CHA,0,1,6,0,10,23,8,11,1,0,0,1,2,20,19,9,12,0,0,3,2,0
-Zach Edey|11,2027,2026-11-21,Zach Edey,MEM,MIN,0,1,9,0,11,23,8,2,0,0,2,0,1,10,10,8,2,0,0,4,0,0
-Zach Edey|12,2027,2026-11-18,Zach Edey,MEM,CLE,0,1,3,0,12,21,11,2,1,0,2,0,1,14,13,12,3,0,0,7,1,0
-Zach Edey|13,2027,2026-11-16,Zach Edey,MEM,WSH,0,1,16,0,13,21,23,10,1,0,0,1,2,34,33,24,11,1,0,15,3,0
-Zach Edey|14,2027,2026-11-11,Zach Edey,MEM,DEN,1,1,5,0,14,20,2,5,0,0,0,1,1,7,7,2,5,0,0,4,0,0
-Zach Edey|15,2027,2026-11-09,Zach Edey,MEM,TOR,0,1,16,0,15,23,8,9,1,0,0,1,3,18,17,9,10,0,0,3,4,0
-Zach Edey|16,2027,2026-11-06,Zach Edey,MEM,OKC,1,1,31,0,16,20,14,6,1,0,0,0,2,21,20,15,7,0,0,7,8,0
-Zach Edey|17,2027,2026-11-04,Zach Edey,MEM,IND,1,1,4,0,17,25,11,13,1,0,0,2,2,25,24,12,14,1,0,6,5,0
-Zach Edey|18,2027,2026-11-02,Zach Edey,MEM,NO,1,1,1,0,18,19,6,9,1,0,0,2,1,16,15,7,10,0,0,6,2,0
-Zach Edey|19,2027,2026-10-31,Zach Edey,MEM,SAC,1,1,31,0,19,18,4,6,0,0,0,1,2,10,10,4,6,0,0,5,0,0
-Zach Edey|20,2027,2026-10-29,Zach Edey,MEM,POR,0,1,21,0,20,19,13,7,0,1,0,0,0,20,20,13,7,0,0,8,0,1
-Zach Edey|21,2027,2026-10-26,Zach Edey,MEM,UTAH,0,1,5,1,21,21,4,3,2,0,0,2,3,9,7,6,5,0,0,2,4,0
-Zach Edey|22,2027,2026-10-23,Zach Edey,MEM,GS,0,1,3,0,22,22,8,10,3,0,1,2,0,21,18,11,13,0,0,6,1,0
-Zach Edey|23,2027,2026-10-21,Zach Edey,MEM,UTAH,1,1,20,0,23,21,6,9,0,0,0,2,0,15,15,6,9,0,0,5,0,0
-Zach Edey|24,2026,2025-12-07,Zach Edey,MEM,POR,1,1,23,0,24,22,12,10,3,0,0,0,6,25,22,15,13,1,0,,,
-Zach Edey|25,2026,2025-12-05,Zach Edey,MEM,LAC,1,1,9,0,25,29,10,8,1,0,0,2,2,19,18,11,9,0,0,,,
-Zach Edey|26,2026,2025-12-02,Zach Edey,MEM,SA,0,1,7,0,26,30,19,15,1,0,1,1,2,35,34,20,16,1,0,,,
-Zach Edey|27,2026,2025-11-30,Zach Edey,MEM,SAC,0,1,8,0,27,29,32,17,0,0,0,5,5,49,49,32,17,1,0,,,
-Zach Edey|28,2026,2025-11-28,Zach Edey,MEM,LAC,0,1,5,0,28,32,5,19,2,0,0,3,1,26,24,7,21,0,0,,,
-Zach Edey|29,2026,2025-11-26,Zach Edey,MEM,NO,0,1,5,0,29,35,21,15,0,0,1,2,2,36,36,21,15,1,0,,,
-Zach Edey|30,2026,2025-11-24,Zach Edey,MEM,DEN,1,1,10,0,30,6,2,1,0,0,0,0,0,3,3,2,1,0,0,,,
-Zach Edey|31,2026,2025-11-22,Zach Edey,MEM,DAL,0,1,6,0,31,26,12,15,3,0,1,4,4,30,27,15,18,1,0,,,
-Zach Edey|32,2026,2025-11-20,Zach Edey,MEM,SAC,1,1,41,0,32,25,16,4,0,1,2,0,0,20,20,16,4,0,0,,,
-Zach Edey|33,2026,2025-11-18,Zach Edey,MEM,SA,0,1,10,0,33,25,8,11,2,0,0,2,3,21,19,10,13,0,0,,,
-Zach Edey|34,2026,2025-11-15,Zach Edey,MEM,CLE,0,1,8,0,34,25,13,7,0,0,2,2,1,20,20,13,7,0,0,,,
-Zach LaVine|1,2027,2026-12-18,Zach LaVine,SAC,NO,0,1,11,0,1,27,24,2,0,5,0,0,0,26,26,24,2,0,0,12,3,9
-Zach LaVine|2,2027,2026-12-16,Zach LaVine,SAC,OKC,0,1,11,0,2,29,14,3,2,4,2,0,0,19,17,16,5,0,0,10,0,7
-Zach LaVine|3,2027,2026-12-13,Zach LaVine,SAC,NO,1,1,12,0,3,32,20,8,3,3,1,1,2,31,28,23,11,0,0,12,7,8
-Zach LaVine|4,2027,2026-11-23,Zach LaVine,SAC,SA,1,1,16,0,4,30,18,6,2,2,0,1,1,26,24,20,8,0,0,17,0,6
-Zach LaVine|5,2027,2026-11-21,Zach LaVine,SAC,BOS,1,1,1,1,5,30,13,3,0,2,1,1,3,16,16,13,3,0,0,10,4,3
-Zach LaVine|6,2027,2026-11-20,Zach LaVine,SAC,LAL,0,1,2,0,6,39,19,7,4,2,2,1,1,30,26,23,11,0,0,17,4,5
-Zach LaVine|7,2027,2026-11-18,Zach LaVine,SAC,PHX,1,1,21,0,7,32,18,5,2,2,1,0,1,25,23,20,7,0,0,12,0,6
-Zach LaVine|8,2027,2026-11-13,Zach LaVine,SAC,POR,1,1,13,0,8,36,12,3,6,3,1,1,1,21,15,18,9,0,0,9,2,6
-Zach LaVine|9,2027,2026-11-10,Zach LaVine,SAC,ORL,1,1,7,0,9,33,31,3,2,6,2,0,5,36,34,33,5,0,0,16,5,9
-Zach LaVine|10,2027,2026-11-08,Zach LaVine,SAC,MIA,1,1,6,0,10,25,15,4,2,1,0,0,2,21,19,17,6,0,0,10,2,5
-Zach LaVine|11,2027,2026-11-06,Zach LaVine,SAC,SA,1,1,15,0,11,35,14,4,3,1,1,0,0,21,18,17,7,0,0,12,5,6
-Zach LaVine|12,2027,2026-11-04,Zach LaVine,SAC,LAL,1,1,13,0,12,35,21,4,1,3,1,2,6,26,25,22,5,0,0,14,7,7
-Zach LaVine|13,2027,2026-11-02,Zach LaVine,SAC,DAL,0,1,15,0,13,28,23,4,1,5,0,0,3,28,27,24,5,0,0,14,2,9
-Zach LaVine|14,2027,2026-10-31,Zach LaVine,SAC,MEM,0,1,31,0,14,21,11,0,1,0,0,0,2,12,11,12,1,0,0,9,3,3
-Zach LaVine|15,2027,2026-10-29,Zach LaVine,SAC,NO,0,1,12,0,15,39,21,3,5,3,3,1,3,29,24,26,8,0,0,17,6,10
-Zach LaVine|16,2027,2026-10-27,Zach LaVine,SAC,SA,0,1,27,0,16,31,22,3,3,3,0,0,2,28,25,25,6,0,0,10,7,4
-Zach LaVine|17,2027,2026-10-25,Zach LaVine,SAC,MEM,1,1,11,0,17,40,37,2,5,3,2,0,4,44,39,42,7,0,0,25,8,10
-Zach LaVine|18,2027,2026-10-23,Zach LaVine,SAC,POR,1,1,8,0,18,39,22,5,1,3,2,1,3,28,27,23,6,0,0,15,7,10
-Zach LaVine|19,2027,2026-10-21,Zach LaVine,SAC,LAC,0,1,25,0,19,34,28,4,4,3,0,0,4,36,32,32,8,0,0,19,8,8
-Zach LaVine|20,2026,2026-02-06,Zach LaVine,SAC,LAC,1,1,3,0,20,18,6,2,4,0,1,1,0,12,8,10,6,0,0,,,
-Zach LaVine|21,2026,2026-02-04,Zach LaVine,SAC,MEM,1,1,4,0,21,22,11,1,0,1,1,0,1,12,12,11,1,0,0,,,
-Zach LaVine|22,2026,2026-02-01,Zach LaVine,SAC,WSH,0,1,4,0,22,35,35,6,2,4,1,0,2,43,41,37,8,0,0,,,
-Zach LaVine|23,2026,2026-01-30,Zach LaVine,SAC,BOS,0,1,19,1,23,23,17,4,1,1,0,0,1,22,21,18,5,0,0,,,
-Zach LaVine|24,2026,2026-01-29,Zach LaVine,SAC,PHI,0,0,2,0,24,29,17,1,3,2,2,0,3,21,18,20,4,0,0,,,
-Zach LaVine|25,2026,2026-01-23,Zach LaVine,SAC,CLE,0,1,5,0,25,23,10,0,0,2,1,0,1,10,10,10,0,0,0,,,
-Zach LaVine|26,2026,2026-01-21,Zach LaVine,SAC,TOR,1,1,13,1,26,38,19,1,5,2,1,1,2,25,20,24,6,0,0,,,
-Zach LaVine|27,2026,2026-01-20,Zach LaVine,SAC,MIA,1,1,13,0,27,22,18,1,5,3,0,0,1,24,19,23,6,0,0,,,
-Zach LaVine|28,2026,2026-01-18,Zach LaVine,SAC,POR,1,1,7,0,28,29,18,0,1,3,1,0,1,19,18,19,1,0,0,,,
-Zach LaVine|29,2026,2026-01-16,Zach LaVine,SAC,WSH,1,1,13,0,29,32,16,2,3,3,1,2,0,21,18,19,5,0,0,,,
-Zach LaVine|30,2026,2026-01-14,Zach LaVine,SAC,NY,1,1,11,0,30,36,25,5,1,5,0,0,3,31,30,26,6,0,0,,,
-Zach LaVine|31,2026,2026-01-12,Zach LaVine,SAC,LAL,1,1,12,1,31,32,19,4,1,3,0,1,1,24,23,20,5,0,0,,,
-Zach LaVine|32,2026,2026-01-11,Zach LaVine,SAC,HOU,1,1,13,0,32,28,18,2,1,3,0,0,3,21,20,19,3,0,0,,,
-Zach LaVine|33,2026,2026-01-09,Zach LaVine,SAC,GS,0,1,34,0,33,30,15,3,3,1,0,0,2,21,18,18,6,0,0,,,
-Zach LaVine|34,2026,2026-01-06,Zach LaVine,SAC,DAL,1,1,2,0,34,37,20,4,3,2,2,1,2,27,24,23,7,0,0,,,
-Zach LaVine|35,2026,2026-01-04,Zach LaVine,SAC,MIL,1,0,17,0,35,36,20,3,4,2,0,0,0,27,23,24,7,0,0,,,
-Zach LaVine|36,2026,2025-12-14,Zach LaVine,SAC,MIN,0,1,14,0,36,16,10,1,1,1,0,0,2,12,11,11,2,0,0,,,
-Zach LaVine|37,2026,2025-12-08,Zach LaVine,SAC,IND,0,1,11,0,37,38,16,2,3,2,1,0,5,21,18,19,5,0,0,,,
-Zach LaVine|38,2026,2025-12-06,Zach LaVine,SAC,MIA,0,1,16,0,38,39,42,5,1,8,1,0,0,48,47,43,6,0,0,,,
-Zach LaVine|39,2026,2025-12-03,Zach LaVine,SAC,HOU,0,1,26,0,39,19,2,1,1,0,1,2,1,4,3,3,2,0,0,,,
-Zach LaVine|40,2026,2025-11-30,Zach LaVine,SAC,MEM,1,1,8,0,40,35,19,3,3,2,2,0,0,25,22,22,6,0,0,,,
-Zach LaVine|41,2026,2025-11-28,Zach LaVine,SAC,UTAH,0,1,9,0,41,39,34,2,6,4,0,0,2,42,36,40,8,0,0,,,
-Zach LaVine|42,2026,2025-11-26,Zach LaVine,SAC,PHX,1,1,12,0,42,32,13,2,2,1,1,0,6,17,15,15,4,0,0,,,
-Zach LaVine|43,2026,2025-11-24,Zach LaVine,SAC,MIN,1,1,5,0,43,32,7,3,1,1,1,0,1,11,10,8,4,0,0,,,
-Zach LaVine|44,2026,2025-11-22,Zach LaVine,SAC,DEN,0,1,5,0,44,36,15,2,3,1,2,0,2,20,17,18,5,0,0,,,
-Zach LaVine|45,2026,2025-11-20,Zach LaVine,SAC,MEM,0,1,41,1,45,26,26,2,2,4,1,0,3,30,28,28,4,0,0,,,
-Zach LaVine|46,2026,2025-11-19,Zach LaVine,SAC,OKC,0,1,14,0,46,30,8,4,2,0,0,0,5,14,12,10,6,0,0,,,
-Zach LaVine|47,2026,2025-11-16,Zach LaVine,SAC,SA,0,1,13,0,47,25,8,2,3,1,1,0,2,13,10,11,5,0,0,,,
-Zach LaVine|48,2026,2025-11-14,Zach LaVine,SAC,MIN,0,1,14,0,48,36,25,6,3,4,1,1,4,34,31,28,9,0,0,,,
-Zach LaVine|49,2026,2025-11-11,Zach LaVine,SAC,DEN,1,1,14,0,49,35,12,4,3,2,0,0,1,19,16,15,7,0,0,,,
-Zach LaVine|50,2026,2025-11-09,Zach LaVine,SAC,MIN,1,1,27,0,50,30,26,4,2,6,1,0,1,32,30,28,6,0,0,,,
-Zach LaVine|51,2026,2025-11-07,Zach LaVine,SAC,OKC,1,1,31,0,51,29,9,2,2,2,1,0,2,13,11,11,4,0,0,,,
-Zach LaVine|52,2026,2025-11-03,Zach LaVine,SAC,DEN,0,1,6,0,52,37,15,5,4,1,0,0,3,24,20,19,9,0,0,,,
-Zach LaVine|53,2026,2025-11-01,Zach LaVine,SAC,MIL,0,1,2,0,53,39,31,4,2,6,1,0,0,37,35,33,6,0,0,,,
-Zach LaVine|54,2026,2025-10-29,Zach LaVine,SAC,CHI,0,1,13,1,54,36,30,3,3,2,2,0,2,36,33,33,6,0,0,,,
-Zach LaVine|55,2026,2025-10-28,Zach LaVine,SAC,OKC,0,1,6,0,55,35,23,4,3,4,0,0,4,30,27,26,7,0,0,,,
-Zach LaVine|56,2026,2025-10-26,Zach LaVine,SAC,LAL,1,1,7,0,56,40,32,4,0,4,0,0,2,36,36,32,4,0,0,,,
-Zach LaVine|57,2026,2025-10-24,Zach LaVine,SAC,UTAH,1,1,1,0,57,37,31,2,1,4,0,1,1,34,33,32,3,0,0,,,
-Zach LaVine|58,2026,2025-10-22,Zach LaVine,SAC,PHX,0,1,4,0,58,35,30,2,1,2,0,0,2,33,32,31,3,0,0,,,
+Zach Edey|1,2027,2026-12-20,Zach Edey,MEM,PHX,1,1,9,0,1,25,6,8,3,0,0,4,1,17,14,9,11,0,0,6,0,0
+Zach Edey|2,2027,2026-12-18,Zach Edey,MEM,HOU,1,1,27,0,2,19,9,6,0,1,1,1,2,15,15,9,6,0,0,3,4,1
+Zach Edey|3,2027,2026-12-16,Zach Edey,MEM,MIA,1,1,7,0,3,26,6,6,0,0,0,1,0,12,12,6,6,0,0,5,2,0
+Zach Edey|4,2027,2026-12-14,Zach Edey,MEM,GS,1,1,6,0,4,26,10,6,2,0,1,0,0,18,16,12,8,0,0,6,2,0
+Zach Edey|5,2027,2026-12-12,Zach Edey,MEM,MIL,1,1,33,0,5,23,19,8,2,0,0,0,1,29,27,21,10,0,0,8,5,0
+Zach Edey|6,2027,2026-12-08,Zach Edey,MEM,SA,1,1,18,0,6,19,5,11,1,0,1,0,2,17,16,6,12,0,0,6,2,0
+Zach Edey|7,2027,2026-12-05,Zach Edey,MEM,POR,0,1,14,0,7,22,9,7,1,0,0,0,0,17,16,10,8,0,0,8,4,0
+Zach Edey|8,2027,2026-12-02,Zach Edey,MEM,DET,0,1,8,1,8,22,8,5,0,0,0,2,1,13,13,8,5,0,0,6,2,0
+Zach Edey|9,2027,2026-11-27,Zach Edey,MEM,MIN,0,1,5,0,9,12,5,6,0,0,0,0,1,11,11,5,6,0,0,3,1,0
+Zach Edey|10,2027,2026-11-25,Zach Edey,MEM,LAC,1,1,18,0,10,9,7,4,2,0,0,2,0,13,11,9,6,0,0,4,1,0
+Zach Edey|11,2027,2026-11-23,Zach Edey,MEM,CHA,0,1,6,0,11,23,8,11,1,0,0,1,2,20,19,9,12,0,0,3,2,0
+Zach Edey|12,2027,2026-11-21,Zach Edey,MEM,MIN,0,1,9,0,12,23,8,2,0,0,2,0,1,10,10,8,2,0,0,4,0,0
+Zach Edey|13,2027,2026-11-18,Zach Edey,MEM,CLE,0,1,3,0,13,21,11,2,1,0,2,0,1,14,13,12,3,0,0,7,1,0
+Zach Edey|14,2027,2026-11-16,Zach Edey,MEM,WSH,0,1,16,0,14,21,23,10,1,0,0,1,2,34,33,24,11,1,0,15,3,0
+Zach Edey|15,2027,2026-11-11,Zach Edey,MEM,DEN,1,1,5,0,15,20,2,5,0,0,0,1,1,7,7,2,5,0,0,4,0,0
+Zach Edey|16,2027,2026-11-09,Zach Edey,MEM,TOR,0,1,16,0,16,23,8,9,1,0,0,1,3,18,17,9,10,0,0,3,4,0
+Zach Edey|17,2027,2026-11-06,Zach Edey,MEM,OKC,1,1,31,0,17,20,14,6,1,0,0,0,2,21,20,15,7,0,0,7,8,0
+Zach Edey|18,2027,2026-11-04,Zach Edey,MEM,IND,1,1,4,0,18,25,11,13,1,0,0,2,2,25,24,12,14,1,0,6,5,0
+Zach Edey|19,2027,2026-11-02,Zach Edey,MEM,NO,1,1,1,0,19,19,6,9,1,0,0,2,1,16,15,7,10,0,0,6,2,0
+Zach Edey|20,2027,2026-10-31,Zach Edey,MEM,SAC,1,1,31,0,20,18,4,6,0,0,0,1,2,10,10,4,6,0,0,5,0,0
+Zach Edey|21,2027,2026-10-29,Zach Edey,MEM,POR,0,1,21,0,21,19,13,7,0,1,0,0,0,20,20,13,7,0,0,8,0,1
+Zach Edey|22,2027,2026-10-26,Zach Edey,MEM,UTAH,0,1,5,1,22,21,4,3,2,0,0,2,3,9,7,6,5,0,0,2,4,0
+Zach Edey|23,2027,2026-10-23,Zach Edey,MEM,GS,0,1,3,0,23,22,8,10,3,0,1,2,0,21,18,11,13,0,0,6,1,0
+Zach Edey|24,2027,2026-10-21,Zach Edey,MEM,UTAH,1,1,20,0,24,21,6,9,0,0,0,2,0,15,15,6,9,0,0,5,0,0
+Zach Edey|25,2026,2025-12-07,Zach Edey,MEM,POR,1,1,23,0,25,22,12,10,3,0,0,0,6,25,22,15,13,1,0,,,
+Zach Edey|26,2026,2025-12-05,Zach Edey,MEM,LAC,1,1,9,0,26,29,10,8,1,0,0,2,2,19,18,11,9,0,0,,,
+Zach Edey|27,2026,2025-12-02,Zach Edey,MEM,SA,0,1,7,0,27,30,19,15,1,0,1,1,2,35,34,20,16,1,0,,,
+Zach Edey|28,2026,2025-11-30,Zach Edey,MEM,SAC,0,1,8,0,28,29,32,17,0,0,0,5,5,49,49,32,17,1,0,,,
+Zach Edey|29,2026,2025-11-28,Zach Edey,MEM,LAC,0,1,5,0,29,32,5,19,2,0,0,3,1,26,24,7,21,0,0,,,
+Zach Edey|30,2026,2025-11-26,Zach Edey,MEM,NO,0,1,5,0,30,35,21,15,0,0,1,2,2,36,36,21,15,1,0,,,
+Zach Edey|31,2026,2025-11-24,Zach Edey,MEM,DEN,1,1,10,0,31,6,2,1,0,0,0,0,0,3,3,2,1,0,0,,,
+Zach Edey|32,2026,2025-11-22,Zach Edey,MEM,DAL,0,1,6,0,32,26,12,15,3,0,1,4,4,30,27,15,18,1,0,,,
+Zach Edey|33,2026,2025-11-20,Zach Edey,MEM,SAC,1,1,41,0,33,25,16,4,0,1,2,0,0,20,20,16,4,0,0,,,
+Zach Edey|34,2026,2025-11-18,Zach Edey,MEM,SA,0,1,10,0,34,25,8,11,2,0,0,2,3,21,19,10,13,0,0,,,
+Zach Edey|35,2026,2025-11-15,Zach Edey,MEM,CLE,0,1,8,0,35,25,13,7,0,0,2,2,1,20,20,13,7,0,0,,,
+Zach LaVine|1,2027,2026-12-20,Zach LaVine,SAC,MIA,0,1,12,0,1,34,19,4,3,3,2,2,2,26,23,22,7,0,0,16,3,7
+Zach LaVine|2,2027,2026-12-18,Zach LaVine,SAC,NO,0,1,11,0,2,27,24,2,0,5,0,0,0,26,26,24,2,0,0,12,3,9
+Zach LaVine|3,2027,2026-12-16,Zach LaVine,SAC,OKC,0,1,11,0,3,29,14,3,2,4,2,0,0,19,17,16,5,0,0,10,0,7
+Zach LaVine|4,2027,2026-12-13,Zach LaVine,SAC,NO,1,1,12,0,4,32,20,8,3,3,1,1,2,31,28,23,11,0,0,12,7,8
+Zach LaVine|5,2027,2026-11-23,Zach LaVine,SAC,SA,1,1,16,0,5,30,18,6,2,2,0,1,1,26,24,20,8,0,0,17,0,6
+Zach LaVine|6,2027,2026-11-21,Zach LaVine,SAC,BOS,1,1,1,1,6,30,13,3,0,2,1,1,3,16,16,13,3,0,0,10,4,3
+Zach LaVine|7,2027,2026-11-20,Zach LaVine,SAC,LAL,0,1,2,0,7,39,19,7,4,2,2,1,1,30,26,23,11,0,0,17,4,5
+Zach LaVine|8,2027,2026-11-18,Zach LaVine,SAC,PHX,1,1,21,0,8,32,18,5,2,2,1,0,1,25,23,20,7,0,0,12,0,6
+Zach LaVine|9,2027,2026-11-13,Zach LaVine,SAC,POR,1,1,13,0,9,36,12,3,6,3,1,1,1,21,15,18,9,0,0,9,2,6
+Zach LaVine|10,2027,2026-11-10,Zach LaVine,SAC,ORL,1,1,7,0,10,33,31,3,2,6,2,0,5,36,34,33,5,0,0,16,5,9
+Zach LaVine|11,2027,2026-11-08,Zach LaVine,SAC,MIA,1,1,6,0,11,25,15,4,2,1,0,0,2,21,19,17,6,0,0,10,2,5
+Zach LaVine|12,2027,2026-11-06,Zach LaVine,SAC,SA,1,1,15,0,12,35,14,4,3,1,1,0,0,21,18,17,7,0,0,12,5,6
+Zach LaVine|13,2027,2026-11-04,Zach LaVine,SAC,LAL,1,1,13,0,13,35,21,4,1,3,1,2,6,26,25,22,5,0,0,14,7,7
+Zach LaVine|14,2027,2026-11-02,Zach LaVine,SAC,DAL,0,1,15,0,14,28,23,4,1,5,0,0,3,28,27,24,5,0,0,14,2,9
+Zach LaVine|15,2027,2026-10-31,Zach LaVine,SAC,MEM,0,1,31,0,15,21,11,0,1,0,0,0,2,12,11,12,1,0,0,9,3,3
+Zach LaVine|16,2027,2026-10-29,Zach LaVine,SAC,NO,0,1,12,0,16,39,21,3,5,3,3,1,3,29,24,26,8,0,0,17,6,10
+Zach LaVine|17,2027,2026-10-27,Zach LaVine,SAC,SA,0,1,27,0,17,31,22,3,3,3,0,0,2,28,25,25,6,0,0,10,7,4
+Zach LaVine|18,2027,2026-10-25,Zach LaVine,SAC,MEM,1,1,11,0,18,40,37,2,5,3,2,0,4,44,39,42,7,0,0,25,8,10
+Zach LaVine|19,2027,2026-10-23,Zach LaVine,SAC,POR,1,1,8,0,19,39,22,5,1,3,2,1,3,28,27,23,6,0,0,15,7,10
+Zach LaVine|20,2027,2026-10-21,Zach LaVine,SAC,LAC,0,1,25,0,20,34,28,4,4,3,0,0,4,36,32,32,8,0,0,19,8,8
+Zach LaVine|21,2026,2026-02-06,Zach LaVine,SAC,LAC,1,1,3,0,21,18,6,2,4,0,1,1,0,12,8,10,6,0,0,,,
+Zach LaVine|22,2026,2026-02-04,Zach LaVine,SAC,MEM,1,1,4,0,22,22,11,1,0,1,1,0,1,12,12,11,1,0,0,,,
+Zach LaVine|23,2026,2026-02-01,Zach LaVine,SAC,WSH,0,1,4,0,23,35,35,6,2,4,1,0,2,43,41,37,8,0,0,,,
+Zach LaVine|24,2026,2026-01-30,Zach LaVine,SAC,BOS,0,1,19,1,24,23,17,4,1,1,0,0,1,22,21,18,5,0,0,,,
+Zach LaVine|25,2026,2026-01-29,Zach LaVine,SAC,PHI,0,0,2,0,25,29,17,1,3,2,2,0,3,21,18,20,4,0,0,,,
+Zach LaVine|26,2026,2026-01-23,Zach LaVine,SAC,CLE,0,1,5,0,26,23,10,0,0,2,1,0,1,10,10,10,0,0,0,,,
+Zach LaVine|27,2026,2026-01-21,Zach LaVine,SAC,TOR,1,1,13,1,27,38,19,1,5,2,1,1,2,25,20,24,6,0,0,,,
+Zach LaVine|28,2026,2026-01-20,Zach LaVine,SAC,MIA,1,1,13,0,28,22,18,1,5,3,0,0,1,24,19,23,6,0,0,,,
+Zach LaVine|29,2026,2026-01-18,Zach LaVine,SAC,POR,1,1,7,0,29,29,18,0,1,3,1,0,1,19,18,19,1,0,0,,,
+Zach LaVine|30,2026,2026-01-16,Zach LaVine,SAC,WSH,1,1,13,0,30,32,16,2,3,3,1,2,0,21,18,19,5,0,0,,,
+Zach LaVine|31,2026,2026-01-14,Zach LaVine,SAC,NY,1,1,11,0,31,36,25,5,1,5,0,0,3,31,30,26,6,0,0,,,
+Zach LaVine|32,2026,2026-01-12,Zach LaVine,SAC,LAL,1,1,12,1,32,32,19,4,1,3,0,1,1,24,23,20,5,0,0,,,
+Zach LaVine|33,2026,2026-01-11,Zach LaVine,SAC,HOU,1,1,13,0,33,28,18,2,1,3,0,0,3,21,20,19,3,0,0,,,
+Zach LaVine|34,2026,2026-01-09,Zach LaVine,SAC,GS,0,1,34,0,34,30,15,3,3,1,0,0,2,21,18,18,6,0,0,,,
+Zach LaVine|35,2026,2026-01-06,Zach LaVine,SAC,DAL,1,1,2,0,35,37,20,4,3,2,2,1,2,27,24,23,7,0,0,,,
+Zach LaVine|36,2026,2026-01-04,Zach LaVine,SAC,MIL,1,0,17,0,36,36,20,3,4,2,0,0,0,27,23,24,7,0,0,,,
+Zach LaVine|37,2026,2025-12-14,Zach LaVine,SAC,MIN,0,1,14,0,37,16,10,1,1,1,0,0,2,12,11,11,2,0,0,,,
+Zach LaVine|38,2026,2025-12-08,Zach LaVine,SAC,IND,0,1,11,0,38,38,16,2,3,2,1,0,5,21,18,19,5,0,0,,,
+Zach LaVine|39,2026,2025-12-06,Zach LaVine,SAC,MIA,0,1,16,0,39,39,42,5,1,8,1,0,0,48,47,43,6,0,0,,,
+Zach LaVine|40,2026,2025-12-03,Zach LaVine,SAC,HOU,0,1,26,0,40,19,2,1,1,0,1,2,1,4,3,3,2,0,0,,,
+Zach LaVine|41,2026,2025-11-30,Zach LaVine,SAC,MEM,1,1,8,0,41,35,19,3,3,2,2,0,0,25,22,22,6,0,0,,,
+Zach LaVine|42,2026,2025-11-28,Zach LaVine,SAC,UTAH,0,1,9,0,42,39,34,2,6,4,0,0,2,42,36,40,8,0,0,,,
+Zach LaVine|43,2026,2025-11-26,Zach LaVine,SAC,PHX,1,1,12,0,43,32,13,2,2,1,1,0,6,17,15,15,4,0,0,,,
+Zach LaVine|44,2026,2025-11-24,Zach LaVine,SAC,MIN,1,1,5,0,44,32,7,3,1,1,1,0,1,11,10,8,4,0,0,,,
+Zach LaVine|45,2026,2025-11-22,Zach LaVine,SAC,DEN,0,1,5,0,45,36,15,2,3,1,2,0,2,20,17,18,5,0,0,,,
+Zach LaVine|46,2026,2025-11-20,Zach LaVine,SAC,MEM,0,1,41,1,46,26,26,2,2,4,1,0,3,30,28,28,4,0,0,,,
+Zach LaVine|47,2026,2025-11-19,Zach LaVine,SAC,OKC,0,1,14,0,47,30,8,4,2,0,0,0,5,14,12,10,6,0,0,,,
+Zach LaVine|48,2026,2025-11-16,Zach LaVine,SAC,SA,0,1,13,0,48,25,8,2,3,1,1,0,2,13,10,11,5,0,0,,,
+Zach LaVine|49,2026,2025-11-14,Zach LaVine,SAC,MIN,0,1,14,0,49,36,25,6,3,4,1,1,4,34,31,28,9,0,0,,,
+Zach LaVine|50,2026,2025-11-11,Zach LaVine,SAC,DEN,1,1,14,0,50,35,12,4,3,2,0,0,1,19,16,15,7,0,0,,,
+Zach LaVine|51,2026,2025-11-09,Zach LaVine,SAC,MIN,1,1,27,0,51,30,26,4,2,6,1,0,1,32,30,28,6,0,0,,,
+Zach LaVine|52,2026,2025-11-07,Zach LaVine,SAC,OKC,1,1,31,0,52,29,9,2,2,2,1,0,2,13,11,11,4,0,0,,,
+Zach LaVine|53,2026,2025-11-03,Zach LaVine,SAC,DEN,0,1,6,0,53,37,15,5,4,1,0,0,3,24,20,19,9,0,0,,,
+Zach LaVine|54,2026,2025-11-01,Zach LaVine,SAC,MIL,0,1,2,0,54,39,31,4,2,6,1,0,0,37,35,33,6,0,0,,,
+Zach LaVine|55,2026,2025-10-29,Zach LaVine,SAC,CHI,0,1,13,1,55,36,30,3,3,2,2,0,2,36,33,33,6,0,0,,,
+Zach LaVine|56,2026,2025-10-28,Zach LaVine,SAC,OKC,0,1,6,0,56,35,23,4,3,4,0,0,4,30,27,26,7,0,0,,,
+Zach LaVine|57,2026,2025-10-26,Zach LaVine,SAC,LAL,1,1,7,0,57,40,32,4,0,4,0,0,2,36,36,32,4,0,0,,,
+Zach LaVine|58,2026,2025-10-24,Zach LaVine,SAC,UTAH,1,1,1,0,58,37,31,2,1,4,0,1,1,34,33,32,3,0,0,,,
+Zach LaVine|59,2026,2025-10-22,Zach LaVine,SAC,PHX,0,1,4,0,59,35,30,2,1,2,0,0,2,33,32,31,3,0,0,,,
 Zack Austin|1,2027,2026-12-12,Zack Austin,CLE,GS,1,0,10,0,1,5,2,0,0,0,1,1,0,2,2,2,0,0,0,3,2,3
 Zack Austin|2,2027,2026-12-10,Zack Austin,CLE,MIA,0,0,50,0,2,9,6,0,0,1,0,0,0,6,6,6,0,0,0,2,3,1
 Zack Austin|3,2027,2026-12-06,Zack Austin,CLE,ORL,1,0,13,0,3,4,0,0,1,0,0,0,0,1,0,1,1,0,0,0,0,0
@@ -2000,115 +2306,117 @@ Ziaire Williams|78,2026,2025-11-02,Ziaire Williams,BKN,PHI,1,0,24,0,78,20,13,5,0
 Ziaire Williams|79,2026,2025-10-26,Ziaire Williams,BKN,SA,0,0,11,0,79,13,5,1,0,1,1,0,0,6,6,5,1,0,0,,,
 Ziaire Williams|80,2026,2025-10-24,Ziaire Williams,BKN,CLE,1,0,7,0,80,27,25,2,0,6,2,0,0,27,27,25,2,0,0,,,
 Ziaire Williams|81,2026,2025-10-22,Ziaire Williams,BKN,CHA,0,0,19,0,81,15,1,3,1,0,1,0,0,5,4,2,4,0,0,,,
-Zion Williamson|1,2027,2026-12-18,Zion Williamson,NO,SAC,1,1,11,0,1,36,20,6,3,0,0,0,2,29,26,23,9,0,0,15,12,1
-Zion Williamson|2,2027,2026-12-16,Zion Williamson,NO,NY,1,1,1,0,2,36,28,5,2,0,0,1,4,35,33,30,7,0,0,16,12,2
-Zion Williamson|3,2027,2026-12-14,Zion Williamson,NO,LAL,0,1,8,1,3,34,24,5,3,2,0,2,1,32,29,27,8,0,0,14,10,3
-Zion Williamson|4,2027,2026-12-13,Zion Williamson,NO,SAC,0,1,12,0,4,35,23,3,3,0,0,3,4,29,26,26,6,0,0,19,2,0
-Zion Williamson|5,2027,2026-12-10,Zion Williamson,NO,BKN,0,1,5,0,5,39,31,5,6,1,4,1,4,42,36,37,11,0,0,18,11,3
-Zion Williamson|6,2027,2026-12-07,Zion Williamson,NO,GS,1,1,1,0,6,32,29,9,3,2,1,1,3,41,38,32,12,0,0,17,10,4
-Zion Williamson|7,2027,2026-12-02,Zion Williamson,NO,LAL,1,1,6,0,7,35,18,5,5,0,1,5,1,28,23,23,10,0,0,12,6,1
-Zion Williamson|8,2027,2026-11-30,Zion Williamson,NO,SAC,0,1,8,1,8,38,34,12,5,2,1,0,2,51,46,39,17,1,0,19,8,2
-Zion Williamson|9,2027,2026-11-27,Zion Williamson,NO,LAC,0,1,1,0,9,31,25,7,5,0,1,1,3,37,32,30,12,0,0,15,5,2
-Zion Williamson|10,2027,2026-11-23,Zion Williamson,NO,PHX,1,1,4,0,10,40,25,4,0,0,1,0,6,29,29,25,4,0,0,18,5,0
-Zion Williamson|11,2027,2026-11-20,Zion Williamson,NO,OKC,0,1,6,0,11,37,22,6,7,0,2,0,1,35,28,29,13,0,0,19,6,0
-Zion Williamson|12,2027,2026-11-18,Zion Williamson,NO,DET,1,1,13,0,12,32,24,7,1,0,0,0,3,32,31,25,8,0,0,14,9,0
-Zion Williamson|13,2027,2026-11-16,Zion Williamson,NO,GS,1,1,21,0,13,25,16,6,2,0,2,0,0,24,22,18,8,0,0,13,5,0
-Zion Williamson|14,2027,2026-11-14,Zion Williamson,NO,DEN,1,1,8,1,14,31,24,6,2,2,0,2,2,32,30,26,8,0,0,16,8,4
-Zion Williamson|15,2027,2026-11-13,Zion Williamson,NO,MEM,1,1,31,0,15,33,22,5,4,0,3,1,2,31,27,26,9,0,0,15,8,1
-Zion Williamson|16,2027,2026-11-11,Zion Williamson,NO,BKN,1,1,34,0,16,30,29,4,2,1,0,1,2,35,33,31,6,0,0,14,14,1
-Zion Williamson|17,2027,2026-11-08,Zion Williamson,NO,LAC,0,1,16,0,17,31,25,4,2,0,0,0,2,31,29,27,6,0,0,9,9,0
-Zion Williamson|18,2027,2026-11-06,Zion Williamson,NO,MIN,1,1,6,0,18,36,13,8,4,0,2,0,0,25,21,17,12,0,0,10,4,0
-Zion Williamson|19,2027,2026-11-04,Zion Williamson,NO,UTAH,1,1,7,0,19,38,23,4,2,0,1,2,2,29,27,25,6,0,0,14,13,0
-Zion Williamson|20,2027,2026-11-02,Zion Williamson,NO,MEM,0,1,1,0,20,35,25,11,4,0,0,0,0,40,36,29,15,1,0,15,9,0
-Zion Williamson|21,2027,2026-10-31,Zion Williamson,NO,ATL,1,1,22,0,21,30,15,6,4,0,3,0,3,25,21,19,10,0,0,8,8,0
-Zion Williamson|22,2027,2026-10-29,Zion Williamson,NO,SAC,1,1,12,1,22,31,22,6,2,0,5,1,3,30,28,24,8,0,0,12,4,0
-Zion Williamson|23,2027,2026-10-28,Zion Williamson,NO,DEN,1,1,13,0,23,32,25,5,2,1,3,0,1,32,30,27,7,0,0,14,6,1
-Zion Williamson|24,2027,2026-10-24,Zion Williamson,NO,DEN,0,1,6,1,24,33,17,1,2,0,2,2,3,20,18,19,3,0,0,11,5,1
-Zion Williamson|25,2027,2026-10-23,Zion Williamson,NO,UTAH,0,1,1,0,25,33,23,5,2,0,3,0,2,30,28,25,7,0,0,12,8,1
-Zion Williamson|26,2027,2026-10-21,Zion Williamson,NO,IND,1,1,3,0,26,32,22,3,3,2,3,0,3,28,25,25,6,0,0,16,6,4
-Zion Williamson|27,2026,2026-04-05,Zion Williamson,NO,ORL,1,1,4,0,27,28,17,7,2,0,0,1,1,26,24,19,9,0,0,,,
-Zion Williamson|28,2026,2026-04-03,Zion Williamson,NO,SAC,0,1,4,1,28,29,13,6,3,0,1,0,4,22,19,16,9,0,0,,,
-Zion Williamson|29,2026,2026-04-02,Zion Williamson,NO,POR,0,1,12,0,29,29,15,1,3,0,0,1,2,19,16,18,4,0,0,,,
-Zion Williamson|30,2026,2026-03-29,Zion Williamson,NO,HOU,1,1,32,0,30,25,18,4,3,0,0,0,1,25,22,21,7,0,0,,,
-Zion Williamson|31,2026,2026-03-27,Zion Williamson,NO,TOR,0,1,13,1,31,31,22,7,4,0,0,0,2,33,29,26,11,0,0,,,
-Zion Williamson|32,2026,2026-03-26,Zion Williamson,NO,DET,0,1,21,0,32,31,21,6,2,0,2,1,2,29,27,23,8,0,0,,,
-Zion Williamson|33,2026,2026-03-24,Zion Williamson,NO,NY,0,1,5,0,33,34,22,4,2,0,1,1,1,28,26,24,6,0,0,,,
-Zion Williamson|34,2026,2026-03-21,Zion Williamson,NO,CLE,1,1,5,0,34,32,25,6,4,0,1,0,1,35,31,29,10,0,0,,,
-Zion Williamson|35,2026,2026-03-19,Zion Williamson,NO,LAC,1,1,6,1,35,33,15,5,2,0,3,0,2,22,20,17,7,0,0,,,
-Zion Williamson|36,2026,2026-03-18,Zion Williamson,NO,LAC,1,1,15,0,36,28,14,4,3,0,0,1,2,21,18,17,7,0,0,,,
-Zion Williamson|37,2026,2026-03-16,Zion Williamson,NO,DAL,1,1,18,0,37,29,27,4,1,0,1,0,1,32,31,28,5,0,0,,,
-Zion Williamson|38,2026,2026-03-13,Zion Williamson,NO,HOU,0,1,2,0,38,34,21,5,1,0,0,2,2,27,26,22,6,0,0,,,
-Zion Williamson|39,2026,2026-03-11,Zion Williamson,NO,TOR,1,1,11,0,39,32,19,6,4,0,1,0,2,29,25,23,10,0,0,,,
-Zion Williamson|40,2026,2026-03-08,Zion Williamson,NO,WSH,1,1,20,0,40,23,20,2,1,0,0,0,0,23,22,21,3,0,0,,,
-Zion Williamson|41,2026,2026-03-06,Zion Williamson,NO,PHX,0,1,2,1,41,34,19,10,3,0,0,0,3,32,29,22,13,1,0,,,
-Zion Williamson|42,2026,2026-03-05,Zion Williamson,NO,SAC,0,1,10,0,42,29,23,9,5,0,1,0,3,37,32,28,14,0,0,,,
-Zion Williamson|43,2026,2026-03-03,Zion Williamson,NO,LAL,0,1,9,0,43,33,24,4,0,0,1,0,2,28,28,24,4,0,0,,,
-Zion Williamson|44,2026,2026-02-28,Zion Williamson,NO,UTAH,0,1,10,0,44,11,4,1,2,0,0,0,0,7,5,6,3,0,0,,,
-Zion Williamson|45,2026,2026-02-26,Zion Williamson,NO,UTAH,0,1,11,0,45,33,20,4,4,0,4,1,1,28,24,24,8,0,0,,,
-Zion Williamson|46,2026,2026-02-24,Zion Williamson,NO,GS,1,1,4,0,46,33,26,6,0,1,2,1,1,32,32,26,6,0,0,,,
-Zion Williamson|47,2026,2026-02-21,Zion Williamson,NO,PHI,1,1,15,1,47,33,21,6,8,0,3,1,1,35,27,29,14,0,0,,,
-Zion Williamson|48,2026,2026-02-20,Zion Williamson,NO,MIL,1,1,21,0,48,30,32,2,2,0,0,0,0,36,34,34,4,0,0,,,
-Zion Williamson|49,2026,2026-02-11,Zion Williamson,NO,MIA,1,1,12,0,49,33,25,4,3,0,0,0,4,32,29,28,7,0,0,,,
-Zion Williamson|50,2026,2026-02-09,Zion Williamson,NO,SAC,1,1,26,0,50,27,18,5,6,0,1,0,2,29,23,24,11,0,0,,,
-Zion Williamson|51,2026,2026-02-06,Zion Williamson,NO,MIN,0,1,4,0,51,32,29,4,1,0,0,0,3,34,33,30,5,0,0,,,
-Zion Williamson|52,2026,2026-02-04,Zion Williamson,NO,MIL,0,1,4,0,52,38,20,5,8,0,2,0,2,33,25,28,13,0,0,,,
-Zion Williamson|53,2026,2026-02-02,Zion Williamson,NO,CHA,0,1,7,0,53,31,14,11,4,0,0,0,1,29,25,18,15,1,0,,,
-Zion Williamson|54,2026,2026-01-31,Zion Williamson,NO,PHI,0,1,10,1,54,30,11,5,2,0,0,2,2,18,16,13,7,0,0,,,
-Zion Williamson|55,2026,2026-01-30,Zion Williamson,NO,MEM,1,1,8,0,55,33,21,7,4,0,0,2,2,32,28,25,11,0,0,,,
-Zion Williamson|56,2026,2026-01-27,Zion Williamson,NO,OKC,0,1,9,0,56,34,21,11,2,0,0,1,3,34,32,23,13,1,0,,,
-Zion Williamson|57,2026,2026-01-25,Zion Williamson,NO,SA,0,1,9,0,57,33,24,10,4,0,0,1,1,38,34,28,14,1,0,,,
-Zion Williamson|58,2026,2026-01-23,Zion Williamson,NO,MEM,0,1,6,0,58,33,24,11,4,0,2,1,1,39,35,28,15,1,0,,,
-Zion Williamson|59,2026,2026-01-21,Zion Williamson,NO,DET,1,1,8,0,59,15,4,4,0,0,0,0,1,8,8,4,4,0,0,,,
-Zion Williamson|60,2026,2026-01-18,Zion Williamson,NO,HOU,0,1,9,0,60,30,20,6,4,0,1,1,2,30,26,24,10,0,0,,,
-Zion Williamson|61,2026,2026-01-16,Zion Williamson,NO,IND,0,1,8,0,61,33,27,6,7,0,1,0,3,40,33,34,13,0,0,,,
-Zion Williamson|62,2026,2026-01-14,Zion Williamson,NO,BKN,1,1,3,1,62,30,25,6,2,0,1,2,4,33,31,27,8,0,0,,,
-Zion Williamson|63,2026,2026-01-13,Zion Williamson,NO,DEN,1,1,6,0,63,31,12,7,4,0,1,0,2,23,19,16,11,0,0,,,
-Zion Williamson|64,2026,2026-01-11,Zion Williamson,NO,ORL,0,1,10,0,64,32,22,3,3,0,2,1,1,28,25,25,6,0,0,,,
-Zion Williamson|65,2026,2026-01-09,Zion Williamson,NO,WSH,0,1,21,0,65,29,31,4,3,0,2,0,1,38,35,34,7,0,0,,,
-Zion Williamson|66,2026,2026-01-07,Zion Williamson,NO,ATL,0,1,17,1,66,31,22,8,6,0,1,0,3,36,30,28,14,0,0,,,
-Zion Williamson|67,2026,2026-01-06,Zion Williamson,NO,LAL,1,1,8,0,67,33,15,4,5,0,1,1,3,24,19,20,9,0,0,,,
-Zion Williamson|68,2026,2026-01-04,Zion Williamson,NO,MIA,0,1,19,0,68,26,12,5,2,0,0,0,2,19,17,14,7,0,0,,,
-Zion Williamson|69,2026,2026-01-02,Zion Williamson,NO,POR,1,1,13,0,69,31,35,8,2,0,2,2,0,45,43,37,10,0,0,,,
-Zion Williamson|70,2026,2025-12-31,Zion Williamson,NO,CHI,0,1,16,0,70,29,31,7,3,0,0,0,1,41,38,34,10,0,0,,,
-Zion Williamson|71,2026,2025-12-29,Zion Williamson,NO,NY,1,1,5,0,71,29,32,5,2,0,2,2,2,39,37,34,7,0,0,,,
-Zion Williamson|72,2026,2025-12-27,Zion Williamson,NO,PHX,1,0,9,1,72,29,22,4,0,0,2,1,4,26,26,22,4,0,0,,,
-Zion Williamson|73,2026,2025-12-26,Zion Williamson,NO,PHX,1,0,7,0,73,28,20,8,6,0,0,1,2,34,28,26,14,0,0,,,
-Zion Williamson|74,2026,2025-12-23,Zion Williamson,NO,CLE,0,0,23,1,74,21,26,5,1,0,1,0,3,32,31,27,6,0,0,,,
-Zion Williamson|75,2026,2025-12-22,Zion Williamson,NO,DAL,1,0,6,0,75,25,24,9,3,0,0,0,1,36,33,27,12,0,0,,,
-Zion Williamson|76,2026,2025-12-20,Zion Williamson,NO,IND,1,0,19,0,76,23,29,7,1,0,1,0,2,37,36,30,8,0,0,,,
-Zion Williamson|77,2026,2025-12-18,Zion Williamson,NO,HOU,1,0,5,0,77,21,9,3,5,0,0,1,2,17,12,14,8,0,0,,,
-Zion Williamson|78,2026,2025-12-14,Zion Williamson,NO,CHI,0,0,10,0,78,27,18,6,3,0,0,0,1,27,24,21,9,0,0,,,
-Zion Williamson|79,2026,2025-11-29,Zion Williamson,NO,GS,0,1,8,0,79,31,25,7,4,0,0,0,3,36,32,29,11,0,0,,,
-Zion Williamson|80,2026,2025-11-26,Zion Williamson,NO,MEM,1,1,5,0,80,32,17,5,4,0,0,2,5,26,22,21,9,0,0,,,
-Zion Williamson|81,2026,2025-11-24,Zion Williamson,NO,CHI,1,1,13,0,81,30,29,1,2,0,2,1,2,32,30,31,3,0,0,,,
-Zion Williamson|82,2026,2025-11-21,Zion Williamson,NO,DAL,0,1,3,0,82,30,22,3,2,0,3,0,1,27,25,24,5,0,0,,,
-Zion Williamson|83,2026,2025-11-19,Zion Williamson,NO,DEN,1,1,7,0,83,29,14,6,5,0,1,1,3,25,20,19,11,0,0,,,
-Zion Williamson|84,2026,2025-11-02,Zion Williamson,NO,OKC,0,1,31,0,84,28,20,9,6,0,1,0,4,35,29,26,15,0,0,,,
-Zion Williamson|85,2026,2025-10-31,Zion Williamson,NO,LAC,0,1,2,0,85,33,29,6,3,0,0,0,3,38,35,32,9,0,0,,,
-Zion Williamson|86,2026,2025-10-29,Zion Williamson,NO,DEN,0,1,34,0,86,26,11,0,2,0,1,1,3,13,11,13,2,0,0,,,
-Zion Williamson|87,2026,2025-10-24,Zion Williamson,NO,SA,1,1,4,0,87,37,27,10,7,0,3,0,4,44,37,34,17,1,0,,,
-Zion Williamson|88,2026,2025-10-22,Zion Williamson,NO,MEM,0,1,6,0,88,33,27,9,5,0,5,0,3,41,36,32,14,0,0,,,
-Zuby Ejiofor|1,2027,2026-12-19,Zuby Ejiofor,ATL,ORL,1,0,8,0,1,18,8,3,1,1,0,0,0,12,11,9,4,0,0,8,2,4
-Zuby Ejiofor|2,2027,2026-12-17,Zuby Ejiofor,ATL,DEN,0,0,7,0,2,20,9,8,1,2,0,3,0,18,17,10,9,0,0,6,4,3
-Zuby Ejiofor|3,2027,2026-12-14,Zuby Ejiofor,ATL,PHX,0,0,18,0,3,19,7,4,0,0,0,0,2,11,11,7,4,0,0,5,3,2
-Zuby Ejiofor|4,2027,2026-12-12,Zuby Ejiofor,ATL,POR,0,0,7,0,4,27,13,8,0,2,0,0,2,21,21,13,8,0,0,8,2,5
-Zuby Ejiofor|5,2027,2026-12-08,Zuby Ejiofor,ATL,BOS,1,0,14,0,5,11,1,1,0,0,0,0,0,2,2,1,1,0,0,2,2,1
-Zuby Ejiofor|6,2027,2026-12-04,Zuby Ejiofor,ATL,PHI,1,0,9,0,6,20,2,4,3,0,0,0,0,9,6,5,7,0,0,4,1,1
-Zuby Ejiofor|7,2027,2026-12-02,Zuby Ejiofor,ATL,IND,1,0,8,1,7,17,7,5,4,0,1,0,1,16,12,11,9,0,0,3,4,0
-Zuby Ejiofor|8,2027,2026-12-01,Zuby Ejiofor,ATL,MIA,0,0,5,0,8,14,6,5,1,0,2,0,1,12,11,7,6,0,0,4,2,1
-Zuby Ejiofor|9,2027,2026-11-29,Zuby Ejiofor,ATL,NY,0,0,24,0,9,21,10,5,1,1,1,1,0,16,15,11,6,0,0,5,3,2
-Zuby Ejiofor|10,2027,2026-11-27,Zuby Ejiofor,ATL,BOS,0,0,1,0,10,15,3,1,2,1,0,0,1,6,4,5,3,0,0,3,0,3
-Zuby Ejiofor|11,2027,2026-11-22,Zuby Ejiofor,ATL,DET,1,0,10,0,11,19,4,4,1,0,0,0,0,9,8,5,5,0,0,9,0,4
-Zuby Ejiofor|12,2027,2026-11-20,Zuby Ejiofor,ATL,CHA,1,0,14,0,12,14,5,2,2,0,0,1,0,9,7,7,4,0,0,2,2,0
-Zuby Ejiofor|13,2027,2026-11-18,Zuby Ejiofor,ATL,OKC,0,0,5,0,13,12,3,3,0,1,0,0,1,6,6,3,3,0,0,3,0,2
-Zuby Ejiofor|14,2027,2026-11-15,Zuby Ejiofor,ATL,MIL,0,0,7,0,14,12,4,3,0,1,1,0,0,7,7,4,3,0,0,3,2,1
-Zuby Ejiofor|15,2027,2026-11-09,Zuby Ejiofor,ATL,LAL,1,0,10,0,15,4,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-Zuby Ejiofor|16,2027,2026-11-07,Zuby Ejiofor,ATL,BKN,1,0,3,1,16,18,7,6,0,1,0,1,1,13,13,7,6,0,0,5,0,2
-Zuby Ejiofor|17,2027,2026-11-06,Zuby Ejiofor,ATL,WSH,1,0,7,0,17,15,10,5,5,0,1,0,1,20,15,15,10,0,0,6,0,1
-Zuby Ejiofor|18,2027,2026-11-04,Zuby Ejiofor,ATL,WSH,0,0,15,0,18,17,11,3,2,1,2,0,1,16,14,13,5,0,0,6,4,2
-Zuby Ejiofor|19,2027,2026-11-02,Zuby Ejiofor,ATL,IND,0,0,4,0,19,15,3,5,2,1,0,0,1,10,8,5,7,0,0,4,0,2
-Zuby Ejiofor|20,2027,2026-10-26,Zuby Ejiofor,ATL,HOU,0,0,10,0,20,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-Zuby Ejiofor|21,2027,2026-10-23,Zuby Ejiofor,ATL,CHA,0,0,47,0,21,8,3,2,0,1,0,0,1,5,5,3,2,0,0,3,0,2
+Zion Williamson|1,2027,2026-12-20,Zion Williamson,NO,SA,1,1,13,0,1,40,17,4,3,1,1,2,2,24,21,20,7,0,0,16,4,1
+Zion Williamson|2,2027,2026-12-18,Zion Williamson,NO,SAC,1,1,11,0,2,36,20,6,3,0,0,0,2,29,26,23,9,0,0,15,12,1
+Zion Williamson|3,2027,2026-12-16,Zion Williamson,NO,NY,1,1,1,0,3,36,28,5,2,0,0,1,4,35,33,30,7,0,0,16,12,2
+Zion Williamson|4,2027,2026-12-14,Zion Williamson,NO,LAL,0,1,8,1,4,34,24,5,3,2,0,2,1,32,29,27,8,0,0,14,10,3
+Zion Williamson|5,2027,2026-12-13,Zion Williamson,NO,SAC,0,1,12,0,5,35,23,3,3,0,0,3,4,29,26,26,6,0,0,19,2,0
+Zion Williamson|6,2027,2026-12-10,Zion Williamson,NO,BKN,0,1,5,0,6,39,31,5,6,1,4,1,4,42,36,37,11,0,0,18,11,3
+Zion Williamson|7,2027,2026-12-07,Zion Williamson,NO,GS,1,1,1,0,7,32,29,9,3,2,1,1,3,41,38,32,12,0,0,17,10,4
+Zion Williamson|8,2027,2026-12-02,Zion Williamson,NO,LAL,1,1,6,0,8,35,18,5,5,0,1,5,1,28,23,23,10,0,0,12,6,1
+Zion Williamson|9,2027,2026-11-30,Zion Williamson,NO,SAC,0,1,8,1,9,38,34,12,5,2,1,0,2,51,46,39,17,1,0,19,8,2
+Zion Williamson|10,2027,2026-11-27,Zion Williamson,NO,LAC,0,1,1,0,10,31,25,7,5,0,1,1,3,37,32,30,12,0,0,15,5,2
+Zion Williamson|11,2027,2026-11-23,Zion Williamson,NO,PHX,1,1,4,0,11,40,25,4,0,0,1,0,6,29,29,25,4,0,0,18,5,0
+Zion Williamson|12,2027,2026-11-20,Zion Williamson,NO,OKC,0,1,6,0,12,37,22,6,7,0,2,0,1,35,28,29,13,0,0,19,6,0
+Zion Williamson|13,2027,2026-11-18,Zion Williamson,NO,DET,1,1,13,0,13,32,24,7,1,0,0,0,3,32,31,25,8,0,0,14,9,0
+Zion Williamson|14,2027,2026-11-16,Zion Williamson,NO,GS,1,1,21,0,14,25,16,6,2,0,2,0,0,24,22,18,8,0,0,13,5,0
+Zion Williamson|15,2027,2026-11-14,Zion Williamson,NO,DEN,1,1,8,1,15,31,24,6,2,2,0,2,2,32,30,26,8,0,0,16,8,4
+Zion Williamson|16,2027,2026-11-13,Zion Williamson,NO,MEM,1,1,31,0,16,33,22,5,4,0,3,1,2,31,27,26,9,0,0,15,8,1
+Zion Williamson|17,2027,2026-11-11,Zion Williamson,NO,BKN,1,1,34,0,17,30,29,4,2,1,0,1,2,35,33,31,6,0,0,14,14,1
+Zion Williamson|18,2027,2026-11-08,Zion Williamson,NO,LAC,0,1,16,0,18,31,25,4,2,0,0,0,2,31,29,27,6,0,0,9,9,0
+Zion Williamson|19,2027,2026-11-06,Zion Williamson,NO,MIN,1,1,6,0,19,36,13,8,4,0,2,0,0,25,21,17,12,0,0,10,4,0
+Zion Williamson|20,2027,2026-11-04,Zion Williamson,NO,UTAH,1,1,7,0,20,38,23,4,2,0,1,2,2,29,27,25,6,0,0,14,13,0
+Zion Williamson|21,2027,2026-11-02,Zion Williamson,NO,MEM,0,1,1,0,21,35,25,11,4,0,0,0,0,40,36,29,15,1,0,15,9,0
+Zion Williamson|22,2027,2026-10-31,Zion Williamson,NO,ATL,1,1,22,0,22,30,15,6,4,0,3,0,3,25,21,19,10,0,0,8,8,0
+Zion Williamson|23,2027,2026-10-29,Zion Williamson,NO,SAC,1,1,12,1,23,31,22,6,2,0,5,1,3,30,28,24,8,0,0,12,4,0
+Zion Williamson|24,2027,2026-10-28,Zion Williamson,NO,DEN,1,1,13,0,24,32,25,5,2,1,3,0,1,32,30,27,7,0,0,14,6,1
+Zion Williamson|25,2027,2026-10-24,Zion Williamson,NO,DEN,0,1,6,1,25,33,17,1,2,0,2,2,3,20,18,19,3,0,0,11,5,1
+Zion Williamson|26,2027,2026-10-23,Zion Williamson,NO,UTAH,0,1,1,0,26,33,23,5,2,0,3,0,2,30,28,25,7,0,0,12,8,1
+Zion Williamson|27,2027,2026-10-21,Zion Williamson,NO,IND,1,1,3,0,27,32,22,3,3,2,3,0,3,28,25,25,6,0,0,16,6,4
+Zion Williamson|28,2026,2026-04-05,Zion Williamson,NO,ORL,1,1,4,0,28,28,17,7,2,0,0,1,1,26,24,19,9,0,0,,,
+Zion Williamson|29,2026,2026-04-03,Zion Williamson,NO,SAC,0,1,4,1,29,29,13,6,3,0,1,0,4,22,19,16,9,0,0,,,
+Zion Williamson|30,2026,2026-04-02,Zion Williamson,NO,POR,0,1,12,0,30,29,15,1,3,0,0,1,2,19,16,18,4,0,0,,,
+Zion Williamson|31,2026,2026-03-29,Zion Williamson,NO,HOU,1,1,32,0,31,25,18,4,3,0,0,0,1,25,22,21,7,0,0,,,
+Zion Williamson|32,2026,2026-03-27,Zion Williamson,NO,TOR,0,1,13,1,32,31,22,7,4,0,0,0,2,33,29,26,11,0,0,,,
+Zion Williamson|33,2026,2026-03-26,Zion Williamson,NO,DET,0,1,21,0,33,31,21,6,2,0,2,1,2,29,27,23,8,0,0,,,
+Zion Williamson|34,2026,2026-03-24,Zion Williamson,NO,NY,0,1,5,0,34,34,22,4,2,0,1,1,1,28,26,24,6,0,0,,,
+Zion Williamson|35,2026,2026-03-21,Zion Williamson,NO,CLE,1,1,5,0,35,32,25,6,4,0,1,0,1,35,31,29,10,0,0,,,
+Zion Williamson|36,2026,2026-03-19,Zion Williamson,NO,LAC,1,1,6,1,36,33,15,5,2,0,3,0,2,22,20,17,7,0,0,,,
+Zion Williamson|37,2026,2026-03-18,Zion Williamson,NO,LAC,1,1,15,0,37,28,14,4,3,0,0,1,2,21,18,17,7,0,0,,,
+Zion Williamson|38,2026,2026-03-16,Zion Williamson,NO,DAL,1,1,18,0,38,29,27,4,1,0,1,0,1,32,31,28,5,0,0,,,
+Zion Williamson|39,2026,2026-03-13,Zion Williamson,NO,HOU,0,1,2,0,39,34,21,5,1,0,0,2,2,27,26,22,6,0,0,,,
+Zion Williamson|40,2026,2026-03-11,Zion Williamson,NO,TOR,1,1,11,0,40,32,19,6,4,0,1,0,2,29,25,23,10,0,0,,,
+Zion Williamson|41,2026,2026-03-08,Zion Williamson,NO,WSH,1,1,20,0,41,23,20,2,1,0,0,0,0,23,22,21,3,0,0,,,
+Zion Williamson|42,2026,2026-03-06,Zion Williamson,NO,PHX,0,1,2,1,42,34,19,10,3,0,0,0,3,32,29,22,13,1,0,,,
+Zion Williamson|43,2026,2026-03-05,Zion Williamson,NO,SAC,0,1,10,0,43,29,23,9,5,0,1,0,3,37,32,28,14,0,0,,,
+Zion Williamson|44,2026,2026-03-03,Zion Williamson,NO,LAL,0,1,9,0,44,33,24,4,0,0,1,0,2,28,28,24,4,0,0,,,
+Zion Williamson|45,2026,2026-02-28,Zion Williamson,NO,UTAH,0,1,10,0,45,11,4,1,2,0,0,0,0,7,5,6,3,0,0,,,
+Zion Williamson|46,2026,2026-02-26,Zion Williamson,NO,UTAH,0,1,11,0,46,33,20,4,4,0,4,1,1,28,24,24,8,0,0,,,
+Zion Williamson|47,2026,2026-02-24,Zion Williamson,NO,GS,1,1,4,0,47,33,26,6,0,1,2,1,1,32,32,26,6,0,0,,,
+Zion Williamson|48,2026,2026-02-21,Zion Williamson,NO,PHI,1,1,15,1,48,33,21,6,8,0,3,1,1,35,27,29,14,0,0,,,
+Zion Williamson|49,2026,2026-02-20,Zion Williamson,NO,MIL,1,1,21,0,49,30,32,2,2,0,0,0,0,36,34,34,4,0,0,,,
+Zion Williamson|50,2026,2026-02-11,Zion Williamson,NO,MIA,1,1,12,0,50,33,25,4,3,0,0,0,4,32,29,28,7,0,0,,,
+Zion Williamson|51,2026,2026-02-09,Zion Williamson,NO,SAC,1,1,26,0,51,27,18,5,6,0,1,0,2,29,23,24,11,0,0,,,
+Zion Williamson|52,2026,2026-02-06,Zion Williamson,NO,MIN,0,1,4,0,52,32,29,4,1,0,0,0,3,34,33,30,5,0,0,,,
+Zion Williamson|53,2026,2026-02-04,Zion Williamson,NO,MIL,0,1,4,0,53,38,20,5,8,0,2,0,2,33,25,28,13,0,0,,,
+Zion Williamson|54,2026,2026-02-02,Zion Williamson,NO,CHA,0,1,7,0,54,31,14,11,4,0,0,0,1,29,25,18,15,1,0,,,
+Zion Williamson|55,2026,2026-01-31,Zion Williamson,NO,PHI,0,1,10,1,55,30,11,5,2,0,0,2,2,18,16,13,7,0,0,,,
+Zion Williamson|56,2026,2026-01-30,Zion Williamson,NO,MEM,1,1,8,0,56,33,21,7,4,0,0,2,2,32,28,25,11,0,0,,,
+Zion Williamson|57,2026,2026-01-27,Zion Williamson,NO,OKC,0,1,9,0,57,34,21,11,2,0,0,1,3,34,32,23,13,1,0,,,
+Zion Williamson|58,2026,2026-01-25,Zion Williamson,NO,SA,0,1,9,0,58,33,24,10,4,0,0,1,1,38,34,28,14,1,0,,,
+Zion Williamson|59,2026,2026-01-23,Zion Williamson,NO,MEM,0,1,6,0,59,33,24,11,4,0,2,1,1,39,35,28,15,1,0,,,
+Zion Williamson|60,2026,2026-01-21,Zion Williamson,NO,DET,1,1,8,0,60,15,4,4,0,0,0,0,1,8,8,4,4,0,0,,,
+Zion Williamson|61,2026,2026-01-18,Zion Williamson,NO,HOU,0,1,9,0,61,30,20,6,4,0,1,1,2,30,26,24,10,0,0,,,
+Zion Williamson|62,2026,2026-01-16,Zion Williamson,NO,IND,0,1,8,0,62,33,27,6,7,0,1,0,3,40,33,34,13,0,0,,,
+Zion Williamson|63,2026,2026-01-14,Zion Williamson,NO,BKN,1,1,3,1,63,30,25,6,2,0,1,2,4,33,31,27,8,0,0,,,
+Zion Williamson|64,2026,2026-01-13,Zion Williamson,NO,DEN,1,1,6,0,64,31,12,7,4,0,1,0,2,23,19,16,11,0,0,,,
+Zion Williamson|65,2026,2026-01-11,Zion Williamson,NO,ORL,0,1,10,0,65,32,22,3,3,0,2,1,1,28,25,25,6,0,0,,,
+Zion Williamson|66,2026,2026-01-09,Zion Williamson,NO,WSH,0,1,21,0,66,29,31,4,3,0,2,0,1,38,35,34,7,0,0,,,
+Zion Williamson|67,2026,2026-01-07,Zion Williamson,NO,ATL,0,1,17,1,67,31,22,8,6,0,1,0,3,36,30,28,14,0,0,,,
+Zion Williamson|68,2026,2026-01-06,Zion Williamson,NO,LAL,1,1,8,0,68,33,15,4,5,0,1,1,3,24,19,20,9,0,0,,,
+Zion Williamson|69,2026,2026-01-04,Zion Williamson,NO,MIA,0,1,19,0,69,26,12,5,2,0,0,0,2,19,17,14,7,0,0,,,
+Zion Williamson|70,2026,2026-01-02,Zion Williamson,NO,POR,1,1,13,0,70,31,35,8,2,0,2,2,0,45,43,37,10,0,0,,,
+Zion Williamson|71,2026,2025-12-31,Zion Williamson,NO,CHI,0,1,16,0,71,29,31,7,3,0,0,0,1,41,38,34,10,0,0,,,
+Zion Williamson|72,2026,2025-12-29,Zion Williamson,NO,NY,1,1,5,0,72,29,32,5,2,0,2,2,2,39,37,34,7,0,0,,,
+Zion Williamson|73,2026,2025-12-27,Zion Williamson,NO,PHX,1,0,9,1,73,29,22,4,0,0,2,1,4,26,26,22,4,0,0,,,
+Zion Williamson|74,2026,2025-12-26,Zion Williamson,NO,PHX,1,0,7,0,74,28,20,8,6,0,0,1,2,34,28,26,14,0,0,,,
+Zion Williamson|75,2026,2025-12-23,Zion Williamson,NO,CLE,0,0,23,1,75,21,26,5,1,0,1,0,3,32,31,27,6,0,0,,,
+Zion Williamson|76,2026,2025-12-22,Zion Williamson,NO,DAL,1,0,6,0,76,25,24,9,3,0,0,0,1,36,33,27,12,0,0,,,
+Zion Williamson|77,2026,2025-12-20,Zion Williamson,NO,IND,1,0,19,0,77,23,29,7,1,0,1,0,2,37,36,30,8,0,0,,,
+Zion Williamson|78,2026,2025-12-18,Zion Williamson,NO,HOU,1,0,5,0,78,21,9,3,5,0,0,1,2,17,12,14,8,0,0,,,
+Zion Williamson|79,2026,2025-12-14,Zion Williamson,NO,CHI,0,0,10,0,79,27,18,6,3,0,0,0,1,27,24,21,9,0,0,,,
+Zion Williamson|80,2026,2025-11-29,Zion Williamson,NO,GS,0,1,8,0,80,31,25,7,4,0,0,0,3,36,32,29,11,0,0,,,
+Zion Williamson|81,2026,2025-11-26,Zion Williamson,NO,MEM,1,1,5,0,81,32,17,5,4,0,0,2,5,26,22,21,9,0,0,,,
+Zion Williamson|82,2026,2025-11-24,Zion Williamson,NO,CHI,1,1,13,0,82,30,29,1,2,0,2,1,2,32,30,31,3,0,0,,,
+Zion Williamson|83,2026,2025-11-21,Zion Williamson,NO,DAL,0,1,3,0,83,30,22,3,2,0,3,0,1,27,25,24,5,0,0,,,
+Zion Williamson|84,2026,2025-11-19,Zion Williamson,NO,DEN,1,1,7,0,84,29,14,6,5,0,1,1,3,25,20,19,11,0,0,,,
+Zion Williamson|85,2026,2025-11-02,Zion Williamson,NO,OKC,0,1,31,0,85,28,20,9,6,0,1,0,4,35,29,26,15,0,0,,,
+Zion Williamson|86,2026,2025-10-31,Zion Williamson,NO,LAC,0,1,2,0,86,33,29,6,3,0,0,0,3,38,35,32,9,0,0,,,
+Zion Williamson|87,2026,2025-10-29,Zion Williamson,NO,DEN,0,1,34,0,87,26,11,0,2,0,1,1,3,13,11,13,2,0,0,,,
+Zion Williamson|88,2026,2025-10-24,Zion Williamson,NO,SA,1,1,4,0,88,37,27,10,7,0,3,0,4,44,37,34,17,1,0,,,
+Zion Williamson|89,2026,2025-10-22,Zion Williamson,NO,MEM,0,1,6,0,89,33,27,9,5,0,5,0,3,41,36,32,14,0,0,,,
+Zuby Ejiofor|1,2027,2026-12-20,Zuby Ejiofor,ATL,OKC,1,0,10,1,1,18,12,1,0,2,0,1,0,13,13,12,1,0,0,7,2,4
+Zuby Ejiofor|2,2027,2026-12-19,Zuby Ejiofor,ATL,ORL,1,0,8,0,2,18,8,3,1,1,0,0,0,12,11,9,4,0,0,8,2,4
+Zuby Ejiofor|3,2027,2026-12-17,Zuby Ejiofor,ATL,DEN,0,0,7,0,3,20,9,8,1,2,0,3,0,18,17,10,9,0,0,6,4,3
+Zuby Ejiofor|4,2027,2026-12-14,Zuby Ejiofor,ATL,PHX,0,0,18,0,4,19,7,4,0,0,0,0,2,11,11,7,4,0,0,5,3,2
+Zuby Ejiofor|5,2027,2026-12-12,Zuby Ejiofor,ATL,POR,0,0,7,0,5,27,13,8,0,2,0,0,2,21,21,13,8,0,0,8,2,5
+Zuby Ejiofor|6,2027,2026-12-08,Zuby Ejiofor,ATL,BOS,1,0,14,0,6,11,1,1,0,0,0,0,0,2,2,1,1,0,0,2,2,1
+Zuby Ejiofor|7,2027,2026-12-04,Zuby Ejiofor,ATL,PHI,1,0,9,0,7,20,2,4,3,0,0,0,0,9,6,5,7,0,0,4,1,1
+Zuby Ejiofor|8,2027,2026-12-02,Zuby Ejiofor,ATL,IND,1,0,8,1,8,17,7,5,4,0,1,0,1,16,12,11,9,0,0,3,4,0
+Zuby Ejiofor|9,2027,2026-12-01,Zuby Ejiofor,ATL,MIA,0,0,5,0,9,14,6,5,1,0,2,0,1,12,11,7,6,0,0,4,2,1
+Zuby Ejiofor|10,2027,2026-11-29,Zuby Ejiofor,ATL,NY,0,0,24,0,10,21,10,5,1,1,1,1,0,16,15,11,6,0,0,5,3,2
+Zuby Ejiofor|11,2027,2026-11-27,Zuby Ejiofor,ATL,BOS,0,0,1,0,11,15,3,1,2,1,0,0,1,6,4,5,3,0,0,3,0,3
+Zuby Ejiofor|12,2027,2026-11-22,Zuby Ejiofor,ATL,DET,1,0,10,0,12,19,4,4,1,0,0,0,0,9,8,5,5,0,0,9,0,4
+Zuby Ejiofor|13,2027,2026-11-20,Zuby Ejiofor,ATL,CHA,1,0,14,0,13,14,5,2,2,0,0,1,0,9,7,7,4,0,0,2,2,0
+Zuby Ejiofor|14,2027,2026-11-18,Zuby Ejiofor,ATL,OKC,0,0,5,0,14,12,3,3,0,1,0,0,1,6,6,3,3,0,0,3,0,2
+Zuby Ejiofor|15,2027,2026-11-15,Zuby Ejiofor,ATL,MIL,0,0,7,0,15,12,4,3,0,1,1,0,0,7,7,4,3,0,0,3,2,1
+Zuby Ejiofor|16,2027,2026-11-09,Zuby Ejiofor,ATL,LAL,1,0,10,0,16,4,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Zuby Ejiofor|17,2027,2026-11-07,Zuby Ejiofor,ATL,BKN,1,0,3,1,17,18,7,6,0,1,0,1,1,13,13,7,6,0,0,5,0,2
+Zuby Ejiofor|18,2027,2026-11-06,Zuby Ejiofor,ATL,WSH,1,0,7,0,18,15,10,5,5,0,1,0,1,20,15,15,10,0,0,6,0,1
+Zuby Ejiofor|19,2027,2026-11-04,Zuby Ejiofor,ATL,WSH,0,0,15,0,19,17,11,3,2,1,2,0,1,16,14,13,5,0,0,6,4,2
+Zuby Ejiofor|20,2027,2026-11-02,Zuby Ejiofor,ATL,IND,0,0,4,0,20,15,3,5,2,1,0,0,1,10,8,5,7,0,0,4,0,2
+Zuby Ejiofor|21,2027,2026-10-26,Zuby Ejiofor,ATL,HOU,0,0,10,0,21,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Zuby Ejiofor|22,2027,2026-10-23,Zuby Ejiofor,ATL,CHA,0,0,47,0,22,8,3,2,0,1,0,0,1,5,5,3,2,0,0,3,0,2
 Zyon Pullin|1,2027,2026-12-18,Zyon Pullin,MIN,LAL,1,0,15,0,1,3,0,0,1,0,0,0,0,1,0,1,1,0,0,0,0,0
 Zyon Pullin|2,2027,2026-12-16,Zyon Pullin,MIN,LAL,1,0,3,0,2,18,2,2,2,0,1,1,0,6,4,4,4,0,0,3,0,0
 Zyon Pullin|3,2027,2026-12-14,Zyon Pullin,MIN,UTAH,0,0,4,0,3,15,4,1,3,0,1,0,0,8,5,7,4,0,0,2,2,0

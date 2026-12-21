@@ -12,7 +12,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,11,2026-11-22,ARI,KC,Josh Johnson,34.0,100.0,,Y
 2026,12,2026-11-29,ARI,WAS,Josh Johnson,16.0,57.0,Y,Y
 2026,13,2026-12-06,ARI,PHI,Kedon Slovis,27.0,96.0,,Y
-2026,15,2026-12-20,ARI,NYJ,Kedon Slovis,,,,"listed, check news"
+2026,15,2026-12-20,ARI,NYJ,Carson Beck,22.0,52.0,Y,Y
 2026,1,2026-09-13,ATL,PIT,Cooper Rush,26.0,100.0,,Y
 2026,2,2026-09-20,ATL,CAR,Cooper Rush,18.0,51.0,Y,Y
 2026,3,2026-09-24,ATL,GB,Michael Penix Jr.,25.0,100.0,,Y
@@ -124,7 +124,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,11,2026-11-22,DAL,TEN,Dak Prescott,33.0,100.0,,Y
 2026,12,2026-11-26,DAL,PHI,Dak Prescott,31.0,100.0,,Y
 2026,13,2026-12-07,DAL,SEA,Dak Prescott,26.0,90.0,,Y
-2026,15,2026-12-20,DAL,LA,Dak Prescott,,,,"listed, check news"
+2026,15,2026-12-20,DAL,LA,Dak Prescott,28.0,100.0,,Y
 2026,1,2026-09-14,DEN,KC,Bo Nix,32.0,100.0,,Y
 2026,2,2026-09-20,DEN,JAX,Bo Nix,31.0,100.0,,Y
 2026,3,2026-09-27,DEN,LA,Bo Nix,35.0,100.0,,Y
@@ -138,7 +138,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-27,DEN,PIT,Bo Nix,43.0,100.0,,Y
 2026,13,2026-12-06,DEN,MIA,Bo Nix,28.0,93.0,,Y
 2026,14,2026-12-13,DEN,NYJ,Bo Nix,40.0,100.0,,Y
-2026,15,2026-12-20,DEN,LV,Bo Nix,,,,"listed, check news"
+2026,15,2026-12-20,DEN,LV,Bo Nix,42.0,100.0,,Y
 2026,1,2026-09-13,DET,NO,Jared Goff,40.0,100.0,,Y
 2026,2,2026-09-17,DET,BUF,Jared Goff,42.0,100.0,,Y
 2026,3,2026-09-27,DET,NYJ,Jared Goff,34.0,100.0,,Y
@@ -152,7 +152,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-26,DET,CHI,Jared Goff,37.0,100.0,,Y
 2026,13,2026-12-06,DET,ATL,Jared Goff,30.0,100.0,,Y
 2026,14,2026-12-13,DET,TEN,Jared Goff,34.0,97.0,,Y
-2026,15,2026-12-20,DET,MIN,Jared Goff,,,,"listed, check news"
+2026,15,2026-12-20,DET,MIN,Jared Goff,27.0,100.0,,Y
 2026,1,2026-09-13,GB,MIN,Jordan Love,46.0,100.0,,Y
 2026,2,2026-09-20,GB,NYJ,Jordan Love,32.0,100.0,,Y
 2026,3,2026-09-24,GB,ATL,Jordan Love,54.0,100.0,,Y
@@ -236,7 +236,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-25,LA,GB,Matthew Stafford,24.0,100.0,,Y
 2026,13,2026-12-03,LA,KC,Matthew Stafford,25.0,100.0,,Y
 2026,14,2026-12-13,LA,SF,Matthew Stafford,38.0,100.0,,Y
-2026,15,2026-12-20,LA,DAL,Matthew Stafford,,,,"listed, check news"
+2026,15,2026-12-20,LA,DAL,Matthew Stafford,28.0,100.0,,Y
 2026,1,2026-09-13,LAC,ARI,Justin Herbert,30.0,100.0,,Y
 2026,2,2026-09-20,LAC,LV,Justin Herbert,30.0,100.0,,Y
 2026,3,2026-09-27,LAC,BUF,Justin Herbert,36.0,100.0,,Y
@@ -264,7 +264,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,11,2026-11-22,LV,DEN,Fernando Mendoza,42.0,100.0,,Y
 2026,12,2026-11-29,LV,CLE,Fernando Mendoza,21.0,100.0,,Y
 2026,14,2026-12-13,LV,LAC,Fernando Mendoza,38.0,72.0,Y,Y
-2026,15,2026-12-20,LV,DEN,Fernando Mendoza,,,,"listed, check news"
+2026,15,2026-12-20,LV,DEN,Fernando Mendoza,29.0,100.0,,Y
 2026,1,2026-09-13,MIA,LV,Malik Willis,32.0,100.0,,Y
 2026,2,2026-09-20,MIA,SF,Malik Willis,27.0,100.0,,Y
 2026,3,2026-09-27,MIA,KC,Malik Willis,36.0,100.0,,Y
@@ -292,7 +292,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,MIN,ATL,Kirk Cousins,30.0,100.0,,Y
 2026,13,2026-12-06,MIN,CAR,Kirk Cousins,43.0,100.0,,Y
 2026,14,2026-12-10,MIN,NE,Kirk Cousins,40.0,100.0,,Y
-2026,15,2026-12-20,MIN,DET,Carson Wentz,,,,"listed, check news"
+2026,15,2026-12-20,MIN,DET,Kirk Cousins,50.0,100.0,,Y
 2026,1,2026-09-09,NE,SEA,Drake Maye,36.0,100.0,,Y
 2026,2,2026-09-20,NE,PIT,Drake Maye,25.0,100.0,,Y
 2026,3,2026-09-27,NE,JAX,Drake Maye,28.0,82.0,,Y
@@ -348,7 +348,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,11,2026-11-22,NYJ,LAC,Geno Smith,22.0,100.0,,Y
 2026,12,2026-11-29,NYJ,MIA,Geno Smith,24.0,100.0,,Y
 2026,14,2026-12-13,NYJ,DEN,Geno Smith,39.0,100.0,,Y
-2026,15,2026-12-20,NYJ,ARI,Geno Smith,,,,"listed, check news"
+2026,15,2026-12-20,NYJ,ARI,Geno Smith,25.0,93.0,,Y
 2026,1,2026-09-13,PHI,WAS,Jalen Hurts,28.0,100.0,,Y
 2026,2,2026-09-20,PHI,TEN,Jalen Hurts,40.0,100.0,,Y
 2026,3,2026-09-28,PHI,CHI,Jalen Hurts,27.0,96.0,,Y

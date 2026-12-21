@@ -17,14 +17,14 @@ Jalen Brunson,G,NY,CLE,Out,PA,20+,70,1.0,32.4
 LaMelo Ball,G,MIN,PHX,,RA,5+,70,1.0,11.2
 Tyrese Maxey,G,PHI,CHA,,PR,15+,66,1.0,29.0
 Tyrese Maxey,G,PHI,CHA,,PA,15+,66,1.0,31.1
-Darius Garland,G,LAC,DEN,,PR,10+,65,1.0,22.0
+Darius Garland,G,LAC,DEN,Out,PR,10+,65,1.0,22.0
 Joel Embiid,C,PHI,CHA,Out,REB,3+,64,1.0,8.1
 OG Anunoby,F,NY,CLE,,PRA,10+,63,1.0,25.1
 Tyler Herro,G,MIL,SA,Out,PTS,5+,60,1.0,20.7
 Tyler Herro,G,MIL,SA,Out,PR,10+,60,1.0,25.2
-Darius Garland,G,LAC,DEN,,PRA,15+,56,1.0,28.8
+Darius Garland,G,LAC,DEN,Out,PRA,15+,56,1.0,28.8
 Devin Vassell,G,SA,MIL,Out,PRA,10+,53,1.0,20.0
-Darius Garland,G,LAC,DEN,,THREES,1+,52,1.0,2.7
+Darius Garland,G,LAC,DEN,Out,THREES,1+,52,1.0,2.7
 Deni Avdija,F,POR,BKN,,REB,3+,50,1.0,6.9
 Deni Avdija,F,POR,BKN,,RA,5+,50,1.0,13.4
 Devin Booker,G,PHX,MIN,,AST,2+,47,1.0,5.4
@@ -51,13 +51,13 @@ Davion Mitchell,G,MIA,CHI,,PTS,5+,35,1.0,15.3
 Davion Mitchell,G,MIA,CHI,,PRA,15+,35,1.0,26.2
 Davion Mitchell,G,MIA,CHI,,PR,10+,35,1.0,17.9
 Davion Mitchell,G,MIA,CHI,,PA,10+,35,1.0,23.6
-Day'Ron Sharpe,C,BKN,POR,Questionable,RA,5+,35,1.0,11.5
+Day'Ron Sharpe,C,BKN,POR,Out,RA,5+,35,1.0,11.5
 Devin Vassell,G,SA,MIL,Out,REB,2+,35,1.0,4.3
 Ty Jerome,G,MEM,NO,Out,PTS,10+,34,1.0,20.9
 Ty Jerome,G,MEM,NO,Out,PRA,15+,34,1.0,29.3
 Ty Jerome,G,MEM,NO,Out,PR,10+,34,1.0,24.1
-Day'Ron Sharpe,C,BKN,POR,Questionable,PR,10+,33,1.0,17.2
-Darius Garland,G,LAC,DEN,,PA,15+,32,1.0,26.2
+Day'Ron Sharpe,C,BKN,POR,Out,PR,10+,33,1.0,17.2
+Darius Garland,G,LAC,DEN,Out,PA,15+,32,1.0,26.2
 Cedric Coward,F,MEM,NO,,RA,5+,31,1.0,11.1
 Franz Wagner,F,ORL,SAC,Out,RA,5+,31,1.0,12.9
 Nikola Jokic,C,DEN,LAC,,RA,10+,31,1.0,19.6
@@ -82,7 +82,7 @@ Christian Braun,G,DEN,LAC,,PRA,10+,27,1.0,19.4
 Darius Acuff Jr.,G,SAC,ORL,,PTS,10+,27,1.0,24.7
 Darius Acuff Jr.,G,SAC,ORL,,PR,10+,27,1.0,28.4
 Darius Acuff Jr.,G,SAC,ORL,,PA,15+,27,1.0,32.0
-Johnny Furphy,G,IND,LAL,,REB,2+,27,1.0,5.1
+Johnny Furphy,G,IND,LAL,Questionable,REB,2+,27,1.0,5.1
 Miles Bridges,F,PHX,MIN,,RA,5+,27,1.0,9.8
 Rudy Gobert,C,MIN,PHX,,RA,5+,27,1.0,12.1
 Wendell Carter Jr.,C,ORL,SAC,,PR,10+,27,1.0,20.6
@@ -213,7 +213,7 @@ Michael Porter Jr.,F,NO,MEM,Questionable,PTS,10+,14,0.95,19.4
 Michael Porter Jr.,F,NO,MEM,Questionable,PRA,15+,14,0.95,28.5
 Michael Porter Jr.,F,NO,MEM,Questionable,PR,15+,14,0.95,26.1
 Michael Porter Jr.,F,NO,MEM,Questionable,PA,10+,14,0.95,21.8
-T.J. McConnell,G,IND,LAL,,AST,2+,14,0.95,4.6
+T.J. McConnell,G,IND,LAL,Questionable,AST,2+,14,0.95,4.6
 Ty Jerome,G,MEM,NO,Out,PA,15+,14,0.95,25.0
 Zach Edey,C,MEM,NO,,PTS,5+,14,0.9,9.6
 Zach Edey,C,MEM,NO,,PRA,10+,14,0.95,17.1
@@ -249,7 +249,7 @@ Tyler Herro,G,MIL,SA,Out,PA,10+,13,0.95,26.5
 Wendell Carter Jr.,C,ORL,SAC,,RA,5+,13,0.95,10.5
 Zion Williamson,F,NO,MEM,,PA,20+,13,0.9,28.2
 Aaron Nesmith,G,IND,LAL,,PR,10+,12,0.9,18.3
-Darius Garland,G,LAC,DEN,,RA,5+,12,0.95,9.7
+Darius Garland,G,LAC,DEN,Out,RA,5+,12,0.95,9.7
 Franz Wagner,F,ORL,SAC,Out,AST,6+,12,0.9,7.5
 Julius Randle,F,BKN,POR,,REB,5+,12,0.75,7.1
 Kel'el Ware,C,MIL,SA,,REB,6+,12,0.75,9.8
@@ -264,7 +264,7 @@ Tre Jones,G,CHI,MIA,,PTS,10+,12,0.85,14.7
 Tyler Herro,G,MIL,SA,Out,THREES,2+,12,0.8,3.5
 Tyler Herro,G,MIL,SA,Out,PRA,15+,12,0.9,31.8
 Walker Kessler,C,LAL,IND,,BLK,1+,12,0.85,2.4
-Aaron Gordon,F,DEN,LAC,Out,REB,2+,11,0.9,5.2
+Aaron Gordon,F,DEN,LAC,,REB,2+,11,0.9,5.2
 Brandon Ingram,F,LAC,DEN,,PTS,5+,11,0.95,17.2
 Brandon Ingram,F,LAC,DEN,,REB,3+,11,0.9,5.0
 Brandon Ingram,F,LAC,DEN,,PRA,10+,11,0.95,26.5
@@ -288,8 +288,8 @@ Walker Kessler,C,LAL,IND,,REB,8+,11,0.95,11.7
 Walker Kessler,C,LAL,IND,,RA,10+,11,0.9,14.1
 Zach Edey,C,MEM,NO,,RA,5+,11,0.9,8.2
 Darius Acuff Jr.,G,SAC,ORL,,PRA,20+,10,0.95,36.3
-Darius Garland,G,LAC,DEN,,AST,6+,10,0.85,7.9
-Day'Ron Sharpe,C,BKN,POR,Questionable,PRA,15+,10,0.9,22.3
+Darius Garland,G,LAC,DEN,Out,AST,6+,10,0.85,7.9
+Day'Ron Sharpe,C,BKN,POR,Out,PRA,15+,10,0.9,22.3
 Desmond Bane,G,ORL,SAC,,REB,2+,10,0.9,3.3
 Dominick Barlow,F,PHI,CHA,Questionable,REB,2+,10,0.75,4.9
 Isaiah Stewart,C,MEM,NO,Questionable,REB,4+,10,0.75,5.8
@@ -388,7 +388,7 @@ Mikal Bridges,G,NY,CLE,,THREES,1+,8,0.8,2.9
 Quentin Grimes,G,LAL,IND,,PRA,10+,8,0.85,22.1
 Quentin Grimes,G,LAL,IND,,PA,10+,8,0.85,19.2
 Ryan Conwell,G,MIA,CHI,,THREES,1+,8,0.95,3.0
-T.J. McConnell,G,IND,LAL,,STL,1+,8,0.8,1.4
+T.J. McConnell,G,IND,LAL,Questionable,STL,1+,8,0.8,1.4
 Trey Murphy III,F,BKN,POR,Out,AST,2+,8,0.85,2.5
 Tyrese Haliburton,G,IND,LAL,Out,PTS,10+,8,1.0,19.9
 Tyrese Haliburton,G,IND,LAL,Out,REB,2+,8,1.0,3.4

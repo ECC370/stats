@@ -1,17 +1,17 @@
 Date,Time ET,Away,Home,Stadium,Roof,Temp F,Wind mph,Gusts mph,Rain chance %,Rain inches,Snow inches,Impact
-2026-12-24,20:15,HOU,PHI,Lincoln Financial Field,outdoors,47.0,15.0,26.0,98.0,0.5,0.0,"windy, hurts passing and kicking, rain"
-2026-12-25,13:00,GB,CHI,Soldier Field,outdoors,33.0,15.0,32.0,0.0,0.0,0.0,"windy, hurts passing and kicking"
-2026-12-25,16:30,BUF,DEN,Empower Field at Mile High,outdoors,43.0,6.0,6.0,0.0,0.0,0.0,minimal
-2026-12-25,20:15,LA,SEA,Lumen Field,outdoors,40.0,4.0,7.0,14.0,0.0,0.0,minimal
+2026-12-24,20:15,HOU,PHI,Lincoln Financial Field,outdoors,47.0,15.0,32.0,98.0,0.5,0.0,"windy, hurts passing and kicking, rain"
+2026-12-25,13:00,GB,CHI,Soldier Field,outdoors,33.0,15.0,35.0,0.0,0.0,0.0,"windy, hurts passing and kicking"
+2026-12-25,16:30,BUF,DEN,Empower Field at Mile High,outdoors,43.0,6.0,9.0,0.0,0.0,0.0,minimal
+2026-12-25,20:15,LA,SEA,Lumen Field,outdoors,40.0,4.0,3.0,14.0,0.0,0.0,minimal
 2026-12-26,16:30,CIN,IND,Lucas Oil Stadium,retractable,,,,,,,"Indoors or roof, no weather"
 2026-12-26,20:00,WAS,MIN,U.S. Bank Stadium,dome,,,,,,,"Indoors or roof, no weather"
 2026-12-27,13:00,TB,ATL,Mercedes-Benz Stadium,retractable,,,,,,,"Indoors or roof, no weather"
-2026-12-27,13:00,CLE,BAL,M&T Bank Stadium,outdoors,48.0,8.0,6.0,25.0,0.0,0.0,minimal
-2026-12-27,13:00,LAC,MIA,Hard Rock Stadium,outdoors,78.0,7.0,12.0,17.0,0.04,0.0,minimal
+2026-12-27,13:00,CLE,BAL,M&T Bank Stadium,outdoors,48.0,8.0,15.0,25.0,0.0,0.0,minimal
+2026-12-27,13:00,LAC,MIA,Hard Rock Stadium,outdoors,78.0,7.0,8.0,17.0,0.04,0.0,minimal
 2026-12-27,13:00,ARI,NO,Caesars Superdome,dome,,,,,,,"Indoors or roof, no weather"
-2026-12-27,13:00,NE,NYJ,MetLife Stadium,outdoors,49.0,4.0,8.0,12.0,0.0,0.0,minimal
-2026-12-27,13:00,CAR,PIT,Acrisure Stadium,outdoors,40.0,6.0,7.0,20.0,0.24,0.0,minimal
+2026-12-27,13:00,NE,NYJ,MetLife Stadium,outdoors,49.0,4.0,5.0,12.0,0.0,0.0,minimal
+2026-12-27,13:00,CAR,PIT,Acrisure Stadium,outdoors,40.0,6.0,14.0,20.0,0.24,0.0,minimal
 2026-12-27,16:05,TEN,LV,Allegiant Stadium,dome,,,,,,,"Indoors or roof, no weather"
-2026-12-27,16:25,SF,KC,GEHA Field at Arrowhead Stadium,outdoors,36.0,7.0,14.0,0.0,0.0,0.0,minimal
+2026-12-27,16:25,SF,KC,GEHA Field at Arrowhead Stadium,outdoors,36.0,7.0,9.0,0.0,0.0,0.0,minimal
 2026-12-27,20:20,JAX,DAL,AT&T Stadium,retractable,,,,,,,"Indoors or roof, no weather"
 2026-12-28,20:15,NYG,DET,Ford Field,dome,,,,,,,"Indoors or roof, no weather"

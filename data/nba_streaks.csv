@@ -182,9 +182,9 @@ Allen Graves,F,TOR,MEM,,REB,2+,22,1.0,4.6
 Andrew Nembhard,G,IND,PHX,,RA,5+,22,1.0,10.5
 Cam Spencer,G,MEM,TOR,,AST,3+,22,1.0,6.3
 Christian Braun,G,DEN,LAL,,REB,2+,22,1.0,4.5
-Ja Morant,G,POR,BOS,Questionable,PTS,10+,22,1.0,19.5
-Ja Morant,G,POR,BOS,Questionable,PRA,15+,22,1.0,29.0
-Ja Morant,G,POR,BOS,Questionable,PR,10+,22,1.0,22.4
+Ja Morant,G,POR,BOS,Out,PTS,10+,22,1.0,19.5
+Ja Morant,G,POR,BOS,Out,PRA,15+,22,1.0,29.0
+Ja Morant,G,POR,BOS,Out,PR,10+,22,1.0,22.4
 Jamal Murray,G,DEN,LAL,,REB,2+,22,1.0,4.3
 Keyonte George,G,UTAH,NY,,AST,2+,22,1.0,7.1
 Keyonte George,G,UTAH,NY,,PRA,15+,22,1.0,31.4
@@ -230,9 +230,9 @@ Derik Queen,C,NO,OKC,,RA,5+,19,0.95,9.3
 Desmond Bane,G,ORL,CHA,,AST,2+,19,0.95,3.4
 Franz Wagner,F,ORL,CHA,Out,PRA,25+,19,0.95,40.5
 Franz Wagner,F,ORL,CHA,Out,PR,20+,19,0.95,32.5
-Kelly Oubre Jr.,G,IND,PHX,,PTS,5+,19,0.95,15.3
-Kelly Oubre Jr.,G,IND,PHX,,PRA,10+,19,0.95,20.1
-Kelly Oubre Jr.,G,IND,PHX,,PR,10+,19,0.95,19.2
+Kelly Oubre Jr.,G,IND,PHX,Questionable,PTS,5+,19,0.95,15.3
+Kelly Oubre Jr.,G,IND,PHX,Questionable,PRA,10+,19,0.95,20.1
+Kelly Oubre Jr.,G,IND,PHX,Questionable,PR,10+,19,0.95,19.2
 Saddiq Bey,G,NO,OKC,,REB,2+,19,0.95,4.8
 Stephon Castle,G,SA,BKN,,REB,2+,19,0.95,5.1
 Stephon Castle,G,SA,BKN,,RA,5+,19,0.95,13.1
@@ -359,7 +359,7 @@ Aaron Nesmith,G,IND,PHX,,PR,10+,13,0.9,19.0
 Brandin Podziemski,G,GS,LAC,,THREES,1+,13,0.9,3.3
 Jakob Poeltl,C,TOR,MEM,Questionable,PTS,5+,13,0.95,12.8
 Jakob Poeltl,C,TOR,MEM,Questionable,PR,10+,13,0.95,20.8
-Jamison Battle,F,TOR,MEM,,REB,2+,13,0.8,4.7
+Jamison Battle,F,TOR,MEM,Questionable,REB,2+,13,0.8,4.7
 Joel Embiid,C,PHI,HOU,Out,PTS,10+,13,0.95,21.5
 Joel Embiid,C,PHI,HOU,Out,PRA,20+,13,0.95,34.3
 Joel Embiid,C,PHI,HOU,Out,PR,20+,13,0.9,29.8

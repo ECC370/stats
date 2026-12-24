@@ -132,7 +132,7 @@ Mike Evans,WR,SF,KC,DNP,REC_YDS,15+,15,0.95,64.9
 Mike Evans,WR,SF,KC,DNP,RR_YDS,15+,15,0.95,64.9
 Quinshon Judkins,RB,CLE,BAL,,REC,1+,15,0.85,2.7
 Bijan Robinson,RB,ATL,TB,DNP,RR_YDS,50+,14,0.95,117.2
-Bucky Irving,RB,TB,ATL,,RUSH_YDS,40+,14,0.95,89.6
+Bucky Irving,RB,TB,ATL,DNP,RUSH_YDS,40+,14,0.95,89.6
 CeeDee Lamb,WR,DAL,JAX,,REC,2+,14,0.95,7.3
 CeeDee Lamb,WR,DAL,JAX,,TGT,4+,14,0.95,11.1
 Dak Prescott,QB,DAL,JAX,,PASS_YDS,175+,14,0.95,265.3
@@ -167,7 +167,7 @@ Aaron Jones,RB,MIN,WAS,Limited,REC,1+,12,0.85,2.5
 Antonio Williams,WR,WAS,MIN,Limited,REC,2+,12,1.0,3.8
 Audric Estime,RB,NO,ARI,,RUSH_YDS,5+,12,1.0,40.6
 Bhayshul Tuten,RB,JAX,DAL,Limited,RUSH_ATT,10+,12,0.65,16.6
-Bucky Irving,RB,TB,ATL,,RUSH_ATT,15+,12,0.9,19.9
+Bucky Irving,RB,TB,ATL,DNP,RUSH_ATT,15+,12,0.9,19.9
 C.J. Stroud,QB,HOU,PHI,,PASS_TD,1+,12,0.95,2.1
 Carnell Tate,WR,TEN,LV,DNP,TGT,3+,12,1.0,7.3
 Chig Okonkwo,TE,WAS,MIN,,REC_YDS,5+,12,0.95,32.5
@@ -321,7 +321,7 @@ T.J. Hockenson,TE,MIN,WAS,,RR_YDS,30+,8,0.65,50.2
 Bam Knight,RB,ARI,NO,,RR_YDS,15+,7,0.85,45.9
 Bo Nix,QB,DEN,BUF,,COMP,18+,7,0.7,23.3
 Brian Robinson,RB,ATL,TB,,RR_YDS,10+,7,0.8,41.3
-Bucky Irving,RB,TB,ATL,,RR_YDS,50+,7,0.9,119.7
+Bucky Irving,RB,TB,ATL,DNP,RR_YDS,50+,7,0.9,119.7
 C.J. Stroud,QB,HOU,PHI,,PASS_YDS,175+,7,0.85,266.0
 C.J. Stroud,QB,HOU,PHI,,COMP,20+,7,0.8,24.6
 Cam Ward,QB,TEN,LV,,PASS_YDS,225+,7,0.45,260.9

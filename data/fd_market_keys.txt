@@ -32,3 +32,5 @@ first_team_to_punt
 team_total_touchdowns_home
 team_total_touchdowns_away
 totals_field_goals
+totals_longest_touchdown
+totals_shortest_touchdown

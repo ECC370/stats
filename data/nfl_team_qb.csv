@@ -193,7 +193,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-06,HOU,PIT,C.J. Stroud,40.0,100.0,,Y
 2026,14,2026-12-13,HOU,WAS,C.J. Stroud,51.0,98.0,,Y
 2026,15,2026-12-20,HOU,JAX,C.J. Stroud,46.0,100.0,,Y
-2026,16,2026-12-24,HOU,PHI,C.J. Stroud,,,,"listed, check news"
+2026,16,2026-12-24,HOU,PHI,C.J. Stroud,28.0,100.0,,Y
 2026,1,2026-09-13,IND,BAL,Daniel Jones,33.0,100.0,,Y
 2026,2,2026-09-20,IND,KC,Daniel Jones,31.0,100.0,,Y
 2026,3,2026-09-27,IND,HOU,Daniel Jones,40.0,100.0,,Y
@@ -388,7 +388,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-06,PHI,ARI,Joe Milton III,29.0,100.0,,Y
 2026,14,2026-12-13,PHI,IND,Joe Milton III,21.0,70.0,Y,Y
 2026,15,2026-12-19,PHI,SEA,Joe Milton III,28.0,88.0,,Y
-2026,16,2026-12-24,PHI,HOU,Joe Milton III,,,,"listed, check news"
+2026,16,2026-12-24,PHI,HOU,Tanner McKee,29.0,100.0,,Y
 2026,1,2026-09-13,PIT,ATL,Aaron Rodgers,42.0,98.0,,Y
 2026,2,2026-09-20,PIT,NE,Aaron Rodgers,43.0,98.0,,Y
 2026,3,2026-09-27,PIT,CIN,Aaron Rodgers,35.0,100.0,,Y

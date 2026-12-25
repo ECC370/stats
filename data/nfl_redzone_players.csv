@@ -62,7 +62,7 @@ CAR,Chuba Hubbard,RB,14,61,7,19,37,2,79,10,27,2,8,17,0
 CAR,Bryce Young,QB,8,6,0,1,1,0,8,0,2,0,0,0,0
 CAR,Trevor Etienne,RB,8,5,0,0,3,0,6,0,4,0,0,3,0
 CAR,Jonathon Brooks,RB,5,3,2,1,1,0,4,3,3,2,1,1,0
-CAR,AJ Dillon,RB,5,1,0,0,0,0,1,0,1,0,0,0,0
+CAR,AJ Dillon,RB,6,1,0,0,0,0,1,0,1,0,0,0,0
 CAR,Anthony Tyus III,RB,1,1,0,1,0,0,1,0,1,0,1,0,0
 CAR,Tetairoa McMillan,WR,14,0,16,5,0,9,0,24,0,4,2,0,1
 CAR,Tommy Tremble,TE,14,0,12,5,0,4,0,18,0,4,2,0,1
@@ -165,20 +165,20 @@ GB,Skyy Moore,WR,6,0,5,0,0,2,0,8,0,4,0,0,2
 GB,Bo Melton,WR,10,0,3,1,0,1,0,5,0,3,1,0,1
 GB,Jonnu Smith,TE,6,0,1,0,0,1,0,2,0,0,0,0,0
 GB,Jayden Reed,WR,2,0,1,0,0,1,0,2,0,1,0,0,1
-HOU,Woody Marks,RB,13,27,5,2,12,1,54,9,8,1,0,4,1
+HOU,Woody Marks,RB,14,27,5,2,12,1,54,9,6,1,0,2,1
 HOU,David Montgomery,RB,8,13,3,3,5,2,26,5,5,2,0,0,1
-HOU,Emari Demercado,RB,5,3,0,0,0,0,6,0,2,0,0,0,0
+HOU,Emari Demercado,RB,6,3,0,0,0,0,6,0,2,0,0,0,0
 HOU,Jawhar Jordan,RB,3,3,0,0,0,0,6,0,3,0,0,0,0
-HOU,Xavier Hutchinson,WR,14,2,8,4,1,3,4,14,0,3,1,0,1
-HOU,Nico Collins,WR,12,1,11,4,1,3,2,19,0,4,0,0,1
+HOU,Xavier Hutchinson,WR,15,2,8,4,1,3,4,14,0,3,1,0,1
+HOU,Nico Collins,WR,13,1,11,4,1,3,2,19,0,4,0,0,1
 HOU,Tank Dell,WR,8,1,1,0,0,0,2,2,1,0,0,0,0
-HOU,C.J. Stroud,QB,14,1,0,1,1,0,2,0,0,0,0,0,0
-HOU,Dalton Schultz,TE,14,0,9,2,0,3,0,16,0,3,1,0,2
-HOU,Marvin Harrison Jr.,WR,11,0,6,2,0,2,0,11,0,2,0,0,0
-HOU,Foster Moreau,TE,7,0,4,3,0,3,0,7,0,2,2,0,2
+HOU,C.J. Stroud,QB,15,1,0,1,1,0,2,0,0,0,0,0,0
+HOU,Dalton Schultz,TE,15,0,9,2,0,3,0,16,0,1,0,0,1
+HOU,Marvin Harrison Jr.,WR,12,0,6,2,0,2,0,10,0,2,0,0,0
+HOU,Foster Moreau,TE,8,0,5,4,0,3,0,9,0,3,3,0,2
 HOU,Kayshon Boutte,WR,10,0,4,1,0,0,0,7,0,1,1,0,0
 HOU,Jaylin Noel,WR,7,0,4,2,0,1,0,7,0,4,2,0,1
-HOU,Marlin Klein,TE,5,0,2,2,0,1,0,4,0,2,2,0,1
+HOU,Marlin Klein,TE,5,0,2,2,0,1,0,3,0,2,2,0,1
 HOU,Jared Wayne,WR,3,0,1,0,0,0,0,2,0,1,0,0,0
 HOU,Cade Stover,TE,4,0,1,0,0,1,0,2,0,1,0,0,1
 IND,Jonathan Taylor,RB,14,47,4,7,28,2,66,10,13,2,1,8,1
@@ -346,19 +346,19 @@ NYJ,Omar Cooper Jr.,WR,6,0,2,1,0,1,0,4,0,1,1,0,1
 NYJ,Jelani Woods,TE,5,0,1,0,0,0,0,2,0,1,0,0,0
 PHI,Saquon Barkley,RB,12,17,0,4,10,0,30,0,4,0,1,1,0
 PHI,Will Shipley,RB,9,13,0,1,5,0,23,0,4,0,0,1,0
-PHI,Dameon Pierce,RB,3,7,1,2,6,0,12,4,7,1,2,6,0
+PHI,Dameon Pierce,RB,3,7,1,2,6,0,12,3,7,1,2,6,0
 PHI,Jalen Hurts,QB,5,7,0,1,5,0,12,0,7,0,1,5,0
-PHI,Tank Bigsby,RB,6,6,0,1,4,0,11,0,3,0,0,3,0
+PHI,Tank Bigsby,RB,7,7,0,2,4,0,12,0,4,0,1,3,0
 PHI,Joe Milton III,QB,6,5,0,2,1,0,9,0,3,0,2,0,0
-PHI,Elijah Mitchell,RB,3,1,1,0,0,0,2,4,1,1,0,0,0
-PHI,DeVonta Smith,WR,9,0,5,2,0,3,0,19,0,2,1,0,1
-PHI,Dontayvion Wicks,WR,6,0,4,1,0,3,0,15,0,2,0,0,2
-PHI,Darius Cooper,WR,11,0,4,3,0,3,0,15,0,0,0,0,0
-PHI,Zach Ertz,TE,5,0,3,0,0,1,0,11,0,2,0,0,1
-PHI,Dallas Goedert,TE,9,0,3,1,0,0,0,11,0,0,0,0,0
-PHI,Makai Lemon,WR,14,0,3,1,0,1,0,11,0,0,0,0,0
-PHI,Eli Stowers,TE,6,0,2,0,0,0,0,7,0,2,0,0,0
-PHI,Britain Covey,WR,3,0,1,0,0,1,0,4,0,1,0,0,1
+PHI,Elijah Mitchell,RB,3,1,1,0,0,0,2,3,1,1,0,0,0
+PHI,DeVonta Smith,WR,10,0,7,2,0,3,0,24,0,4,1,0,1
+PHI,Dontayvion Wicks,WR,6,0,4,1,0,3,0,14,0,2,0,0,2
+PHI,Darius Cooper,WR,11,0,4,3,0,3,0,14,0,0,0,0,0
+PHI,Zach Ertz,TE,5,0,3,0,0,1,0,10,0,2,0,0,1
+PHI,Dallas Goedert,TE,10,0,3,1,0,0,0,10,0,0,0,0,0
+PHI,Makai Lemon,WR,15,0,3,1,0,1,0,10,0,0,0,0,0
+PHI,Eli Stowers,TE,7,0,2,0,0,0,0,7,0,2,0,0,0
+PHI,Britain Covey,WR,3,0,1,0,0,1,0,3,0,1,0,0,1
 PIT,Jaylen Warren,RB,14,15,5,1,5,2,39,9,4,0,0,2,0
 PIT,Rico Dowdle,RB,11,13,3,1,4,2,34,6,4,1,0,1,1
 PIT,Lew Nichols III,RB,4,3,1,0,2,0,8,2,3,1,0,2,0

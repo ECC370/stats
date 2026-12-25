@@ -28,9 +28,7 @@ player_first_td
 player_last_td
 odd_even_2h
 winning_margin
-first_team_to_punt
 team_total_touchdowns_home
 team_total_touchdowns_away
 totals_field_goals
-totals_longest_touchdown
-totals_shortest_touchdown
+first_team_to_punt

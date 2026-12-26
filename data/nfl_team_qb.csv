@@ -58,7 +58,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-06,BUF,NE,Josh Allen,31.0,100.0,,Y
 2026,14,2026-12-13,BUF,GB,Josh Allen,34.0,100.0,,Y
 2026,15,2026-12-19,BUF,CHI,Josh Allen,31.0,100.0,,Y
-2026,16,2026-12-25,BUF,DEN,Josh Allen,,,,"listed, check news"
+2026,16,2026-12-25,BUF,DEN,Josh Allen,43.0,100.0,,Y
 2026,1,2026-09-13,CAR,CHI,Bryce Young,39.0,98.0,,Y
 2026,2,2026-09-20,CAR,ATL,Bryce Young,38.0,100.0,,Y
 2026,3,2026-09-27,CAR,CLE,Bryce Young,50.0,100.0,,Y
@@ -88,7 +88,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-06,CHI,JAX,Caleb Williams,35.0,100.0,,Y
 2026,14,2026-12-13,CHI,MIA,Caleb Williams,26.0,100.0,,Y
 2026,15,2026-12-19,CHI,BUF,Caleb Williams,41.0,100.0,,Y
-2026,16,2026-12-25,CHI,GB,Caleb Williams,,,,"listed, check news"
+2026,16,2026-12-25,CHI,GB,Caleb Williams,31.0,100.0,,Y
 2026,1,2026-09-13,CIN,TB,Joe Burrow,36.0,100.0,,Y
 2026,2,2026-09-20,CIN,HOU,Joe Burrow,36.0,100.0,,Y
 2026,3,2026-09-27,CIN,PIT,Joe Burrow,38.0,100.0,,Y
@@ -148,7 +148,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-06,DEN,MIA,Bo Nix,28.0,93.0,,Y
 2026,14,2026-12-13,DEN,NYJ,Bo Nix,40.0,100.0,,Y
 2026,15,2026-12-20,DEN,LV,Bo Nix,42.0,100.0,,Y
-2026,16,2026-12-25,DEN,BUF,Bo Nix,,,,"listed, check news"
+2026,16,2026-12-25,DEN,BUF,Bo Nix,46.0,100.0,,Y
 2026,1,2026-09-13,DET,NO,Jared Goff,40.0,100.0,,Y
 2026,2,2026-09-17,DET,BUF,Jared Goff,42.0,100.0,,Y
 2026,3,2026-09-27,DET,NYJ,Jared Goff,34.0,100.0,,Y
@@ -178,7 +178,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-06,GB,NO,Jordan Love,33.0,100.0,,Y
 2026,14,2026-12-13,GB,BUF,Jordan Love,35.0,100.0,,Y
 2026,15,2026-12-20,GB,MIA,Jordan Love,33.0,97.0,,Y
-2026,16,2026-12-25,GB,CHI,Jordan Love,,,,"listed, check news"
+2026,16,2026-12-25,GB,CHI,Jordan Love,38.0,97.0,,Y
 2026,1,2026-09-13,HOU,BUF,C.J. Stroud,41.0,100.0,,Y
 2026,2,2026-09-20,HOU,CIN,C.J. Stroud,57.0,98.0,,Y
 2026,3,2026-09-27,HOU,IND,C.J. Stroud,30.0,100.0,,Y
@@ -253,7 +253,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-03,LA,KC,Matthew Stafford,25.0,100.0,,Y
 2026,14,2026-12-13,LA,SF,Matthew Stafford,38.0,100.0,,Y
 2026,15,2026-12-20,LA,DAL,Matthew Stafford,28.0,100.0,,Y
-2026,16,2026-12-25,LA,SEA,Matthew Stafford,,,,"listed, check news"
+2026,16,2026-12-25,LA,SEA,Matthew Stafford,40.0,100.0,,Y
 2026,1,2026-09-13,LAC,ARI,Justin Herbert,30.0,100.0,,Y
 2026,2,2026-09-20,LAC,LV,Justin Herbert,30.0,100.0,,Y
 2026,3,2026-09-27,LAC,BUF,Justin Herbert,36.0,100.0,,Y
@@ -418,7 +418,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-07,SEA,DAL,Sam Darnold,15.0,100.0,,Y
 2026,14,2026-12-13,SEA,NYG,Sam Darnold,20.0,95.0,,Y
 2026,15,2026-12-19,SEA,PHI,Sam Darnold,30.0,100.0,,Y
-2026,16,2026-12-25,SEA,LA,Sam Darnold,,,,"listed, check news"
+2026,16,2026-12-25,SEA,LA,Sam Darnold,24.0,100.0,,Y
 2026,1,2026-09-10,SF,LA,Brock Purdy,34.0,100.0,,Y
 2026,2,2026-09-20,SF,MIA,Brock Purdy,22.0,100.0,,Y
 2026,3,2026-09-27,SF,ARI,Brock Purdy,27.0,100.0,,Y

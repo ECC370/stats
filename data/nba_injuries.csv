@@ -6,7 +6,7 @@ ATL,Jalen Johnson,Out,"Johnson will be re-evaluated in approximately 10-14 days 
 ATL,Asa Newell,Out,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, B"
 ATL,Henri Veesaar,Out,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
 BKN,Nolan Traore,Out,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
-BOS,Amari Williams,Out,"Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
+BOS,Amari Williams,Questionable,"Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
 CHA,Coby White,Out,White (groin) has been ruled out for Saturday's game against the Hawks.
 CHA,Moussa Diabate,Out,Diabate (concussion) has been ruled out for Saturday's game against the Hawks.
 CHA,Kon Knueppel,Out,Knueppel (hamstring) is listed as out for Monday's game against the 76ers.
@@ -24,10 +24,10 @@ DAL,Dereck Lively II,Out,Lively (foot) has been cleared for full-contact practic
 DAL,P.J. Washington,Out,"Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
 DAL,Tobi Lawal,Questionable,Lawal (ankle) is questionable for Saturday's game against the Suns.
 DAL,Naji Marshall,Questionable,Marshall (shoulder) is questionable for Saturday's game against the Suns.
-DEN,Rui Hachimura,Out,Hachimura (illness) has been ruled out for Friday's game against the Warriors.
 DEN,Spencer Jones,Out,Jones (thumb) has been ruled out for Friday's game against Golden State.
 DEN,Trevon Brazile,Out,Brazile (thumb) has been ruled out for Friday's game against Golden State.
 DEN,DeMar DeRozan,Out,"DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports."
+DEN,Rui Hachimura,Questionable,Hachimura (illness) has been ruled out for Friday's game against the Warriors.
 DET,Jalen Duren,Out,Duren (hamstring) has been ruled out for Saturday's game against the Bulls
 DET,Cade Cunningham,Out,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
 DET,Taurean Prince,Out,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
@@ -35,7 +35,7 @@ GS,De'Anthony Melton,Out,Melton (knee) has been ruled out for Friday's game agai
 GS,Moses Moody,Out,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming
 GS,Jimmy Butler III,Out,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice
 GS,Kristaps Porzingis,Out,Porzingis announced on his social media that he's stepping away from basketball.
-HOU,Jabari Smith Jr.,Out,"Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports."
+HOU,Jabari Smith Jr.,Questionable,"Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports."
 IND,Tyrese Haliburton,Out,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
 IND,Quenton Jackson,Out,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
 IND,Ben Sheppard,Out,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East"
@@ -43,18 +43,18 @@ LAC,Darius Garland,Out,Garland (ankle) is listed as out for Saturday's game vers
 LAC,Isaiah Jackson,Out,Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.
 LAC,Bradley Beal,Out,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports."
 LAC,Jordan Miller,Out,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic"
-LAL,Luka Doncic,Out,Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.
+LAL,Luka Doncic,Questionable,Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.
 MEM,Quinten Post,Out,Post (ankle) is listed as out for Saturday's game versus the Clippers.
 MEM,Karim Lopez,Out,Lopez (hamstring) has been ruled out for Monday's game at New Orleans.
 MEM,Ty Jerome,Out,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
 MEM,GG Jackson,Out,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re
 MEM,Richie Saunders,Out,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
 MEM,Lawson Lovering,Questionable,Lovering will come off the bench in Tuesday's tilt with the 76ers.
-MIL,Nate Ament,Out,"Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
 MIL,Tyler Herro,Out,Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.
 MIL,Caris LeVert,Out,LeVert (knee) has been ruled out for Wednesday's game against Minnesota.
 MIL,Jaime Jaquez Jr.,Out,Jaquez (ankle) is out for Wednesday's game against Minnesota.
 MIL,Myles Turner,Out,The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-1
+MIL,Nate Ament,Questionable,"Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
 MIN,Joan Beringer,Out,Beringer (knee) has been ruled out for Friday's game against Oklahoma City.
 MIN,Anthony Edwards,Out,"Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
 MIN,Jonathan Kuminga,Questionable,Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.
@@ -93,8 +93,8 @@ SA,De'Aaron Fox,Out,"Fox is expected to miss several weeks due to a right hamstr
 SA,Keldon Johnson,Out,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
 SA,Maliq Brown,Questionable,"Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss t"
 SAC,Keegan Murray,Out,"Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
-SAC,Leaky Black,Out,Black (ankle) is listed as out for Wednesday's game against Dallas.
 SAC,Ben Simmons,Out,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
+SAC,Leaky Black,Questionable,Black (ankle) is listed as out for Wednesday's game against Dallas.
 TOR,Jakob Poeltl,Out,Poeltl (oblique) is questionable for Saturday's game against Orlando.
 TOR,Trayce Jackson-Davis,Out,"Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports."
 TOR,Scottie Barnes,Out,"Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided st"

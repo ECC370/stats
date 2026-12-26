@@ -16,7 +16,7 @@ Jaren Jackson Jr.,F,UTAH,IND,,PRA,10+,57,1.0,25.9
 Jusuf Nurkic,C,UTAH,IND,Questionable,REB,2+,53,1.0,9.8
 Jusuf Nurkic,C,UTAH,IND,Questionable,PRA,10+,53,1.0,25.1
 Jusuf Nurkic,C,UTAH,IND,Questionable,RA,5+,53,1.0,15.1
-Kyshawn George,F,WSH,POR,Questionable,PTS,5+,53,1.0,16.5
+Kyshawn George,F,WSH,POR,Out,PTS,5+,53,1.0,16.5
 Deni Avdija,F,POR,WSH,,REB,3+,52,1.0,7.0
 Deni Avdija,F,POR,WSH,,RA,5+,52,1.0,13.5
 Jrue Holiday,G,POR,WSH,,PTS,5+,47,1.0,14.9
@@ -29,12 +29,12 @@ Jalen Duren,C,DET,CHI,Out,PRA,10+,42,1.0,30.2
 Jalen Duren,C,DET,CHI,Out,PR,10+,42,1.0,28.0
 Donovan Clingan,C,POR,WSH,,PR,10+,41,1.0,20.9
 Trae Young,G,WSH,POR,,RA,5+,41,1.0,11.2
-Kyshawn George,F,WSH,POR,Questionable,PRA,10+,40,1.0,24.3
+Kyshawn George,F,WSH,POR,Out,PRA,10+,40,1.0,24.3
 Naz Reid,C,CHA,ATL,,PR,10+,39,1.0,24.6
 Moussa Diabate,F,CHA,ATL,Out,PRA,10+,38,1.0,20.9
 Day'Ron Sharpe,C,BKN,NO,,RA,5+,36,1.0,11.5
 Keyonte George,G,UTAH,IND,,PR,10+,36,1.0,24.2
-Kyshawn George,F,WSH,POR,Questionable,PR,10+,35,1.0,21.5
+Kyshawn George,F,WSH,POR,Out,PR,10+,35,1.0,21.5
 Day'Ron Sharpe,C,BKN,NO,,PR,10+,34,1.0,17.1
 Ty Jerome,G,MEM,LAC,Out,PTS,10+,34,1.0,20.9
 Ty Jerome,G,MEM,LAC,Out,PRA,15+,34,1.0,29.3
@@ -74,10 +74,10 @@ Duncan Robinson,F,DET,CHI,,PTS,5+,25,1.0,15.2
 Duncan Robinson,F,DET,CHI,,PRA,10+,25,1.0,19.6
 Franz Wagner,F,ORL,TOR,Out,PA,20+,25,1.0,31.6
 Zion Williamson,F,NO,BKN,,REB,3+,25,1.0,5.8
-Anthony Davis,F,WSH,POR,Questionable,PTS,10+,24,1.0,24.5
-Anthony Davis,F,WSH,POR,Questionable,PRA,25+,24,1.0,38.5
-Anthony Davis,F,WSH,POR,Questionable,PR,20+,24,1.0,35.9
-Anthony Davis,F,WSH,POR,Questionable,PA,10+,24,1.0,27.1
+Anthony Davis,F,WSH,POR,Out,PTS,10+,24,1.0,24.5
+Anthony Davis,F,WSH,POR,Out,PRA,25+,24,1.0,38.5
+Anthony Davis,F,WSH,POR,Out,PR,20+,24,1.0,35.9
+Anthony Davis,F,WSH,POR,Out,PA,10+,24,1.0,27.1
 RJ Barrett,F,TOR,ORL,,AST,2+,24,1.0,4.2
 Wendell Carter Jr.,C,ORL,TOR,,PTS,5+,24,1.0,11.7
 Andrew Nembhard,G,IND,UTAH,,RA,5+,23,1.0,10.7
@@ -132,7 +132,7 @@ Coby White,G,CHA,ATL,Out,PA,10+,18,0.9,24.7
 Devin Booker,G,PHX,DAL,,THREES,1+,18,0.95,2.3
 Immanuel Quickley,G,TOR,ORL,,PRA,20+,18,0.95,30.0
 Josh Giddey,G,CHI,DET,,RA,10+,18,0.95,16.9
-Kyshawn George,F,WSH,POR,Questionable,REB,2+,18,0.95,4.9
+Kyshawn George,F,WSH,POR,Out,REB,2+,18,0.95,4.9
 RJ Barrett,F,TOR,ORL,,RA,5+,18,0.95,10.3
 Cooper Flagg,F,DAL,PHX,,PTS,15+,17,0.95,28.8
 Franz Wagner,F,ORL,TOR,Out,PTS,15+,17,0.95,26.5
@@ -241,8 +241,8 @@ Saddiq Bey,G,NO,BKN,,THREES,1+,11,0.85,2.0
 Zach Edey,C,MEM,LAC,,REB,5+,11,0.85,6.9
 Andrew Nembhard,G,IND,UTAH,,REB,2+,10,0.9,3.2
 Anthony Black,G,ORL,TOR,,REB,3+,10,0.8,5.2
-Anthony Davis,F,WSH,POR,Questionable,REB,9+,10,0.85,13.5
-Anthony Davis,F,WSH,POR,Questionable,RA,10+,10,0.9,16.7
+Anthony Davis,F,WSH,POR,Out,REB,9+,10,0.85,13.5
+Anthony Davis,F,WSH,POR,Out,RA,10+,10,0.9,16.7
 Ausar Thompson,G,DET,CHI,,PR,15+,10,0.95,21.3
 Ausar Thompson,G,DET,CHI,,RA,10+,10,0.9,15.2
 Collin Murray-Boyles,F,TOR,ORL,,RA,5+,10,0.8,9.4

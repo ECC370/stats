@@ -11,7 +11,7 @@ Nikola Jokic,C,DEN,IND,,PRA,25+,99,1.0,48.5
 Jaylen Brown,G,PHI,LAC,,PTS,5+,98,1.0,26.8
 LeBron James,F,PHI,LAC,,RA,5+,89,1.0,13.4
 Luka Doncic,G,LAL,MEM,Questionable,RA,5+,89,1.0,15.5
-Moussa Diabate,F,CHA,MIA,Questionable,REB,4+,73,1.0,9.8
+Moussa Diabate,F,CHA,MIA,Out,REB,4+,73,1.0,9.8
 Jalen Brunson,G,NY,BKN,,PRA,20+,72,1.0,35.7
 Jalen Brunson,G,NY,BKN,,PA,20+,72,1.0,32.6
 Tyrese Maxey,G,PHI,LAC,,PR,15+,69,1.0,28.8
@@ -30,7 +30,7 @@ Deni Avdija,F,POR,DET,,PTS,5+,53,1.0,23.4
 Jusuf Nurkic,C,UTAH,SAC,Questionable,REB,2+,53,1.0,9.8
 Jusuf Nurkic,C,UTAH,SAC,Questionable,PRA,10+,53,1.0,25.1
 Jusuf Nurkic,C,UTAH,SAC,Questionable,RA,5+,53,1.0,15.1
-Kyshawn George,F,WSH,CLE,Questionable,PTS,5+,53,1.0,16.5
+Kyshawn George,F,WSH,CLE,Out,PTS,5+,53,1.0,16.5
 Ausar Thompson,G,DET,POR,,RA,5+,51,1.0,12.6
 Jaden McDaniels,F,MIN,GS,,PTS,5+,49,1.0,16.8
 Giannis Antetokounmpo,F,MIA,CHA,,RA,5+,48,1.0,16.2
@@ -53,8 +53,8 @@ OG Anunoby,F,NY,BKN,,PR,10+,41,1.0,23.3
 OG Anunoby,F,NY,BKN,,PA,10+,41,1.0,19.4
 Zach LaVine,G,SAC,UTAH,,PTS,5+,41,1.0,19.2
 Zach LaVine,G,SAC,UTAH,,PRA,10+,41,1.0,24.6
-Kyshawn George,F,WSH,CLE,Questionable,PRA,10+,40,1.0,24.3
-Moussa Diabate,F,CHA,MIA,Questionable,PRA,10+,38,1.0,20.9
+Kyshawn George,F,WSH,CLE,Out,PRA,10+,40,1.0,24.3
+Moussa Diabate,F,CHA,MIA,Out,PRA,10+,38,1.0,20.9
 Day'Ron Sharpe,C,BKN,NY,,RA,5+,37,1.0,11.5
 Devin Vassell,G,SA,ATL,,REB,2+,37,1.0,4.3
 Keyonte George,G,UTAH,SAC,,PR,10+,37,1.0,24.1
@@ -62,7 +62,7 @@ Ayo Dosunmu,G,MIN,GS,,PTS,5+,36,1.0,17.3
 Ayo Dosunmu,G,MIN,GS,,PRA,10+,36,1.0,25.4
 Day'Ron Sharpe,C,BKN,NY,,PR,10+,35,1.0,17.0
 Isaiah Hartenstein,C,OKC,HOU,Out,RA,5+,35,1.0,14.1
-Kyshawn George,F,WSH,CLE,Questionable,PR,10+,35,1.0,21.5
+Kyshawn George,F,WSH,CLE,Out,PR,10+,35,1.0,21.5
 Walker Kessler,C,LAL,MEM,,REB,4+,35,1.0,11.2
 Cedric Coward,F,MEM,LAL,,REB,3+,34,1.0,7.6
 Cedric Coward,F,MEM,LAL,,RA,5+,34,1.0,11.1
@@ -133,10 +133,10 @@ Wendell Carter Jr.,C,ORL,MIL,,PTS,5+,25,1.0,11.5
 Yaxel Lendeborg,F,GS,MIN,,REB,2+,25,1.0,7.0
 Yaxel Lendeborg,F,GS,MIN,,PRA,10+,25,1.0,29.4
 Yaxel Lendeborg,F,GS,MIN,,RA,5+,25,1.0,11.6
-Anthony Davis,F,WSH,CLE,Questionable,PTS,10+,24,1.0,24.5
-Anthony Davis,F,WSH,CLE,Questionable,PRA,25+,24,1.0,38.5
-Anthony Davis,F,WSH,CLE,Questionable,PR,20+,24,1.0,35.9
-Anthony Davis,F,WSH,CLE,Questionable,PA,10+,24,1.0,27.1
+Anthony Davis,F,WSH,CLE,,PTS,10+,24,1.0,24.5
+Anthony Davis,F,WSH,CLE,,PRA,25+,24,1.0,38.5
+Anthony Davis,F,WSH,CLE,,PR,20+,24,1.0,35.9
+Anthony Davis,F,WSH,CLE,,PA,10+,24,1.0,27.1
 Cam Spencer,G,MEM,LAL,,AST,3+,24,1.0,6.7
 Christian Braun,G,DEN,IND,,REB,2+,24,1.0,4.3
 Keyonte George,G,UTAH,SAC,,AST,2+,24,1.0,7.5
@@ -158,7 +158,7 @@ Donovan Clingan,C,POR,DET,,REB,6+,22,1.0,11.1
 Donovan Clingan,C,POR,DET,,PRA,15+,22,1.0,24.6
 Kel'el Ware,C,MIL,ORL,,PTS,5+,22,1.0,13.0
 Kevin Durant,F,HOU,OKC,,PTS,15+,22,1.0,21.9
-Moussa Diabate,F,CHA,MIA,Questionable,PR,10+,22,1.0,20.6
+Moussa Diabate,F,CHA,MIA,Out,PR,10+,22,1.0,20.6
 Tobias Harris,F,SA,ATL,,PTS,5+,22,1.0,15.3
 Tobias Harris,F,SA,ATL,,REB,3+,22,1.0,6.7
 Tobias Harris,F,SA,ATL,,PR,10+,22,1.0,22.0
@@ -202,7 +202,7 @@ Coby White,G,CHA,MIA,Out,PRA,10+,18,0.95,27.3
 Coby White,G,CHA,MIA,Out,PA,10+,18,0.9,24.7
 Domantas Sabonis,F,SAC,UTAH,,PTS,5+,18,0.95,14.3
 Domantas Sabonis,F,SAC,UTAH,,REB,7+,18,0.95,12.4
-Kyshawn George,F,WSH,CLE,Questionable,REB,2+,18,0.95,4.9
+Kyshawn George,F,WSH,CLE,Out,REB,2+,18,0.95,4.9
 LaMelo Ball,G,MIN,GS,,THREES,1+,18,0.95,3.7
 Toumani Camara,F,POR,DET,,REB,3+,18,0.9,5.5
 Trae Young,G,WSH,CLE,,PTS,10+,18,0.95,16.3
@@ -370,8 +370,8 @@ Tari Eason,F,HOU,OKC,,REB,3+,11,0.95,5.8
 Tari Eason,F,HOU,OKC,,RA,5+,11,0.9,7.7
 Trey Murphy III,F,BKN,NY,,PTS,10+,11,0.9,19.6
 Tyrese Maxey,G,PHI,LAC,,PTS,15+,11,0.95,22.3
-Anthony Davis,F,WSH,CLE,Questionable,REB,9+,10,0.85,13.5
-Anthony Davis,F,WSH,CLE,Questionable,RA,10+,10,0.9,16.7
+Anthony Davis,F,WSH,CLE,,REB,9+,10,0.85,13.5
+Anthony Davis,F,WSH,CLE,,RA,10+,10,0.9,16.7
 Austin Reaves,G,LAL,MEM,,REB,2+,10,0.95,4.7
 Austin Reaves,G,LAL,MEM,,RA,5+,10,0.95,11.0
 Bones Hyland,G,MIN,GS,Out,PRA,15+,10,0.75,27.1

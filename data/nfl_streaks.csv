@@ -3,13 +3,10 @@ Christian McCaffrey,RB,SF,KC,,REC_YDS,10+,33,1.0,51.3
 Keenan Allen,WR,SF,KC,,TGT,3+,32,1.0,6.7
 Bijan Robinson,RB,ATL,TB,Out,RUSH_YDS,15+,31,1.0,87.0
 Bijan Robinson,RB,ATL,TB,Out,RUSH_ATT,8+,31,1.0,17.6
-Chase Brown,RB,CIN,IND,Questionable,REC,1+,31,1.0,4.3
 Derrick Henry,RB,BAL,CLE,,RUSH_YDS,10+,31,1.0,81.8
 Derrick Henry,RB,BAL,CLE,,RR_YDS,20+,31,1.0,90.2
 Jared Goff,QB,DET,NYG,,PASS_YDS,150+,31,1.0,267.9
 Jaylen Warren,RB,PIT,CAR,,RR_YDS,25+,31,1.0,84.9
-Jonathan Taylor,RB,IND,CIN,,RUSH_YDS,15+,31,1.0,83.9
-Jonathan Taylor,RB,IND,CIN,,RR_YDS,25+,31,1.0,107.4
 Josh Downs,WR,KC,SF,,REC,1+,31,1.0,3.6
 Trevor Lawrence,QB,JAX,DAL,,PASS_YDS,125+,31,1.0,238.1
 Trey McBride,TE,ARI,NO,,REC,3+,31,1.0,7.4
@@ -17,19 +14,11 @@ Trey McBride,TE,ARI,NO,,TGT,4+,31,1.0,9.9
 Chris Olave,WR,NO,ARI,,REC,1+,30,1.0,6.2
 Chris Olave,WR,NO,ARI,,REC_YDS,5+,30,1.0,80.6
 DK Metcalf,WR,PIT,CAR,,REC,1+,30,1.0,3.8
-Ja'Marr Chase,WR,CIN,IND,,REC,1+,30,1.0,7.4
-Pat Freiermuth,TE,PIT,CAR,Questionable,REC,1+,30,1.0,2.9
-Tyler Warren,TE,IND,CIN,,REC,1+,29,1.0,4.6
-Tyler Warren,TE,IND,CIN,,TGT,3+,29,1.0,6.8
-Chase Brown,RB,CIN,IND,Questionable,RUSH_YDS,5+,28,1.0,56.9
-Chase Brown,RB,CIN,IND,Questionable,RR_YDS,30+,28,1.0,83.5
+Pat Freiermuth,TE,PIT,CAR,Out,REC,1+,30,1.0,2.9
 Derrick Henry,RB,BAL,CLE,,RUSH_ATT,10+,27,1.0,18.6
-Jacory Croskey-Merritt,RB,WAS,MIN,,RUSH_YDS,10+,27,1.0,48.9
-Jacory Croskey-Merritt,RB,WAS,MIN,,RR_YDS,15+,27,1.0,54.2
 Jared Goff,QB,DET,NYG,,ATT,25+,26,1.0,34.2
 Breece Hall,RB,NYJ,NE,,RUSH_YDS,20+,25,1.0,60.8
 Breece Hall,RB,NYJ,NE,,RR_YDS,20+,25,1.0,84.1
-Samaje Perine,RB,CIN,IND,,RUSH_YDS,5+,25,1.0,27.0
 Javonte Williams,RB,DAL,JAX,,RUSH_YDS,30+,24,1.0,70.1
 Javonte Williams,RB,DAL,JAX,,RR_YDS,40+,24,1.0,80.8
 Kenneth Walker III,RB,KC,SF,,REC,1+,24,1.0,2.7
@@ -39,7 +28,6 @@ Sam LaPorta,TE,DET,NYG,,RR_YDS,10+,23,1.0,46.8
 Breece Hall,RB,NYJ,NE,,RUSH_ATT,10+,22,1.0,15.3
 Brock Bowers,TE,LV,TEN,,REC_YDS,15+,22,1.0,69.1
 Brock Bowers,TE,LV,TEN,,RR_YDS,15+,22,1.0,69.3
-Chig Okonkwo,TE,WAS,MIN,,REC,1+,22,1.0,3.4
 Josh Downs,WR,KC,SF,,REC_YDS,5+,22,1.0,38.1
 Mack Hollins,WR,NE,NYJ,,REC,2+,22,1.0,3.8
 Tommy Tremble,TE,CAR,PIT,,REC,1+,21,1.0,2.6
@@ -47,17 +35,14 @@ Chris Rodriguez Jr.,RB,JAX,DAL,,RUSH_YDS,5+,20,1.0,35.6
 Jameson Williams,WR,DET,NYG,,REC,1+,20,1.0,4.5
 Jameson Williams,WR,DET,NYG,,REC_YDS,25+,20,1.0,73.6
 Jameson Williams,WR,DET,NYG,,RR_YDS,20+,20,1.0,74.7
-Joe Burrow,QB,CIN,IND,Limited,PASS_YDS,125+,20,1.0,281.8
-Amon-Ra St. Brown,WR,DET,NYG,Limited,REC,3+,19,0.95,7.3
-Amon-Ra St. Brown,WR,DET,NYG,Limited,TGT,3+,19,0.95,10.3
+Amon-Ra St. Brown,WR,DET,NYG,Questionable,REC,3+,19,0.95,7.3
+Amon-Ra St. Brown,WR,DET,NYG,Questionable,TGT,3+,19,0.95,10.3
 Christian McCaffrey,RB,SF,KC,,REC,2+,19,0.95,4.7
 Christian McCaffrey,RB,SF,KC,,TGT,3+,19,0.95,5.9
 Deebo Samuel Sr.,WR,SF,KC,Out,REC_YDS,20+,19,0.95,46.1
 Jaylen Warren,RB,PIT,CAR,,RUSH_YDS,15+,19,0.95,66.6
 Rashee Rice,WR,KC,SF,,REC,2+,19,1.0,5.3
 Rashee Rice,WR,KC,SF,,REC_YDS,5+,19,1.0,57.9
-Tee Higgins,WR,CIN,IND,,REC,2+,19,0.95,5.2
-Tee Higgins,WR,CIN,IND,,TGT,3+,19,0.95,7.4
 Tre Harris,WR,LAC,MIA,Out,REC_YDS,5+,19,0.95,34.8
 Mack Hollins,WR,NE,NYJ,,REC_YDS,10+,18,0.95,48.7
 Mack Hollins,WR,NE,NYJ,,RR_YDS,10+,18,0.95,48.6
@@ -72,8 +57,6 @@ Christian McCaffrey,RB,SF,KC,,RR_YDS,60+,16,0.95,104.8
 DK Metcalf,WR,PIT,CAR,,TGT,4+,16,0.95,7.0
 Isaiah Likely,TE,NYG,DET,,REC,1+,16,0.95,4.9
 Jaylen Warren,RB,PIT,CAR,,REC,1+,16,0.95,2.9
-Kirk Cousins,QB,MIN,WAS,,COMP,18+,16,0.9,23.3
-Stefon Diggs,WR,WAS,MIN,Limited,REC,3+,16,0.95,4.4
 Travis Kelce,TE,KC,SF,,REC_YDS,10+,16,0.9,55.1
 Travis Kelce,TE,KC,SF,,RR_YDS,10+,16,0.9,55.1
 Trey McBride,TE,ARI,NO,,REC_YDS,30+,16,0.95,64.5
@@ -96,12 +79,9 @@ Dak Prescott,QB,DAL,JAX,,PASS_YDS,175+,14,0.95,265.3
 Emeka Egbuka,WR,TB,ATL,,TGT,3+,14,0.95,6.6
 George Kittle,TE,SF,KC,,REC,2+,14,0.95,4.2
 George Kittle,TE,SF,KC,,TGT,3+,14,0.95,6.3
-Isiah Pacheco,RB,DET,NYG,Limited,RR_YDS,20+,14,1.0,45.7
+Isiah Pacheco,RB,DET,NYG,Questionable,RR_YDS,20+,14,1.0,45.7
 Kaelon Black,RB,SF,KC,,RUSH_YDS,5+,14,1.0,34.3
 Kendre Miller,RB,DAL,JAX,,RUSH_YDS,5+,14,1.0,26.4
-Kirk Cousins,QB,MIN,WAS,,PASS_YDS,175+,14,0.85,265.6
-Stefon Diggs,WR,WAS,MIN,Limited,REC_YDS,30+,14,0.9,49.0
-Stefon Diggs,WR,WAS,MIN,Limited,RR_YDS,30+,14,0.9,49.0
 Bhayshul Tuten,RB,JAX,DAL,,RUSH_YDS,25+,13,0.7,64.8
 Bhayshul Tuten,RB,JAX,DAL,,RR_YDS,25+,13,0.7,82.1
 Braelon Allen,RB,NYJ,NE,,REC,1+,13,0.78,2.0
@@ -109,16 +89,10 @@ George Kittle,TE,SF,KC,,REC_YDS,20+,13,0.9,57.7
 George Kittle,TE,SF,KC,,RR_YDS,20+,13,0.9,57.7
 George Pickens,WR,DAL,JAX,,REC_YDS,20+,13,0.95,73.8
 George Pickens,WR,DAL,JAX,,RR_YDS,20+,13,0.95,74.3
-Ja'Marr Chase,WR,CIN,IND,,REC_YDS,15+,13,0.95,98.8
-Ja'Marr Chase,WR,CIN,IND,,RR_YDS,15+,13,0.95,98.8
-Stefon Diggs,WR,WAS,MIN,Limited,TGT,5+,13,0.9,6.8
-Aaron Jones,RB,MIN,WAS,,REC,1+,12,0.85,2.5
-Antonio Williams,WR,WAS,MIN,,REC,2+,12,1.0,3.8
 Audric Estime,RB,NO,ARI,,RUSH_YDS,5+,12,1.0,40.6
 Bhayshul Tuten,RB,JAX,DAL,,RUSH_ATT,10+,12,0.65,16.6
 Bucky Irving,RB,TB,ATL,Out,RUSH_ATT,15+,12,0.9,19.9
 Carnell Tate,WR,TEN,LV,Out,TGT,3+,12,1.0,7.3
-Chig Okonkwo,TE,WAS,MIN,,REC_YDS,5+,12,0.95,32.5
 Christian McCaffrey,RB,SF,KC,,RUSH_YDS,30+,12,0.9,61.2
 Eli Raridon,TE,NE,NYJ,,REC,1+,12,1.0,2.1
 Emeka Egbuka,WR,TB,ATL,,REC,2+,12,0.9,4.3
@@ -135,8 +109,8 @@ Malik Washington,WR,MIA,LAC,,REC,2+,12,0.85,3.7
 Malik Washington,WR,MIA,LAC,,RR_YDS,10+,12,0.95,43.3
 Quinshon Judkins,RB,CLE,BAL,,RR_YDS,40+,12,0.9,66.1
 Tommy Tremble,TE,CAR,PIT,,REC_YDS,5+,12,0.9,33.2
-Amon-Ra St. Brown,WR,DET,NYG,Limited,REC_YDS,30+,11,0.9,81.5
-Amon-Ra St. Brown,WR,DET,NYG,Limited,RR_YDS,30+,11,0.9,82.4
+Amon-Ra St. Brown,WR,DET,NYG,Questionable,REC_YDS,30+,11,0.9,81.5
+Amon-Ra St. Brown,WR,DET,NYG,Questionable,RR_YDS,30+,11,0.9,82.4
 Braelon Allen,RB,NYJ,NE,,RUSH_ATT,8+,11,0.67,16.2
 Braelon Allen,RB,NYJ,NE,,RR_YDS,40+,11,0.72,91.0
 Brock Purdy,QB,SF,KC,,ATT,25+,11,0.95,29.9
@@ -162,15 +136,10 @@ Cam Skattebo,RB,NYG,DET,,REC,1+,10,0.95,2.0
 Corey Kiner,RB,NE,NYJ,,RUSH_YDS,10+,10,0.83,31.7
 Corey Kiner,RB,NE,NYJ,,RR_YDS,10+,10,0.83,32.4
 Geno Smith,QB,NYJ,NE,,PASS_YDS,125+,10,0.9,217.5
-Ja'Marr Chase,WR,CIN,IND,,TGT,5+,10,0.9,12.0
-Jonathan Taylor,RB,IND,CIN,,REC,2+,10,0.9,3.4
-Jonathan Taylor,RB,IND,CIN,,REC_YDS,5+,10,0.85,28.1
 Kyle Pitts,TE,ATL,TB,Limited,TGT,5+,10,0.75,5.9
 Ollie Gordon II,RB,MIA,LAC,,RUSH_YDS,30+,10,0.55,69.8
 Ollie Gordon II,RB,MIA,LAC,,RR_YDS,30+,10,0.55,81.0
 Rashee Rice,WR,KC,SF,,TGT,4+,10,0.95,6.2
-Samaje Perine,RB,CIN,IND,,RR_YDS,15+,10,0.85,41.0
-Seth McGowan,RB,IND,CIN,,RUSH_YDS,5+,10,0.83,34.7
 Bam Knight,RB,ARI,NO,,RUSH_YDS,5+,9,0.9,32.7
 Braelon Allen,RB,NYJ,NE,,REC_YDS,5+,9,0.67,15.4
 Caleb Douglas,WR,MIA,LAC,,REC_YDS,25+,9,0.91,51.4
@@ -179,10 +148,6 @@ CeeDee Lamb,WR,DAL,JAX,,REC_YDS,20+,9,0.9,95.0
 CeeDee Lamb,WR,DAL,JAX,,RR_YDS,20+,9,0.9,95.0
 Deshaun Watson,QB,CLE,BAL,,ATT,25+,9,0.9,33.8
 J.J. McCarthy,QB,NYG,DET,,PASS_YDS,125+,9,0.85,210.3
-Jordan Addison,WR,MIN,WAS,,REC,2+,9,0.8,3.7
-Jordan Addison,WR,MIN,WAS,,REC_YDS,20+,9,0.8,49.9
-Jordan Addison,WR,MIN,WAS,,TGT,3+,9,0.8,5.9
-Jordan Addison,WR,MIN,WAS,,RR_YDS,20+,9,0.85,51.8
 KC Concepcion,WR,CLE,BAL,,REC,2+,9,0.93,4.6
 KC Concepcion,WR,CLE,BAL,,REC_YDS,20+,9,0.86,63.3
 KC Concepcion,WR,CLE,BAL,,TGT,3+,9,0.93,6.4
@@ -194,10 +159,6 @@ Quinshon Judkins,RB,CLE,BAL,,RUSH_YDS,25+,9,0.8,52.0
 Tony Pollard,RB,TEN,LV,,RR_YDS,70+,9,0.7,112.4
 Tre Harris,WR,LAC,MIA,Out,REC,2+,9,0.8,3.6
 Tyler Allgeier,RB,ARI,NO,,RUSH_YDS,10+,9,0.9,62.1
-Antonio Williams,WR,WAS,MIN,,REC_YDS,25+,8,0.75,50.2
-Antonio Williams,WR,WAS,MIN,,RR_YDS,25+,8,0.75,50.2
-Austin Ekeler,RB,WAS,MIN,,RUSH_YDS,5+,8,0.85,25.6
-Austin Ekeler,RB,WAS,MIN,,RR_YDS,25+,8,0.77,36.2
 Brock Purdy,QB,SF,KC,,PASS_YDS,200+,8,0.8,285.0
 Bryce Young,QB,CAR,PIT,,ATT,28+,8,0.8,33.5
 Cam Ward,QB,TEN,LV,,COMP,18+,8,0.8,24.4
@@ -219,7 +180,6 @@ Harold Fannin Jr.,TE,CLE,BAL,,RR_YDS,40+,8,0.7,80.9
 Javonte Williams,RB,DAL,JAX,,RUSH_ATT,12+,8,0.9,20.1
 Justice Hill,RB,BAL,CLE,,RR_YDS,30+,8,0.55,66.0
 Justin Herbert,QB,LAC,MIA,,PASS_YDS,125+,8,0.9,208.2
-Justin Jefferson,WR,MIN,WAS,,TGT,9+,8,0.5,12.2
 Kenny Gainwell,RB,TB,ATL,,RR_YDS,20+,8,0.85,58.1
 Mack Hollins,WR,NE,NYJ,,TGT,3+,8,0.85,6.1
 Mark Andrews,TE,BAL,CLE,,REC,2+,8,0.9,3.1
@@ -227,10 +187,6 @@ Mark Andrews,TE,BAL,CLE,,REC_YDS,10+,8,0.9,26.8
 Mark Andrews,TE,BAL,CLE,,RR_YDS,10+,8,0.9,26.8
 Rhamondre Stevenson,RB,NE,NYJ,Questionable,REC,1+,8,0.9,3.5
 Sam LaPorta,TE,DET,NYG,,TGT,4+,8,0.9,5.5
-T.J. Hockenson,TE,MIN,WAS,,REC,4+,8,0.65,4.8
-T.J. Hockenson,TE,MIN,WAS,,REC_YDS,30+,8,0.65,50.2
-T.J. Hockenson,TE,MIN,WAS,,TGT,4+,8,0.8,6.2
-T.J. Hockenson,TE,MIN,WAS,,RR_YDS,30+,8,0.65,50.2
 Bam Knight,RB,ARI,NO,,RR_YDS,15+,7,0.85,45.9
 Brian Robinson,RB,ATL,TB,,RR_YDS,10+,7,0.8,41.3
 Bucky Irving,RB,TB,ATL,Out,RR_YDS,50+,7,0.9,119.7
@@ -252,30 +208,18 @@ Jahmyr Gibbs,RB,DET,NYG,,TDS,1+,7,0.8,1.7
 Jakobi Meyers,WR,JAX,DAL,,TGT,5+,7,0.7,8.9
 Jalen Nailor,WR,LV,TEN,,TGT,4+,7,0.55,4.3
 Javonte Williams,RB,DAL,JAX,,REC,1+,7,0.85,2.4
-Jonathan Taylor,RB,IND,CIN,,TGT,4+,7,0.75,4.6
-Jordan Mason,RB,MIN,WAS,,RUSH_YDS,25+,7,0.85,44.1
-Jordan Mason,RB,MIN,WAS,,RR_YDS,25+,7,0.85,46.6
 Jordyn Tyson,WR,NO,ARI,,REC,1+,7,1.0,4.0
 Jordyn Tyson,WR,NO,ARI,,REC_YDS,5+,7,1.0,36.6
 Jordyn Tyson,WR,NO,ARI,,RR_YDS,10+,7,1.0,37.1
-Justin Jefferson,WR,MIN,WAS,,REC_YDS,50+,7,0.6,92.6
-Justin Jefferson,WR,MIN,WAS,,RR_YDS,50+,7,0.6,92.7
 Kendre Miller,RB,DAL,JAX,,RR_YDS,15+,7,0.86,30.6
 Kenneth Walker III,RB,KC,SF,,REC_YDS,5+,7,0.8,21.3
 Kenneth Walker III,RB,KC,SF,,TGT,3+,7,0.8,3.9
-Kirk Cousins,QB,MIN,WAS,,ATT,28+,7,0.9,36.3
 Omarion Hampton,RB,LAC,MIA,,RUSH_YDS,40+,7,0.75,71.3
 Omarion Hampton,RB,LAC,MIA,,RUSH_ATT,12+,7,0.8,16.4
 Omarion Hampton,RB,LAC,MIA,,RR_YDS,40+,7,0.8,78.7
 Parker Washington,WR,JAX,DAL,,REC_YDS,15+,7,0.95,79.0
 Parker Washington,WR,JAX,DAL,,RR_YDS,25+,7,0.9,80.4
 Sione Vaki,RB,DET,NYG,,REC,1+,7,0.55,1.4
-Tee Higgins,WR,CIN,IND,,REC_YDS,30+,7,0.95,83.7
-Tee Higgins,WR,CIN,IND,,RR_YDS,30+,7,0.95,83.7
-Aaron Jones,RB,MIN,WAS,,RUSH_YDS,30+,6,0.8,39.8
-Aaron Jones,RB,MIN,WAS,,RUSH_ATT,8+,6,0.85,9.5
-Aaron Jones,RB,MIN,WAS,,RR_YDS,40+,6,0.85,59.3
-Anthony Gould,WR,IND,CIN,,REC,1+,6,0.4,1.8
 Ashton Jeanty,RB,LV,TEN,,RUSH_YDS,15+,6,0.95,42.8
 Baker Mayfield,QB,TB,ATL,,PASS_YDS,150+,6,0.75,243.3
 Baker Mayfield,QB,TB,ATL,,ATT,25+,6,0.8,36.5
@@ -290,12 +234,9 @@ Garrett Wilson,WR,NYJ,NE,,TGT,5+,6,0.85,8.7
 Garrett Wilson,WR,NYJ,NE,,RR_YDS,30+,6,0.8,74.2
 J.J. McCarthy,QB,NYG,DET,,PASS_TD,1+,6,0.65,1.2
 Jared Goff,QB,DET,NYG,,COMP,18+,6,0.95,21.2
-Jonathan Taylor,RB,IND,CIN,,RUSH_ATT,10+,6,0.95,17.2
-Jordan Mason,RB,MIN,WAS,,RUSH_ATT,8+,6,0.7,12.2
 Josh Cameron,WR,JAX,DAL,,REC,2+,6,0.64,3.3
 Josh Cameron,WR,JAX,DAL,,REC_YDS,15+,6,0.64,43.0
 Josh Cameron,WR,JAX,DAL,,RR_YDS,15+,6,0.64,43.0
-Justin Jefferson,WR,MIN,WAS,,REC,7+,6,0.4,8.7
 Kimani Vidal,RB,LAC,MIA,Questionable,REC_YDS,5+,6,0.7,14.0
 Kyle Pitts,TE,ATL,TB,Limited,REC,3+,6,0.75,3.8
 Kyle Pitts,TE,ATL,TB,Limited,REC_YDS,15+,6,0.85,36.8
@@ -314,10 +255,7 @@ Tyler Shough,QB,NO,ARI,Out,PASS_TD,1+,6,0.85,1.3
 Tyler Shough,QB,NO,ARI,Out,RUSH_YDS,5+,6,0.85,27.7
 Xavier Restrepo,WR,TEN,LV,,REC,1+,6,0.89,4.0
 Xavier Restrepo,WR,TEN,LV,,REC_YDS,5+,6,0.89,29.5
-Aaron Jones,RB,MIN,WAS,,REC_YDS,10+,5,0.6,21.8
 Adonai Mitchell,WR,NYJ,NE,,REC,1+,5,0.8,2.2
-Anthony Gould,WR,IND,CIN,,REC_YDS,20+,5,0.25,37.4
-Anthony Gould,WR,IND,CIN,,RR_YDS,20+,5,0.25,38.2
 Ashton Jeanty,RB,LV,TEN,,RUSH_ATT,8+,5,0.9,13.0
 Ashton Jeanty,RB,LV,TEN,,REC_YDS,25+,5,0.7,63.4
 Ashton Jeanty,RB,LV,TEN,,RR_YDS,60+,5,0.8,109.8
@@ -352,11 +290,10 @@ Harold Fannin Jr.,TE,CLE,BAL,,REC,5+,5,0.55,6.2
 Harold Fannin Jr.,TE,CLE,BAL,,TGT,7+,5,0.5,7.8
 Harrison Wallace III,WR,ARI,NO,,REC,1+,5,1.0,4.6
 Harrison Wallace III,WR,ARI,NO,,REC_YDS,5+,5,1.0,58.6
-Isiah Pacheco,RB,DET,NYG,Limited,RUSH_YDS,20+,5,0.93,34.8
-Isiah Pacheco,RB,DET,NYG,Limited,RUSH_ATT,8+,5,0.71,10.4
+Isiah Pacheco,RB,DET,NYG,Questionable,RUSH_YDS,20+,5,0.93,34.8
+Isiah Pacheco,RB,DET,NYG,Questionable,RUSH_ATT,8+,5,0.71,10.4
 Jacoby Brissett,QB,BAL,CLE,,PASS_YDS,175+,5,0.85,270.2
 Jacoby Brissett,QB,BAL,CLE,,ATT,25+,5,0.95,35.6
-Jacory Croskey-Merritt,RB,WAS,MIN,,RUSH_ATT,12+,5,0.55,13.6
 Jahmyr Gibbs,RB,DET,NYG,,REC,3+,5,0.85,4.8
 Jahmyr Gibbs,RB,DET,NYG,,REC_YDS,15+,5,0.95,55.2
 Jahmyr Gibbs,RB,DET,NYG,,TGT,4+,5,0.9,5.4
@@ -399,3 +336,6 @@ Tyrone Tracy Jr.,RB,NYG,DET,,RUSH_YDS,5+,5,0.85,19.2
 Tyrone Tracy Jr.,RB,NYG,DET,,REC,1+,5,0.75,1.4
 Tyrone Tracy Jr.,RB,NYG,DET,,RR_YDS,10+,5,0.85,33.2
 Zay Flowers,WR,BAL,CLE,,REC,4+,5,0.8,5.8
+Zay Flowers,WR,BAL,CLE,,REC_YDS,40+,5,0.8,85.8
+Zay Flowers,WR,BAL,CLE,,TGT,7+,5,0.6,8.8
+Zay Flowers,WR,BAL,CLE,,RR_YDS,40+,5,0.8,84.0

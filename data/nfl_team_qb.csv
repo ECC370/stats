@@ -103,7 +103,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-06,CIN,CLE,Joe Burrow,51.0,98.0,,Y
 2026,14,2026-12-13,CIN,KC,Joe Burrow,33.0,100.0,,Y
 2026,15,2026-12-20,CIN,CAR,Joe Burrow,38.0,93.0,,Y
-2026,16,2026-12-26,CIN,IND,Joe Burrow,,,,"listed, check news"
+2026,16,2026-12-26,CIN,IND,Joe Burrow,24.0,96.0,,Y
 2026,1,2026-09-13,CLE,JAX,Deshaun Watson,27.0,100.0,,Y
 2026,2,2026-09-20,CLE,TB,Deshaun Watson,32.0,100.0,,Y
 2026,3,2026-09-27,CLE,CAR,Deshaun Watson,32.0,97.0,,Y
@@ -208,7 +208,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,12,2026-11-29,IND,NYG,Anthony Richardson,25.0,100.0,,Y
 2026,14,2026-12-13,IND,PHI,Anthony Richardson,33.0,100.0,,Y
 2026,15,2026-12-20,IND,TEN,Anthony Richardson,34.0,100.0,,Y
-2026,16,2026-12-26,IND,CIN,Anthony Richardson,,,,"listed, check news"
+2026,16,2026-12-26,IND,CIN,Anthony Richardson,33.0,94.0,,Y
 2026,1,2026-09-13,JAX,CLE,Trevor Lawrence,24.0,100.0,,Y
 2026,2,2026-09-20,JAX,DEN,Trevor Lawrence,31.0,100.0,,Y
 2026,3,2026-09-27,JAX,NE,Trevor Lawrence,29.0,100.0,,Y
@@ -313,7 +313,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-06,MIN,CAR,Kirk Cousins,43.0,100.0,,Y
 2026,14,2026-12-10,MIN,NE,Kirk Cousins,40.0,100.0,,Y
 2026,15,2026-12-20,MIN,DET,Kirk Cousins,50.0,100.0,,Y
-2026,16,2026-12-26,MIN,WAS,Kirk Cousins,,,,"listed, check news"
+2026,16,2026-12-26,MIN,WAS,Kirk Cousins,38.0,100.0,,Y
 2026,1,2026-09-09,NE,SEA,Drake Maye,36.0,100.0,,Y
 2026,2,2026-09-20,NE,PIT,Drake Maye,25.0,100.0,,Y
 2026,3,2026-09-27,NE,JAX,Drake Maye,28.0,82.0,,Y
@@ -478,4 +478,4 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-06,WAS,TEN,Marcus Mariota,26.0,84.0,,Y
 2026,14,2026-12-13,WAS,HOU,Jayden Daniels,20.0,100.0,,Y
 2026,15,2026-12-20,WAS,ATL,Jayden Daniels,24.0,92.0,,Y
-2026,16,2026-12-26,WAS,MIN,Jayden Daniels,,,,"listed, check news"
+2026,16,2026-12-26,WAS,MIN,Jayden Daniels,23.0,100.0,,Y

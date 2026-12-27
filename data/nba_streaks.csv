@@ -27,9 +27,9 @@ Darius Garland,G,LAC,PHI,Questionable,AST,2+,57,1.0,6.8
 Devin Vassell,G,SA,ATL,,PRA,10+,55,1.0,19.9
 Jabari Smith Jr.,F,HOU,OKC,Questionable,PTS,5+,54,1.0,16.1
 Deni Avdija,F,POR,DET,,PTS,5+,53,1.0,23.4
-Jusuf Nurkic,C,UTAH,SAC,Out,REB,2+,53,1.0,9.8
-Jusuf Nurkic,C,UTAH,SAC,Out,PRA,10+,53,1.0,25.1
-Jusuf Nurkic,C,UTAH,SAC,Out,RA,5+,53,1.0,15.1
+Jusuf Nurkic,C,UTAH,SAC,Questionable,REB,2+,53,1.0,9.8
+Jusuf Nurkic,C,UTAH,SAC,Questionable,PRA,10+,53,1.0,25.1
+Jusuf Nurkic,C,UTAH,SAC,Questionable,RA,5+,53,1.0,15.1
 Kyshawn George,F,WSH,CLE,Questionable,PTS,5+,53,1.0,16.5
 Ausar Thompson,G,DET,POR,,RA,5+,51,1.0,12.6
 Jaden McDaniels,F,MIN,GS,,PTS,5+,49,1.0,16.8
@@ -156,7 +156,7 @@ Brice Sensabaugh,F,UTAH,SAC,,PTS,5+,22,1.0,14.1
 Brice Sensabaugh,F,UTAH,SAC,,PRA,10+,22,1.0,20.2
 Donovan Clingan,C,POR,DET,,REB,6+,22,1.0,11.1
 Donovan Clingan,C,POR,DET,,PRA,15+,22,1.0,24.6
-Kel'el Ware,C,MIL,ORL,Questionable,PTS,5+,22,1.0,13.0
+Kel'el Ware,C,MIL,ORL,,PTS,5+,22,1.0,13.0
 Kevin Durant,F,HOU,OKC,,PTS,15+,22,1.0,21.9
 Moussa Diabate,F,CHA,MIA,Questionable,PR,10+,22,1.0,20.6
 Tobias Harris,F,SA,ATL,,PTS,5+,22,1.0,15.3
@@ -187,7 +187,7 @@ Cameron Boozer,F,MEM,LAL,,PRA,15+,19,1.0,29.2
 Cameron Boozer,F,MEM,LAL,,PR,10+,19,1.0,24.2
 Cameron Boozer,F,MEM,LAL,,PA,10+,19,1.0,20.5
 Cameron Boozer,F,MEM,LAL,,RA,5+,19,1.0,13.6
-Coby White,G,CHA,MIA,Questionable,PTS,5+,19,0.95,19.4
+Coby White,G,CHA,MIA,Out,PTS,5+,19,0.95,19.4
 Donovan Mitchell,G,CLE,WSH,,PTS,15+,19,0.95,26.2
 Donovan Mitchell,G,CLE,WSH,,PRA,25+,19,0.95,35.2
 Donovan Mitchell,G,CLE,WSH,,PR,20+,19,0.95,30.1
@@ -198,8 +198,8 @@ Jonathan Kuminga,F,MIN,GS,Questionable,REB,3+,19,0.95,5.7
 Jonathan Kuminga,F,MIN,GS,Questionable,PRA,10+,19,0.95,23.8
 Jonathan Kuminga,F,MIN,GS,Questionable,PR,10+,19,0.95,21.4
 Trey Lyles,F,MIN,GS,,REB,3+,19,0.95,5.5
-Coby White,G,CHA,MIA,Questionable,PRA,10+,18,0.95,27.3
-Coby White,G,CHA,MIA,Questionable,PA,10+,18,0.9,24.7
+Coby White,G,CHA,MIA,Out,PRA,10+,18,0.95,27.3
+Coby White,G,CHA,MIA,Out,PA,10+,18,0.9,24.7
 Domantas Sabonis,F,SAC,UTAH,,PTS,5+,18,0.95,14.3
 Domantas Sabonis,F,SAC,UTAH,,REB,7+,18,0.95,12.4
 Kyshawn George,F,WSH,CLE,Questionable,REB,2+,18,0.95,4.9
@@ -248,7 +248,7 @@ Zach LaVine,G,SAC,UTAH,,THREES,1+,16,0.95,2.9
 Ajay Mitchell,G,OKC,HOU,Out,AST,3+,15,0.9,4.4
 Ajay Mitchell,G,OKC,HOU,Out,RA,5+,15,0.95,7.8
 Bones Hyland,G,MIN,GS,Out,THREES,1+,15,0.95,3.5
-Coby White,G,CHA,MIA,Questionable,AST,2+,15,0.9,4.7
+Coby White,G,CHA,MIA,Out,AST,2+,15,0.9,4.7
 James Harden,G,CLE,WSH,,PTS,10+,15,0.9,21.9
 James Harden,G,CLE,WSH,,PR,15+,15,0.85,26.3
 Julius Randle,F,BKN,NY,,REB,5+,15,0.85,7.5
@@ -262,9 +262,9 @@ Cam Spencer,G,MEM,LAL,,RA,5+,14,0.95,11.1
 Cedric Coward,F,MEM,LAL,,THREES,1+,14,0.9,3.1
 Jamal Murray,G,DEN,IND,,PTS,15+,14,0.95,27.4
 Jrue Holiday,G,POR,DET,,THREES,1+,14,0.95,2.3
-Kel'el Ware,C,MIL,ORL,Questionable,REB,6+,14,0.85,10.4
-Kel'el Ware,C,MIL,ORL,Questionable,PRA,15+,14,0.95,27.7
-Kel'el Ware,C,MIL,ORL,Questionable,RA,5+,14,0.9,12.4
+Kel'el Ware,C,MIL,ORL,,REB,6+,14,0.85,10.4
+Kel'el Ware,C,MIL,ORL,,PRA,15+,14,0.95,27.7
+Kel'el Ware,C,MIL,ORL,,RA,5+,14,0.9,12.4
 Kevin Huerter,G,DET,POR,,PTS,5+,14,0.95,10.1
 Kevin Huerter,G,DET,POR,,AST,2+,14,0.85,4.0
 Kevin Huerter,G,DET,POR,,PRA,10+,14,0.95,17.5
@@ -293,7 +293,7 @@ Joel Embiid,C,PHI,LAC,Out,PR,20+,13,0.9,29.8
 Joel Embiid,C,PHI,LAC,Out,PA,15+,13,0.95,26.0
 Jrue Holiday,G,POR,DET,,PRA,20+,13,0.75,24.5
 Jrue Holiday,G,POR,DET,,PA,15+,13,0.8,20.2
-Jusuf Nurkic,C,UTAH,SAC,Out,AST,2+,13,0.9,6.6
+Jusuf Nurkic,C,UTAH,SAC,Questionable,AST,2+,13,0.9,6.6
 Nickeil Alexander-Walker,G,ATL,SA,,AST,2+,13,0.9,3.3
 Tyler Herro,G,MIL,ORL,,PA,10+,13,0.95,26.5
 Ajay Mitchell,G,OKC,HOU,Out,THREES,1+,12,0.75,1.3
@@ -323,7 +323,7 @@ Franz Wagner,F,ORL,MIL,Out,AST,6+,12,0.9,7.5
 Isaiah Hartenstein,C,OKC,HOU,Out,PRA,15+,12,0.95,24.2
 Karl-Anthony Towns,C,NY,BKN,,PTS,15+,12,0.95,21.0
 Karl-Anthony Towns,C,NY,BKN,,PR,25+,12,0.95,34.0
-Kel'el Ware,C,MIL,ORL,Questionable,PR,15+,12,0.8,26.7
+Kel'el Ware,C,MIL,ORL,,PR,15+,12,0.8,26.7
 Kingston Flemings,G,ATL,SA,,AST,3+,12,0.85,6.6
 Lauri Markkanen,F,UTAH,SAC,,REB,4+,12,0.9,6.5
 Lauri Markkanen,F,UTAH,SAC,,PRA,15+,12,0.95,27.0

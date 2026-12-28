@@ -1,5 +1,6 @@
 player,team,pos
 A.J. Brown,NE,WR
+A.J. Henning,MIA,WR
 AJ Barner,SEA,TE
 AJ Dillon,PHI,RB
 Aaron Jones,MIN,RB
@@ -28,6 +29,7 @@ Anthony Richardson,IND,QB
 Anthony Tyus III,CAR,RB
 Antonio Gibson,NE,RB
 Antonio Williams,WAS,WR
+Antwane Wells Jr.,ATL,WR
 Arian Smith,NYJ,WR
 Ashton Dulin,IND,WR
 Ashton Jeanty,LV,RB
@@ -148,7 +150,7 @@ Cooper Kupp,SEA,WR
 Cooper Rush,ATL,QB
 Corey Kiner,NE,RB
 Courtland Sutton,DEN,WR
-Craig Reynolds,WAS,RB
+Craig Reynolds,TB,RB
 Curtis Samuel,BUF,WR
 Cyrus Allen,KC,WR
 D'Andre Swift,CHI,RB
@@ -167,7 +169,7 @@ Dalton Kincaid,BUF,TE
 Dalton Schultz,HOU,TE
 Dameon Pierce,PHI,RB
 Daniel Bellinger,TEN,TE
-Daniel Jones,IND,QB
+Daniel Jones,ATL,QB
 Dante Pettis,NO,WR
 Dare Ogunbowale,HOU,RB
 Dareke Young,LV,WR
@@ -217,6 +219,7 @@ Dontayvion Wicks,PHI,WR
 Drake Dabney,GB,TE
 Drake London,ATL,WR
 Drake Maye,NE,QB
+Drew Allar,PIT,QB
 Drew Lock,SEA,QB
 Drew Sample,CIN,TE
 Durham Smythe,BAL,TE
@@ -483,6 +486,7 @@ Lewis Bond,HOU,WR
 Lil'Jordan Humphrey,DEN,WR
 Lucas Krull,DEN,TE
 Luke Farrell,SF,TE
+Luke Grimm,LAC,WR
 Luke McCaffrey,WAS,WR
 Luke Musgrave,GB,TE
 Luke Schoonmaker,DAL,TE
@@ -551,6 +555,7 @@ Nick DeGennaro,WAS,WR
 Nick Kallerup,SEA,TE
 Nick Mullens,JAX,QB
 Nick Muse,ATL,TE
+Nick Vannett,BAL,TE
 Nick Westbrook-Ikhine,IND,WR
 Nico Collins,HOU,WR
 Nikko Remigio,HOU,WR
@@ -730,6 +735,7 @@ Van Jefferson,WAS,WR
 Velus Jones Jr.,SEA,RB
 Wan'Dale Robinson,TEN,WR
 Will Dissly,LAC,TE
+Will Howard,PIT,QB
 Will Kacmarek,MIA,TE
 Will Mallory,IND,TE
 Will Shipley,PHI,RB

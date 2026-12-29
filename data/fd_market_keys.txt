@@ -26,11 +26,5 @@ player_kicking_points
 player_anytime_td
 player_first_td
 player_last_td
-odd_even_2h
 winning_margin
-team_total_touchdowns_home
-team_total_touchdowns_away
-totals_field_goals
 first_team_to_punt
-totals_longest_touchdown
-totals_shortest_touchdown

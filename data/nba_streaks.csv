@@ -7,7 +7,7 @@ Nickeil Alexander-Walker,G,ATL,CHI,,PTS,5+,115,1.0,20.3
 Kevin Durant,F,HOU,LAL,,PR,15+,110,1.0,30.0
 Kevin Durant,F,HOU,LAL,,PA,15+,110,1.0,29.2
 Donovan Clingan,C,POR,BKN,Questionable,RA,5+,108,1.0,13.4
-Jaylen Brown,G,PHI,SAC,Questionable,PTS,5+,99,1.0,26.6
+Jaylen Brown,G,PHI,SAC,Out,PTS,5+,99,1.0,26.6
 LeBron James,F,PHI,SAC,Questionable,RA,5+,89,1.0,13.4
 Luka Doncic,G,LAL,HOU,Questionable,RA,5+,89,1.0,15.5
 Trey Murphy III,F,BKN,POR,,PTS,5+,89,1.0,20.3
@@ -228,8 +228,8 @@ Mikel Brown Jr.,G,BKN,POR,,PA,15+,12,0.8,22.7
 Pascal Siakam,F,IND,LAC,Questionable,THREES,1+,12,0.9,2.1
 Pascal Siakam,F,IND,LAC,Questionable,PR,15+,12,0.95,25.7
 Ryan Conwell,G,MIA,DAL,,THREES,1+,12,0.95,2.5
-Tari Eason,F,HOU,LAL,,REB,3+,12,0.95,5.9
-Tari Eason,F,HOU,LAL,,RA,5+,12,0.9,7.8
+Tari Eason,F,HOU,LAL,Questionable,REB,3+,12,0.95,5.9
+Tari Eason,F,HOU,LAL,Questionable,RA,5+,12,0.9,7.8
 Tyrese Maxey,G,PHI,SAC,,PTS,15+,12,0.95,23.7
 Ajay Mitchell,G,OKC,MIL,Out,PTS,10+,11,0.9,17.4
 Ajay Mitchell,G,OKC,MIL,Out,PRA,15+,11,0.9,25.1
@@ -344,9 +344,9 @@ P.J. Washington,F,DAL,MIA,Out,THREES,1+,8,0.9,2.6
 Ryan Kalkbrenner,C,CHA,ORL,,PRA,10+,8,0.75,16.5
 Ryan Kalkbrenner,C,CHA,ORL,,RA,5+,8,0.8,9.2
 Ryan Rollins,G,MIL,OKC,Out,PTS,5+,8,0.9,16.9
-Tari Eason,F,HOU,LAL,,PTS,10+,8,0.7,12.9
-Tari Eason,F,HOU,LAL,,PRA,15+,8,0.75,20.2
-Tari Eason,F,HOU,LAL,,PA,10+,8,0.75,14.5
+Tari Eason,F,HOU,LAL,Questionable,PTS,10+,8,0.7,12.9
+Tari Eason,F,HOU,LAL,Questionable,PRA,15+,8,0.75,20.2
+Tari Eason,F,HOU,LAL,Questionable,PA,10+,8,0.75,14.5
 Tre Jones,G,CHI,ATL,,AST,4+,8,0.9,5.4
 Tre Jones,G,CHI,ATL,,RA,5+,8,0.9,7.8
 Tyrese Haliburton,G,IND,LAC,Out,PTS,10+,8,1.0,19.9

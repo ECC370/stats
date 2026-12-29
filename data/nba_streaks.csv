@@ -86,7 +86,7 @@ Derrick Jones Jr.,F,DEN,MIN,,REB,3+,13,0.85,5.2
 Derrick Jones Jr.,F,DEN,MIN,,PRA,10+,13,0.9,17.7
 Derrick Jones Jr.,F,DEN,MIN,,PR,10+,13,0.9,17.1
 Derrick White,G,BOS,CLE,,PTS,10+,13,0.85,16.2
-Jamison Battle,F,TOR,NO,Questionable,REB,2+,13,0.8,4.7
+Jamison Battle,F,TOR,NO,,REB,2+,13,0.8,4.7
 Meleek Thomas,G,CLE,BOS,,PTS,5+,13,0.95,9.4
 Payton Pritchard,G,BOS,CLE,,THREES,1+,13,0.95,2.2
 Brandin Podziemski,G,GS,PHX,,REB,3+,12,0.9,5.2
@@ -143,10 +143,10 @@ Evan Mobley,C,CLE,BOS,,PA,10+,8,0.95,20.6
 Evan Mobley,C,CLE,BOS,,RA,10+,8,0.8,12.4
 Jaden McDaniels,F,MIN,DEN,,PR,15+,8,0.9,23.4
 James Harden,G,CLE,BOS,,AST,7+,8,0.65,8.1
-Jamison Battle,F,TOR,NO,Questionable,PTS,5+,8,0.85,12.0
-Jamison Battle,F,TOR,NO,Questionable,THREES,1+,8,0.85,2.6
-Jamison Battle,F,TOR,NO,Questionable,PRA,10+,8,0.8,18.0
-Jamison Battle,F,TOR,NO,Questionable,PR,10+,8,0.8,17.2
+Jamison Battle,F,TOR,NO,,PTS,5+,8,0.85,12.0
+Jamison Battle,F,TOR,NO,,THREES,1+,8,0.85,2.6
+Jamison Battle,F,TOR,NO,,PRA,10+,8,0.8,18.0
+Jamison Battle,F,TOR,NO,,PR,10+,8,0.8,17.2
 Jeremiah Fears,G,NO,TOR,,PTS,5+,8,0.95,14.1
 Jeremiah Fears,G,NO,TOR,,PRA,15+,8,0.95,22.9
 Jeremiah Fears,G,NO,TOR,,PR,15+,8,0.8,18.4

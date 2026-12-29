@@ -113,7 +113,7 @@ BAL @ CIN,Joe Burrow,CIN,QB,BAL,,20+ RUSH_YDS,5.0,20,False,89 90 100 92 100 100,
 BAL @ CIN,Joe Burrow,CIN,QB,BAL,,200+ PASS_YDS,1.1,91,False,89 90 100 92 100 100,0 0 0 0 0 0,,4/6,8/10,12/15,80,67,117.0,117 257 217 306 141 300
 BAL @ CIN,Joe Burrow,CIN,QB,BAL,,225+ PASS_YDS,1.227,81,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,117.0,117 257 217 306 141 300
 BAL @ CIN,Joe Burrow,CIN,QB,BAL,,25+ RUSH_YDS,7.4,14,False,89 90 100 92 100 100,0 0 0 0 0 0,,1/6,1/10,1/15,7,17,-1.0,8 -1 20 0 35 -1
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,250+ PASS_YDS,1.417,71,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,117.0,117 257 217 306 141 300
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,250+ PASS_YDS,1.426,70,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,117.0,117 257 217 306 141 300
 BAL @ CIN,Joe Burrow,CIN,QB,BAL,,275+ PASS_YDS,1.8,56,False,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,5/10,7/15,47,33,117.0,117 257 217 306 141 300
 BAL @ CIN,Joe Burrow,CIN,QB,BAL,,278+ PASS_YDS,1.877,53,True,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,5/10,7/15,47,33,117.0,117 257 217 306 141 300
 BAL @ CIN,Joe Burrow,CIN,QB,BAL,,3+ PASS_TD,1.98,51,True,89 90 100 92 100 100,0 0 0 0 0 0,,1/6,5/10,7/15,47,17,0.0,4 2 0 0 1 2
@@ -125,7 +125,7 @@ BAL @ CIN,Joe Burrow,CIN,QB,BAL,,375+ PASS_YDS,8.5,12,False,89 90 100 92 100 100
 BAL @ CIN,Joe Burrow,CIN,QB,BAL,,4+ PASS_TD,4.2,24,False,89 90 100 92 100 100,0 0 0 0 0 0,,1/6,4/10,5/15,33,17,0.0,4 2 0 0 1 2
 BAL @ CIN,Joe Burrow,CIN,QB,BAL,,400+ PASS_YDS,13.0,8,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,2/10,3/15,20,0,117.0,117 257 217 306 141 300
 BAL @ CIN,Joe Burrow,CIN,QB,BAL,,5+ PASS_TD,10.2,10,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,1/10,1/15,7,0,0.0,4 2 0 0 1 2
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,5+ RUSH_YDS,1.625,62,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,11/15,73,50,-1.0,8 -1 20 0 35 -1
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,5+ RUSH_YDS,1.617,62,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,11/15,73,50,-1.0,8 -1 20 0 35 -1
 BAL @ CIN,Joe Burrow,CIN,QB,BAL,,7+ RUSH_YDS,1.877,53,True,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,-1.0,8 -1 20 0 35 -1
 BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),1+ REC,1.056,95,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",6/6,10/10,14/15,93,100,1.0,1 6 3 2 4 5
 BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),10+ REC_YDS,1.435,70,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,7/10,10/15,67,83,1.0,1 39 15 24 27 34
@@ -232,7 +232,7 @@ BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),7+ REC,2.2,45,True,80 89 77 84 88 88,
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (8),70+ REC_YDS,1.649,61,False,80 89 77 84 88 88,10 10 9 7 11 7,,4/6,5/10,8/14,57,67,0.0,59 44 104 110 97 74
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (8),77+ REC_YDS,1.877,53,True,80 89 77 84 88 88,10 10 9 7 11 7,,3/6,4/10,7/14,50,50,0.0,59 44 104 110 97 74
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),8+ REC,3.1,32,False,80 89 77 84 88 88,10 10 9 7 11 7,,1/6,2/10,4/14,29,17,0.0,5 6 4 5 8 6
-BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (8),80+ REC_YDS,2.0,50,False,80 89 77 84 88 88,10 10 9 7 11 7,,3/6,4/10,7/14,50,50,0.0,59 44 104 110 97 74
+BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (8),80+ REC_YDS,1.98,51,False,80 89 77 84 88 88,10 10 9 7 11 7,,3/6,4/10,7/14,50,50,0.0,59 44 104 110 97 74
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),9+ REC,4.5,22,False,80 89 77 84 88 88,10 10 9 7 11 7,,0/6,0/10,0/14,0,0,0.0,5 6 4 5 8 6
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (8),90+ REC_YDS,2.48,40,False,80 89 77 84 88 88,10 10 9 7 11 7,,3/6,4/10,6/14,43,50,0.0,59 44 104 110 97 74
 NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,9.5 (25),10+ REC,6.8,15,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",1/6,1/10,2/14,14,17,3.0,3 10 6 7 5 4
@@ -243,260 +243,270 @@ NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,9.5 (25),12+ REC,13.8,7,False,42 86 86 86
 NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),125+ REC_YDS,7.8,13,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",1/6,2/10,3/14,21,17,34.0,34 92 61 146 37 98
 NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),150+ REC_YDS,13.8,7,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",0/6,1/10,1/14,7,0,34.0,34 92 61 146 37 98
 NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),30+ REC_YDS,1.083,92,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",6/6,10/10,13/14,93,100,34.0,34 92 61 146 37 98
-NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,9.5 (25),4+ REC,1.133,88,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",5/6,9/10,13/14,93,83,3.0,3 10 6 7 5 4
-NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),40+ REC_YDS,1.204,83,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",4/6,8/10,11/14,79,67,34.0,34 92 61 146 37 98
+NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,9.5 (25),4+ REC,1.125,89,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",5/6,9/10,13/14,93,83,3.0,3 10 6 7 5 4
+NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),40+ REC_YDS,1.2,83,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",4/6,8/10,11/14,79,67,34.0,34 92 61 146 37 98
 NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,9.5 (25),5+ REC,1.303,77,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",4/6,8/10,11/14,79,67,3.0,3 10 6 7 5 4
-NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),50+ REC_YDS,1.37,73,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",4/6,7/10,10/14,71,67,34.0,34 92 61 146 37 98
-NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,9.5 (25),6+ REC,1.602,62,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",3/6,7/10,10/14,71,50,3.0,3 10 6 7 5 4
+NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),50+ REC_YDS,1.364,73,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",4/6,7/10,10/14,71,67,34.0,34 92 61 146 37 98
+NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,9.5 (25),6+ REC,1.617,62,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",3/6,7/10,10/14,71,50,3.0,3 10 6 7 5 4
 NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),60+ REC_YDS,1.602,62,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",4/6,7/10,10/14,71,67,34.0,34 92 61 146 37 98
 NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),68+ REC_YDS,1.885,53,True,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",3/6,6/10,8/14,57,50,34.0,34 92 61 146 37 98
 NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,9.5 (25),7+ REC,2.16,46,True,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",2/6,5/10,8/14,57,33,3.0,3 10 6 7 5 4
 NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),70+ REC_YDS,1.962,51,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",3/6,5/10,7/14,50,50,34.0,34 92 61 146 37 98
 NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,9.5 (25),8+ REC,3.0,33,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",1/6,3/10,6/14,43,17,3.0,3 10 6 7 5 4
-NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),80+ REC_YDS,2.44,41,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",3/6,5/10,6/14,43,50,34.0,34 92 61 146 37 98
-NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,9.5 (25),9+ REC,4.5,22,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",1/6,2/10,4/14,29,17,3.0,3 10 6 7 5 4
+NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),80+ REC_YDS,2.46,41,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",3/6,5/10,6/14,43,50,34.0,34 92 61 146 37 98
+NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,9.5 (25),9+ REC,4.2,24,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",1/6,2/10,4/14,29,17,3.0,3 10 6 7 5 4
 NYG @ DET,Amon-Ra St. Brown,DET,WR,NYG,155.2 (10),90+ REC_YDS,3.1,32,False,42 86 86 86 79 66,3 13 9 10 6 5,"GAME STATUS: Questionable; snaps down (79% to 64%); snaps crashed last game (42% vs usual 84%), check for in game injury or benching",3/6,4/10,5/14,36,50,34.0,34 92 61 146 37 98
 NYG @ DET,Cam Skattebo,NYG,RB,DET,6.5 (1),1+ REC,1.25,80,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),6/6,10/10,10/11,91,100,1.0,1 1 1 3 3 1
-NYG @ DET,Cam Skattebo,NYG,RB,DET,58.5 (1),10+ REC_YDS,2.18,46,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),3/6,6/10,6/11,55,50,-3.0,5 7 10 14 44 -3
-NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),100+ RUSH_YDS,9.8,10,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),2/6,2/10,2/11,18,33,34.0,117 45 53 34 78 124
+NYG @ DET,Cam Skattebo,NYG,RB,DET,58.5 (1),10+ REC_YDS,2.16,46,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),3/6,6/10,6/11,55,50,-3.0,5 7 10 14 44 -3
+NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),100+ RUSH_YDS,9.5,11,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),2/6,2/10,2/11,18,33,34.0,117 45 53 34 78 124
 NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),110+ RUSH_YDS,13.0,8,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),2/6,2/10,2/11,18,33,34.0,117 45 53 34 78 124
 NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),125+ RUSH_YDS,18.0,6,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),0/6,0/10,0/11,0,0,34.0,117 45 53 34 78 124
 NYG @ DET,Cam Skattebo,NYG,RB,DET,58.5 (1),15+ REC_YDS,2.98,34,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),1/6,3/10,3/11,27,17,-3.0,5 7 10 14 44 -3
+NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),15+ RUSH_YDS,1.056,95,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),6/6,10/10,11/11,100,100,34.0,117 45 53 34 78 124
 NYG @ DET,Cam Skattebo,NYG,RB,DET,6.5 (1),2+ REC,2.12,47,True,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),2/6,5/10,5/11,45,33,1.0,1 1 1 3 3 1
 NYG @ DET,Cam Skattebo,NYG,RB,DET,58.5 (1),20+ REC_YDS,4.1,24,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),1/6,2/10,2/11,18,17,-3.0,5 7 10 14 44 -3
-NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),20+ RUSH_YDS,1.118,89,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),6/6,10/10,11/11,100,100,34.0,117 45 53 34 78 124
+NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),20+ RUSH_YDS,1.125,89,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),6/6,10/10,11/11,100,100,34.0,117 45 53 34 78 124
 NYG @ DET,Cam Skattebo,NYG,RB,DET,58.5 (1),25+ REC_YDS,5.5,18,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),1/6,2/10,2/11,18,17,-3.0,5 7 10 14 44 -3
 NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),25+ RUSH_YDS,1.213,82,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),6/6,10/10,11/11,100,100,34.0,117 45 53 34 78 124
 NYG @ DET,Cam Skattebo,NYG,RB,DET,6.5 (1),3+ REC,4.5,22,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),2/6,4/10,4/11,36,33,1.0,1 1 1 3 3 1
 NYG @ DET,Cam Skattebo,NYG,RB,DET,58.5 (1),30+ REC_YDS,7.3,14,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),1/6,2/10,2/11,18,17,-3.0,5 7 10 14 44 -3
 NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),30+ RUSH_YDS,1.323,76,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),6/6,10/10,11/11,100,100,34.0,117 45 53 34 78 124
-NYG @ DET,Cam Skattebo,NYG,RB,DET,6.5 (1),4+ REC,9.0,11,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),0/6,1/10,1/11,9,0,1.0,1 1 1 3 3 1
+NYG @ DET,Cam Skattebo,NYG,RB,DET,6.5 (1),4+ REC,9.8,10,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),0/6,1/10,1/11,9,0,1.0,1 1 1 3 3 1
 NYG @ DET,Cam Skattebo,NYG,RB,DET,58.5 (1),40+ REC_YDS,10.2,10,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),1/6,2/10,2/11,18,17,-3.0,5 7 10 14 44 -3
 NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),40+ RUSH_YDS,1.633,61,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),5/6,8/10,9/11,82,83,34.0,117 45 53 34 78 124
 NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),45+ RUSH_YDS,1.885,53,True,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),5/6,8/10,9/11,82,83,34.0,117 45 53 34 78 124
 NYG @ DET,Cam Skattebo,NYG,RB,DET,58.5 (1),5+ REC_YDS,1.538,65,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),5/6,9/10,9/11,82,83,-3.0,5 7 10 14 44 -3
 NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),50+ RUSH_YDS,2.16,46,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),4/6,7/10,8/11,73,67,34.0,117 45 53 34 78 124
-NYG @ DET,Cam Skattebo,NYG,RB,DET,122.3 (19),57+ RR_YDS,1.87,53,True,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),4/6,7/10,8/11,73,67,48.0,122 52 63 48 122 121
-NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),60+ RUSH_YDS,2.94,34,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),3/6,4/10,5/11,45,50,34.0,117 45 53 34 78 124
+NYG @ DET,Cam Skattebo,NYG,RB,DET,122.3 (19),57+ RR_YDS,1.885,53,True,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),4/6,7/10,8/11,73,67,48.0,122 52 63 48 122 121
+NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),60+ RUSH_YDS,2.88,35,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),3/6,4/10,5/11,45,50,34.0,117 45 53 34 78 124
 NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),70+ RUSH_YDS,3.9,26,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),3/6,3/10,4/11,36,50,34.0,117 45 53 34 78 124
 NYG @ DET,Cam Skattebo,NYG,RB,DET,58.5 (1),8+ REC_YDS,1.885,53,True,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),3/6,7/10,7/11,64,50,-3.0,5 7 10 14 44 -3
 NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),80+ RUSH_YDS,5.1,20,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),2/6,2/10,3/11,27,33,34.0,117 45 53 34 78 124
 NYG @ DET,Cam Skattebo,NYG,RB,DET,63.8 (30),90+ RUSH_YDS,7.3,14,False,59 48 54 84 89 56,1 1 1 7 4 1,snaps down (71% to 54%); targets down (3.2 to 1.0); teammates out: Darnell Mooney (WR),2/6,2/10,2/11,18,33,34.0,117 45 53 34 78 124
 NYG @ DET,Isaiah Likely,NYG,TE,DET,5.3 (9),10+ REC,13.0,8,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),0/6,1/10,1/14,7,0,1.0,2 7 7 1 1 9
-NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),100+ REC_YDS,7.4,14,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,1/10,1/14,7,17,12.0,20 66 57 30 35 127
-NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),110+ REC_YDS,9.8,10,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,1/10,1/14,7,17,12.0,20 66 57 30 35 127
-NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),125+ REC_YDS,15.0,7,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,1/10,1/14,7,17,12.0,20 66 57 30 35 127
+NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),100+ REC_YDS,7.8,13,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,1/10,1/14,7,17,12.0,20 66 57 30 35 127
+NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),110+ REC_YDS,10.2,10,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,1/10,1/14,7,17,12.0,20 66 57 30 35 127
+NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),125+ REC_YDS,16.0,6,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,1/10,1/14,7,17,12.0,20 66 57 30 35 127
 NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),20+ REC_YDS,1.071,93,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),6/6,9/10,12/14,86,100,12.0,20 66 57 30 35 127
 NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),25+ REC_YDS,1.133,88,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),5/6,8/10,11/14,79,83,12.0,20 66 57 30 35 127
 NYG @ DET,Isaiah Likely,NYG,TE,DET,5.3 (9),3+ REC,1.111,90,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),3/6,6/10,9/14,64,50,1.0,2 7 7 1 1 9
 NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),30+ REC_YDS,1.204,83,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),5/6,8/10,11/14,79,83,12.0,20 66 57 30 35 127
 NYG @ DET,Isaiah Likely,NYG,TE,DET,5.3 (9),4+ REC,1.313,76,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),3/6,6/10,9/14,64,50,1.0,2 7 7 1 1 9
-NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),40+ REC_YDS,1.408,71,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),3/6,6/10,8/14,57,50,12.0,20 66 57 30 35 127
+NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),40+ REC_YDS,1.417,71,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),3/6,6/10,8/14,57,50,12.0,20 66 57 30 35 127
 NYG @ DET,Isaiah Likely,NYG,TE,DET,5.3 (9),5+ REC,1.676,60,True,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),3/6,6/10,9/14,64,50,1.0,2 7 7 1 1 9
 NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),50+ REC_YDS,1.735,58,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),3/6,6/10,8/14,57,50,12.0,20 66 57 30 35 127
 NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),53+ REC_YDS,1.885,53,True,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),3/6,6/10,8/14,57,50,12.0,20 66 57 30 35 127
-NYG @ DET,Isaiah Likely,NYG,TE,DET,5.3 (9),6+ REC,2.36,42,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),3/6,5/10,7/14,50,50,1.0,2 7 7 1 1 9
-NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),60+ REC_YDS,2.24,45,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),2/6,4/10,6/14,43,33,12.0,20 66 57 30 35 127
+NYG @ DET,Isaiah Likely,NYG,TE,DET,5.3 (9),6+ REC,2.38,42,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),3/6,5/10,7/14,50,50,1.0,2 7 7 1 1 9
+NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),60+ REC_YDS,2.26,44,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),2/6,4/10,6/14,43,33,12.0,20 66 57 30 35 127
 NYG @ DET,Isaiah Likely,NYG,TE,DET,5.3 (9),7+ REC,3.5,29,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),3/6,4/10,6/14,43,50,1.0,2 7 7 1 1 9
-NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),70+ REC_YDS,2.94,34,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,3/10,4/14,29,17,12.0,20 66 57 30 35 127
+NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),70+ REC_YDS,2.98,34,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,3/10,4/14,29,17,12.0,20 66 57 30 35 127
 NYG @ DET,Isaiah Likely,NYG,TE,DET,5.3 (9),8+ REC,5.3,19,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,2/10,3/14,21,17,1.0,2 7 7 1 1 9
-NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),80+ REC_YDS,4.0,25,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,3/10,3/14,21,17,12.0,20 66 57 30 35 127
+NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),80+ REC_YDS,4.1,24,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,3/10,3/14,21,17,12.0,20 66 57 30 35 127
 NYG @ DET,Isaiah Likely,NYG,TE,DET,5.3 (9),9+ REC,8.5,12,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,2/10,2/14,14,17,1.0,2 7 7 1 1 9
 NYG @ DET,Isaiah Likely,NYG,TE,DET,45.0 (23),90+ REC_YDS,5.5,18,False,85 82 79 79 76 88,5 12 11 2 3 11,teammates out: Darnell Mooney (WR),1/6,3/10,3/14,21,17,12.0,20 66 57 30 35 127
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,1+ PASS_TD,1.238,81,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),6/6,7/10,7/10,70,100,0.0,1 1 2 1 1 1
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,10+ RUSH_YDS,1.5,67,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,-8.0,-8 35 5 -1 33 34
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,14+ RUSH_YDS,1.885,53,True,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,-8.0,-8 35 5 -1 33 34
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,15+ RUSH_YDS,2.0,50,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,-8.0,-8 35 5 -1 33 34
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,1+ PASS_TD,1.222,82,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),6/6,7/10,7/10,70,100,0.0,1 1 2 1 1 1
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,10+ RUSH_YDS,1.435,70,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,-8.0,-8 35 5 -1 33 34
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,15+ RUSH_YDS,1.885,53,True,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,-8.0,-8 35 5 -1 33 34
 NYG @ DET,J.J. McCarthy,NYG,QB,DET,,150+ PASS_YDS,1.1,91,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),5/6,7/10,7/10,70,83,0.0,133 166 238 268 173 293
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,175+ PASS_YDS,1.227,81,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,0.0,133 166 238 268 173 293
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,2+ PASS_TD,2.36,42,True,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),1/6,1/10,1/10,10,17,0.0,1 1 2 1 1 1
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,20+ RUSH_YDS,2.74,36,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,-8.0,-8 35 5 -1 33 34
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,200+ PASS_YDS,1.455,69,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,0.0,133 166 238 268 173 293
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,175+ PASS_YDS,1.238,81,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,0.0,133 166 238 268 173 293
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,2+ PASS_TD,2.3,43,True,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),1/6,1/10,1/10,10,17,0.0,1 1 2 1 1 1
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,20+ RUSH_YDS,2.52,40,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,-8.0,-8 35 5 -1 33 34
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,200+ PASS_YDS,1.465,68,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,0.0,133 166 238 268 173 293
 NYG @ DET,J.J. McCarthy,NYG,QB,DET,,225+ PASS_YDS,1.885,53,True,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,5/10,5/10,50,50,0.0,133 166 238 268 173 293
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,25+ RUSH_YDS,3.8,26,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,4/10,4/10,40,50,-8.0,-8 35 5 -1 33 34
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,250+ PASS_YDS,2.58,39,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),2/6,3/10,3/10,30,33,0.0,133 166 238 268 173 293
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,25+ RUSH_YDS,3.35,30,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,4/10,4/10,40,50,-8.0,-8 35 5 -1 33 34
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,250+ PASS_YDS,2.54,39,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),2/6,3/10,3/10,30,33,0.0,133 166 238 268 173 293
 NYG @ DET,J.J. McCarthy,NYG,QB,DET,,275+ PASS_YDS,3.7,27,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),1/6,1/10,1/10,10,17,0.0,133 166 238 268 173 293
 NYG @ DET,J.J. McCarthy,NYG,QB,DET,,3+ PASS_TD,6.2,16,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),0/6,0/10,0/10,0,0,0.0,1 1 2 1 1 1
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,30+ RUSH_YDS,5.1,20,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,3/10,3/10,30,50,-8.0,-8 35 5 -1 33 34
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,30+ RUSH_YDS,4.6,22,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),3/6,3/10,3/10,30,50,-8.0,-8 35 5 -1 33 34
 NYG @ DET,J.J. McCarthy,NYG,QB,DET,,300+ PASS_YDS,5.7,18,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),0/6,0/10,0/10,0,0,0.0,133 166 238 268 173 293
 NYG @ DET,J.J. McCarthy,NYG,QB,DET,,325+ PASS_YDS,8.5,12,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),0/6,0/10,0/10,0,0,0.0,133 166 238 268 173 293
 NYG @ DET,J.J. McCarthy,NYG,QB,DET,,350+ PASS_YDS,13.0,8,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),0/6,0/10,0/10,0,0,0.0,133 166 238 268 173 293
 NYG @ DET,J.J. McCarthy,NYG,QB,DET,,4+ PASS_TD,16.0,6,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),0/6,0/10,0/10,0,0,0.0,1 1 2 1 1 1
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,40+ RUSH_YDS,9.8,10,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),0/6,0/10,0/10,0,0,-8.0,-8 35 5 -1 33 34
-NYG @ DET,J.J. McCarthy,NYG,QB,DET,,5+ RUSH_YDS,1.213,82,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),4/6,6/10,6/10,60,67,-8.0,-8 35 5 -1 33 34
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),10+ REC,13.8,7,False,86 59 75 74 69 68,4 5 5 5 8 1,,0/6,0/10,0/13,0,0,0.0,3 5 5 4 7 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),10+ REC_YDS,1.069,94,False,86 59 75 74 69 68,4 5 5 5 8 1,,5/6,9/10,12/13,92,83,0.0,19 91 47 20 99 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),100+ REC_YDS,13.8,7,False,86 59 75 74 69 68,4 5 5 5 8 1,,0/6,0/10,0/13,0,0,0.0,19 91 47 20 99 0
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,40+ RUSH_YDS,8.5,12,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),0/6,0/10,0/10,0,0,-8.0,-8 35 5 -1 33 34
+NYG @ DET,J.J. McCarthy,NYG,QB,DET,,5+ RUSH_YDS,1.172,85,False,97 97 95 95 93 95,0 0 0 0 0 0,teammates out: Darnell Mooney (WR),4/6,6/10,6/10,60,67,-8.0,-8 35 5 -1 33 34
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),10+ REC,15.0,7,False,86 59 75 74 69 68,4 5 5 5 8 1,,0/6,0/10,0/13,0,0,0.0,3 5 5 4 7 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),10+ REC_YDS,1.083,92,False,86 59 75 74 69 68,4 5 5 5 8 1,,5/6,9/10,12/13,92,83,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),100+ REC_YDS,16.0,6,False,86 59 75 74 69 68,4 5 5 5 8 1,,0/6,0/10,0/13,0,0,0.0,19 91 47 20 99 0
 NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),100+ RUSH_YDS,1.735,58,False,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,6/10,7/13,54,50,34.0,133 34 205 98 153 74
 NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),104+ RUSH_YDS,1.885,53,True,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,6/10,7/13,54,50,34.0,133 34 205 98 153 74
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),110+ RUSH_YDS,2.12,47,False,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,6/10,7/13,54,50,34.0,133 34 205 98 153 74
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),110+ RUSH_YDS,2.1,48,False,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,6/10,7/13,54,50,34.0,133 34 205 98 153 74
 NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),125+ RUSH_YDS,2.94,34,False,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,5/10,6/13,46,50,34.0,133 34 205 98 153 74
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,137.0 (9),145+ RR_YDS,1.885,53,True,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,5/10,7/13,54,50,74.0,152 125 252 118 252 74
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),15+ REC_YDS,1.154,87,False,86 59 75 74 69 68,4 5 5 5 8 1,,5/6,9/10,12/13,92,83,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,137.0 (9),143+ RR_YDS,1.885,53,True,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,6/10,8/13,62,50,74.0,152 125 252 118 252 74
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),15+ REC_YDS,1.172,85,False,86 59 75 74 69 68,4 5 5 5 8 1,,5/6,9/10,12/13,92,83,0.0,19 91 47 20 99 0
 NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),150+ RUSH_YDS,5.3,19,False,86 59 75 74 69 68,4 5 5 5 8 1,,2/6,4/10,5/13,38,33,34.0,133 34 205 98 153 74
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),175+ RUSH_YDS,10.2,10,False,86 59 75 74 69 68,4 5 5 5 8 1,,1/6,1/10,1/13,8,17,34.0,133 34 205 98 153 74
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),20+ REC_YDS,1.256,80,False,86 59 75 74 69 68,4 5 5 5 8 1,,4/6,7/10,10/13,77,67,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),175+ RUSH_YDS,9.8,10,False,86 59 75 74 69 68,4 5 5 5 8 1,,1/6,1/10,1/13,8,17,34.0,133 34 205 98 153 74
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),2+ REC,1.056,95,False,86 59 75 74 69 68,4 5 5 5 8 1,,5/6,9/10,12/13,92,83,0.0,3 5 5 4 7 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),20+ REC_YDS,1.303,77,False,86 59 75 74 69 68,4 5 5 5 8 1,,4/6,7/10,10/13,77,67,0.0,19 91 47 20 99 0
 NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),200+ RUSH_YDS,18.0,6,False,86 59 75 74 69 68,4 5 5 5 8 1,,1/6,1/10,1/13,8,17,34.0,133 34 205 98 153 74
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),25+ REC_YDS,1.4,71,False,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,6/10,9/13,69,50,0.0,19 91 47 20 99 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),3+ REC,1.204,83,False,86 59 75 74 69 68,4 5 5 5 8 1,,5/6,8/10,11/13,85,83,0.0,3 5 5 4 7 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),30+ REC_YDS,1.581,63,False,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,5/10,8/13,62,50,0.0,19 91 47 20 99 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),36+ REC_YDS,1.885,53,True,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,4/10,6/13,46,50,0.0,19 91 47 20 99 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),4+ REC,1.476,68,False,86 59 75 74 69 68,4 5 5 5 8 1,,4/6,7/10,10/13,77,67,0.0,3 5 5 4 7 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),40+ REC_YDS,2.1,48,False,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,4/10,6/13,46,50,0.0,19 91 47 20 99 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),5+ REC,2.06,49,True,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,5/10,8/13,62,50,0.0,3 5 5 4 7 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),50+ REC_YDS,2.88,35,False,86 59 75 74 69 68,4 5 5 5 8 1,,2/6,3/10,5/13,38,33,0.0,19 91 47 20 99 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),6+ REC,2.94,34,False,86 59 75 74 69 68,4 5 5 5 8 1,,1/6,1/10,3/13,23,17,0.0,3 5 5 4 7 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),60+ REC_YDS,4.1,24,False,86 59 75 74 69 68,4 5 5 5 8 1,,2/6,2/10,4/13,31,33,0.0,19 91 47 20 99 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),60+ RUSH_YDS,1.083,92,False,86 59 75 74 69 68,4 5 5 5 8 1,,5/6,8/10,10/13,77,83,34.0,133 34 205 98 153 74
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),7+ REC,4.5,22,False,86 59 75 74 69 68,4 5 5 5 8 1,,1/6,1/10,2/13,15,17,0.0,3 5 5 4 7 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),70+ REC_YDS,5.7,18,False,86 59 75 74 69 68,4 5 5 5 8 1,,2/6,2/10,2/13,15,33,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),25+ REC_YDS,1.444,69,False,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,6/10,9/13,69,50,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),3+ REC,1.227,81,False,86 59 75 74 69 68,4 5 5 5 8 1,,5/6,8/10,11/13,85,83,0.0,3 5 5 4 7 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),30+ REC_YDS,1.658,60,False,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,5/10,8/13,62,50,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),34+ REC_YDS,1.885,53,True,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,4/10,6/13,46,50,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),4+ REC,1.538,65,False,86 59 75 74 69 68,4 5 5 5 8 1,,4/6,7/10,10/13,77,67,0.0,3 5 5 4 7 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),40+ REC_YDS,2.26,44,False,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,4/10,6/13,46,50,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),5+ REC,2.16,46,True,86 59 75 74 69 68,4 5 5 5 8 1,,3/6,5/10,8/13,62,50,0.0,3 5 5 4 7 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),50+ REC_YDS,3.2,31,False,86 59 75 74 69 68,4 5 5 5 8 1,,2/6,3/10,5/13,38,33,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),6+ REC,3.1,32,False,86 59 75 74 69 68,4 5 5 5 8 1,,1/6,1/10,3/13,23,17,0.0,3 5 5 4 7 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),60+ REC_YDS,4.2,24,False,86 59 75 74 69 68,4 5 5 5 8 1,,2/6,2/10,4/13,31,33,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),60+ RUSH_YDS,1.091,92,False,86 59 75 74 69 68,4 5 5 5 8 1,,5/6,8/10,10/13,77,83,34.0,133 34 205 98 153 74
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),7+ REC,4.7,21,False,86 59 75 74 69 68,4 5 5 5 8 1,,1/6,1/10,2/13,15,17,0.0,3 5 5 4 7 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),70+ REC_YDS,6.2,16,False,86 59 75 74 69 68,4 5 5 5 8 1,,2/6,2/10,2/13,15,33,0.0,19 91 47 20 99 0
 NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),70+ RUSH_YDS,1.172,85,False,86 59 75 74 69 68,4 5 5 5 8 1,,5/6,8/10,10/13,77,83,34.0,133 34 205 98 153 74
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),8+ REC,6.8,15,False,86 59 75 74 69 68,4 5 5 5 8 1,,0/6,0/10,0/13,0,0,0.0,3 5 5 4 7 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),80+ REC_YDS,7.8,13,False,86 59 75 74 69 68,4 5 5 5 8 1,,2/6,2/10,2/13,15,33,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),8+ REC,7.3,14,False,86 59 75 74 69 68,4 5 5 5 8 1,,0/6,0/10,0/13,0,0,0.0,3 5 5 4 7 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),80+ REC_YDS,8.5,12,False,86 59 75 74 69 68,4 5 5 5 8 1,,2/6,2/10,2/13,15,33,0.0,19 91 47 20 99 0
 NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),80+ RUSH_YDS,1.303,77,False,86 59 75 74 69 68,4 5 5 5 8 1,,4/6,7/10,9/13,69,67,34.0,133 34 205 98 153 74
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),9+ REC,9.8,10,False,86 59 75 74 69 68,4 5 5 5 8 1,,0/6,0/10,0/13,0,0,0.0,3 5 5 4 7 0
-NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),90+ REC_YDS,10.2,10,False,86 59 75 74 69 68,4 5 5 5 8 1,,2/6,2/10,2/13,15,33,0.0,19 91 47 20 99 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,4.3 (10),9+ REC,10.2,10,False,86 59 75 74 69 68,4 5 5 5 8 1,,0/6,0/10,0/13,0,0,0.0,3 5 5 4 7 0
+NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,36.2 (10),90+ REC_YDS,12.0,8,False,86 59 75 74 69 68,4 5 5 5 8 1,,2/6,2/10,2/13,15,33,0.0,19 91 47 20 99 0
 NYG @ DET,Jahmyr Gibbs,DET,RB,NYG,100.8 (12),90+ RUSH_YDS,1.476,68,False,86 59 75 74 69 68,4 5 5 5 8 1,,4/6,7/10,9/13,69,67,34.0,133 34 205 98 153 74
-NYG @ DET,Jalin Hyatt,NYG,WR,DET,13.5 (4),1+ REC,1.758,57,True,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",1/4,1/4,1/4,25,25,0.0,0 0 1 0
-NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),10+ REC_YDS,2.62,38,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
-NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),15+ REC_YDS,3.35,30,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
-NYG @ DET,Jalin Hyatt,NYG,WR,DET,13.5 (4),2+ REC,3.8,26,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 1 0
+NYG @ DET,Jalin Hyatt,NYG,WR,DET,13.5 (4),1+ REC,1.676,60,True,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",1/4,1/4,1/4,25,25,0.0,0 0 1 0
+NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),10+ REC_YDS,2.52,40,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
+NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),15+ REC_YDS,3.25,31,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
+NYG @ DET,Jalin Hyatt,NYG,WR,DET,13.5 (4),2+ REC,3.4,29,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 1 0
 NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),20+ REC_YDS,4.2,24,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
 NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),25+ REC_YDS,5.3,19,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
-NYG @ DET,Jalin Hyatt,NYG,WR,DET,13.5 (4),3+ REC,7.3,14,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 1 0
-NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),30+ REC_YDS,6.8,15,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
-NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),40+ REC_YDS,9.8,10,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
-NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),5+ REC_YDS,1.98,51,True,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
-NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),10+ REC,12.0,8,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,1.0,6 6 1 6 4 4
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),100+ REC_YDS,3.3,30,False,79 89 72 93 78 79,8 10 2 9 4 7,,1/6,1/10,2/14,14,17,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),11+ REC,16.0,6,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,1.0,6 6 1 6 4 4
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),110+ REC_YDS,4.1,24,False,79 89 72 93 78 79,8 10 2 9 4 7,,1/6,1/10,1/14,7,17,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),125+ REC_YDS,5.7,18,False,79 89 72 93 78 79,8 10 2 9 4 7,,1/6,1/10,1/14,7,17,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),150+ REC_YDS,9.5,11,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),175+ REC_YDS,13.8,7,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),25+ REC_YDS,1.083,92,False,79 89 72 93 78 79,8 10 2 9 4 7,,6/6,10/10,14/14,100,100,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),3+ REC,1.172,85,False,79 89 72 93 78 79,8 10 2 9 4 7,,5/6,7/10,10/14,71,83,1.0,6 6 1 6 4 4
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),30+ REC_YDS,1.133,88,False,79 89 72 93 78 79,8 10 2 9 4 7,,5/6,9/10,13/14,93,83,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),4+ REC,1.426,70,False,79 89 72 93 78 79,8 10 2 9 4 7,,5/6,7/10,10/14,71,83,1.0,6 6 1 6 4 4
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),40+ REC_YDS,1.25,80,False,79 89 72 93 78 79,8 10 2 9 4 7,,5/6,8/10,11/14,79,83,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),5+ REC,1.893,53,True,79 89 72 93 78 79,8 10 2 9 4 7,,3/6,4/10,5/14,36,50,1.0,6 6 1 6 4 4
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),50+ REC_YDS,1.4,71,False,79 89 72 93 78 79,8 10 2 9 4 7,,5/6,7/10,8/14,57,83,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),6+ REC,2.72,37,False,79 89 72 93 78 79,8 10 2 9 4 7,,3/6,3/10,4/14,29,50,1.0,6 6 1 6 4 4
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),60+ REC_YDS,1.602,62,False,79 89 72 93 78 79,8 10 2 9 4 7,,4/6,6/10,7/14,50,67,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),69+ REC_YDS,1.885,53,True,79 89 72 93 78 79,8 10 2 9 4 7,,3/6,5/10,6/14,43,50,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),7+ REC,3.9,26,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,1.0,6 6 1 6 4 4
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),70+ REC_YDS,1.909,52,False,79 89 72 93 78 79,8 10 2 9 4 7,,3/6,5/10,6/14,43,50,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),8+ REC,5.9,17,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,1.0,6 6 1 6 4 4
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),80+ REC_YDS,2.28,44,False,79 89 72 93 78 79,8 10 2 9 4 7,,2/6,3/10,4/14,29,33,28.0,78 132 28 68 93 50
-NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),9+ REC,8.5,12,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,1.0,6 6 1 6 4 4
-NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),90+ REC_YDS,2.74,36,False,79 89 72 93 78 79,8 10 2 9 4 7,,2/6,3/10,4/14,29,33,28.0,78 132 28 68 93 50
+NYG @ DET,Jalin Hyatt,NYG,WR,DET,13.5 (4),3+ REC,6.8,15,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 1 0
+NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),30+ REC_YDS,7.3,14,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
+NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),40+ REC_YDS,10.2,10,False,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
+NYG @ DET,Jalin Hyatt,NYG,WR,DET,135.2 (23),5+ REC_YDS,1.885,53,True,41 0 9 13,1 0 2 1,"3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/4,0/4,0/4,0,0,0.0,0 0 4 0
+NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),10+ REC,15.0,7,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,1.0,6 6 1 6 4 4
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),100+ REC_YDS,3.8,26,False,79 89 72 93 78 79,8 10 2 9 4 7,,1/6,1/10,2/14,14,17,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),110+ REC_YDS,4.7,21,False,79 89 72 93 78 79,8 10 2 9 4 7,,1/6,1/10,1/14,7,17,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),125+ REC_YDS,6.5,15,False,79 89 72 93 78 79,8 10 2 9 4 7,,1/6,1/10,1/14,7,17,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),150+ REC_YDS,10.2,10,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),175+ REC_YDS,16.0,6,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),2+ REC,1.063,94,False,79 89 72 93 78 79,8 10 2 9 4 7,,5/6,8/10,12/14,86,83,1.0,6 6 1 6 4 4
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),20+ REC_YDS,1.071,93,False,79 89 72 93 78 79,8 10 2 9 4 7,,6/6,10/10,14/14,100,100,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),25+ REC_YDS,1.118,89,False,79 89 72 93 78 79,8 10 2 9 4 7,,6/6,10/10,14/14,100,100,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),3+ REC,1.238,81,False,79 89 72 93 78 79,8 10 2 9 4 7,,5/6,7/10,10/14,71,83,1.0,6 6 1 6 4 4
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),30+ REC_YDS,1.172,85,False,79 89 72 93 78 79,8 10 2 9 4 7,,5/6,9/10,13/14,93,83,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),4+ REC,1.575,63,False,79 89 72 93 78 79,8 10 2 9 4 7,,5/6,7/10,10/14,71,83,1.0,6 6 1 6 4 4
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),40+ REC_YDS,1.313,76,False,79 89 72 93 78 79,8 10 2 9 4 7,,5/6,8/10,11/14,79,83,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),5+ REC,2.2,45,True,79 89 72 93 78 79,8 10 2 9 4 7,,3/6,4/10,5/14,36,50,1.0,6 6 1 6 4 4
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),50+ REC_YDS,1.476,68,False,79 89 72 93 78 79,8 10 2 9 4 7,,5/6,7/10,8/14,57,83,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),6+ REC,3.2,31,False,79 89 72 93 78 79,8 10 2 9 4 7,,3/6,3/10,4/14,29,50,1.0,6 6 1 6 4 4
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),60+ REC_YDS,1.725,58,False,79 89 72 93 78 79,8 10 2 9 4 7,,4/6,6/10,7/14,50,67,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),65+ REC_YDS,1.885,53,True,79 89 72 93 78 79,8 10 2 9 4 7,,4/6,6/10,7/14,50,67,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),7+ REC,4.9,20,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,1.0,6 6 1 6 4 4
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),70+ REC_YDS,2.06,49,False,79 89 72 93 78 79,8 10 2 9 4 7,,3/6,5/10,6/14,43,50,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),8+ REC,7.4,14,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,1.0,6 6 1 6 4 4
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),80+ REC_YDS,2.52,40,False,79 89 72 93 78 79,8 10 2 9 4 7,,2/6,3/10,4/14,29,33,28.0,78 132 28 68 93 50
+NYG @ DET,Jameson Williams,DET,WR,NYG,9.5 (25),9+ REC,10.2,10,False,79 89 72 93 78 79,8 10 2 9 4 7,,0/6,0/10,0/14,0,0,1.0,6 6 1 6 4 4
+NYG @ DET,Jameson Williams,DET,WR,NYG,155.2 (10),90+ REC_YDS,3.0,33,False,79 89 72 93 78 79,8 10 2 9 4 7,,2/6,3/10,4/14,29,33,28.0,78 132 28 68 93 50
 NYG @ DET,Jared Goff,DET,QB,NYG,,10+ RUSH_YDS,3.8,26,False,100 100 100 100 100 86,0 0 0 0 0 0,,3/6,3/10,3/14,21,50,-1.0,-1 4 10 10 12 3
-NYG @ DET,Jared Goff,DET,QB,NYG,,15+ RUSH_YDS,6.2,16,False,100 100 100 100 100 86,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,-1.0,-1 4 10 10 12 3
+NYG @ DET,Jared Goff,DET,QB,NYG,,15+ RUSH_YDS,6.5,15,False,100 100 100 100 100 86,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,-1.0,-1 4 10 10 12 3
 NYG @ DET,Jared Goff,DET,QB,NYG,,175+ PASS_YDS,1.091,92,False,100 100 100 100 100 86,0 0 0 0 0 0,,5/6,8/10,12/14,86,83,167.0,167 286 258 313 279 303
 NYG @ DET,Jared Goff,DET,QB,NYG,,2+ PASS_TD,1.37,73,False,100 100 100 100 100 86,0 0 0 0 0 0,,3/6,5/10,8/14,57,50,0.0,0 2 1 1 2 3
 NYG @ DET,Jared Goff,DET,QB,NYG,,20+ RUSH_YDS,9.8,10,False,100 100 100 100 100 86,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,-1.0,-1 4 10 10 12 3
 NYG @ DET,Jared Goff,DET,QB,NYG,,200+ PASS_YDS,1.204,83,False,100 100 100 100 100 86,0 0 0 0 0 0,,5/6,7/10,11/14,79,83,167.0,167 286 258 313 279 303
 NYG @ DET,Jared Goff,DET,QB,NYG,,225+ PASS_YDS,1.385,72,False,100 100 100 100 100 86,0 0 0 0 0 0,,5/6,7/10,10/14,71,83,167.0,167 286 258 313 279 303
-NYG @ DET,Jared Goff,DET,QB,NYG,,250+ PASS_YDS,1.714,58,False,100 100 100 100 100 86,0 0 0 0 0 0,,5/6,7/10,10/14,71,83,167.0,167 286 258 313 279 303
+NYG @ DET,Jared Goff,DET,QB,NYG,,250+ PASS_YDS,1.725,58,False,100 100 100 100 100 86,0 0 0 0 0 0,,5/6,7/10,10/14,71,83,167.0,167 286 258 313 279 303
 NYG @ DET,Jared Goff,DET,QB,NYG,,258+ PASS_YDS,1.885,53,True,100 100 100 100 100 86,0 0 0 0 0 0,,5/6,7/10,10/14,71,83,167.0,167 286 258 313 279 303
-NYG @ DET,Jared Goff,DET,QB,NYG,,275+ PASS_YDS,2.28,44,False,100 100 100 100 100 86,0 0 0 0 0 0,,4/6,5/10,7/14,50,67,167.0,167 286 258 313 279 303
-NYG @ DET,Jared Goff,DET,QB,NYG,,3+ PASS_TD,2.54,39,True,100 100 100 100 100 86,0 0 0 0 0 0,,1/6,2/10,3/14,21,17,0.0,0 2 1 1 2 3
+NYG @ DET,Jared Goff,DET,QB,NYG,,275+ PASS_YDS,2.3,43,False,100 100 100 100 100 86,0 0 0 0 0 0,,4/6,5/10,7/14,50,67,167.0,167 286 258 313 279 303
+NYG @ DET,Jared Goff,DET,QB,NYG,,3+ PASS_TD,2.5,40,True,100 100 100 100 100 86,0 0 0 0 0 0,,1/6,2/10,3/14,21,17,0.0,0 2 1 1 2 3
 NYG @ DET,Jared Goff,DET,QB,NYG,,3+ RUSH_YDS,1.885,53,True,100 100 100 100 100 86,0 0 0 0 0 0,,5/6,6/10,8/14,57,83,-1.0,-1 4 10 10 12 3
 NYG @ DET,Jared Goff,DET,QB,NYG,,300+ PASS_YDS,3.2,31,False,100 100 100 100 100 86,0 0 0 0 0 0,,2/6,3/10,5/14,36,33,167.0,167 286 258 313 279 303
 NYG @ DET,Jared Goff,DET,QB,NYG,,325+ PASS_YDS,4.7,21,False,100 100 100 100 100 86,0 0 0 0 0 0,,0/6,0/10,2/14,14,0,167.0,167 286 258 313 279 303
 NYG @ DET,Jared Goff,DET,QB,NYG,,350+ PASS_YDS,7.3,14,False,100 100 100 100 100 86,0 0 0 0 0 0,,0/6,0/10,1/14,7,0,167.0,167 286 258 313 279 303
-NYG @ DET,Jared Goff,DET,QB,NYG,,375+ PASS_YDS,10.2,10,False,100 100 100 100 100 86,0 0 0 0 0 0,,0/6,0/10,1/14,7,0,167.0,167 286 258 313 279 303
-NYG @ DET,Jared Goff,DET,QB,NYG,,4+ PASS_TD,5.9,17,False,100 100 100 100 100 86,0 0 0 0 0 0,,0/6,0/10,1/14,7,0,0.0,0 2 1 1 2 3
+NYG @ DET,Jared Goff,DET,QB,NYG,,375+ PASS_YDS,11.0,9,False,100 100 100 100 100 86,0 0 0 0 0 0,,0/6,0/10,1/14,7,0,167.0,167 286 258 313 279 303
+NYG @ DET,Jared Goff,DET,QB,NYG,,4+ PASS_TD,5.7,18,False,100 100 100 100 100 86,0 0 0 0 0 0,,0/6,0/10,1/14,7,0,0.0,0 2 1 1 2 3
 NYG @ DET,Jared Goff,DET,QB,NYG,,400+ PASS_YDS,16.0,6,False,100 100 100 100 100 86,0 0 0 0 0 0,,0/6,0/10,1/14,7,0,167.0,167 286 258 313 279 303
 NYG @ DET,Jared Goff,DET,QB,NYG,,5+ PASS_TD,13.8,7,False,100 100 100 100 100 86,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,0.0,0 2 1 1 2 3
 NYG @ DET,Jared Goff,DET,QB,NYG,,5+ RUSH_YDS,2.3,43,False,100 100 100 100 100 86,0 0 0 0 0 0,,3/6,4/10,6/14,43,50,-1.0,-1 4 10 10 12 3
 NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),10+ REC_YDS,1.1,91,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),4/6,8/10,12/14,86,67,0.0,5 0 24 140 25 62
-NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),100+ REC_YDS,10.2,10,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),1/6,1/10,1/14,7,17,0.0,5 0 24 140 25 62
+NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),100+ REC_YDS,9.8,10,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),1/6,1/10,1/14,7,17,0.0,5 0 24 140 25 62
 NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),110+ REC_YDS,13.0,8,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),1/6,1/10,1/14,7,17,0.0,5 0 24 140 25 62
 NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),15+ REC_YDS,1.182,85,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),4/6,8/10,12/14,86,67,0.0,5 0 24 140 25 62
-NYG @ DET,Malachi Fields,NYG,WR,DET,13.5 (4),2+ REC,1.25,80,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),4/6,8/10,12/14,86,67,0.0,1 0 2 4 2 3
-NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),20+ REC_YDS,1.294,77,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),4/6,7/10,10/14,71,67,0.0,5 0 24 140 25 62
-NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),25+ REC_YDS,1.408,71,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),3/6,5/10,8/14,57,50,0.0,5 0 24 140 25 62
+NYG @ DET,Malachi Fields,NYG,WR,DET,13.5 (4),2+ REC,1.238,81,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),4/6,8/10,12/14,86,67,0.0,1 0 2 4 2 3
+NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),20+ REC_YDS,1.286,78,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),4/6,7/10,10/14,71,67,0.0,5 0 24 140 25 62
+NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),25+ REC_YDS,1.4,71,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),3/6,5/10,8/14,57,50,0.0,5 0 24 140 25 62
 NYG @ DET,Malachi Fields,NYG,WR,DET,13.5 (4),3+ REC,1.769,57,True,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),2/6,4/10,4/14,29,33,0.0,1 0 2 4 2 3
-NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),30+ REC_YDS,1.556,64,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),2/6,4/10,6/14,43,33,0.0,5 0 24 140 25 62
+NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),30+ REC_YDS,1.549,65,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),2/6,4/10,6/14,43,33,0.0,5 0 24 140 25 62
 NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),38+ REC_YDS,1.885,53,True,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),2/6,4/10,5/14,36,33,0.0,5 0 24 140 25 62
 NYG @ DET,Malachi Fields,NYG,WR,DET,13.5 (4),4+ REC,2.94,34,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),1/6,2/10,2/14,14,17,0.0,1 0 2 4 2 3
 NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),40+ REC_YDS,1.98,51,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),2/6,4/10,5/14,36,33,0.0,5 0 24 140 25 62
-NYG @ DET,Malachi Fields,NYG,WR,DET,13.5 (4),5+ REC,5.3,19,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),0/6,0/10,0/14,0,0,0.0,1 0 2 4 2 3
-NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),50+ REC_YDS,2.54,39,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),2/6,3/10,4/14,29,33,0.0,5 0 24 140 25 62
-NYG @ DET,Malachi Fields,NYG,WR,DET,13.5 (4),6+ REC,9.8,10,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),0/6,0/10,0/14,0,0,0.0,1 0 2 4 2 3
+NYG @ DET,Malachi Fields,NYG,WR,DET,13.5 (4),5+ REC,5.1,20,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),0/6,0/10,0/14,0,0,0.0,1 0 2 4 2 3
+NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),50+ REC_YDS,2.58,39,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),2/6,3/10,4/14,29,33,0.0,5 0 24 140 25 62
+NYG @ DET,Malachi Fields,NYG,WR,DET,13.5 (4),6+ REC,9.5,11,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),0/6,0/10,0/14,0,0,0.0,1 0 2 4 2 3
 NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),60+ REC_YDS,3.3,30,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),2/6,3/10,3/14,21,33,0.0,5 0 24 140 25 62
 NYG @ DET,Malachi Fields,NYG,WR,DET,13.5 (4),7+ REC,16.0,6,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),0/6,0/10,0/14,0,0,0.0,1 0 2 4 2 3
 NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),70+ REC_YDS,4.5,22,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),1/6,2/10,2/14,14,17,0.0,5 0 24 140 25 62
 NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),80+ REC_YDS,5.9,17,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),1/6,2/10,2/14,14,17,0.0,5 0 24 140 25 62
-NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),90+ REC_YDS,8.0,12,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),1/6,1/10,1/14,7,17,0.0,5 0 24 140 25 62
-NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),10+ REC,6.5,15,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,2/10,2/14,14,0,2.0,6 7 2 4 7 5
-NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),100+ REC_YDS,3.2,31,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,3/10,4/14,29,0,27.0,94 66 27 77 55 44
+NYG @ DET,Malachi Fields,NYG,WR,DET,135.2 (23),90+ REC_YDS,7.8,13,False,81 82 83 88 87 89,2 4 7 8 5 4,targets down (6.0 to 3.0); teammates out: Darnell Mooney (WR),1/6,1/10,1/14,7,17,0.0,5 0 24 140 25 62
+NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),10+ REC,6.8,15,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,2/10,2/14,14,0,2.0,6 7 2 4 7 5
+NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),100+ REC_YDS,3.25,31,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,3/10,4/14,29,0,27.0,94 66 27 77 55 44
 NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),11+ REC,9.8,10,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,2/10,2/14,14,0,2.0,6 7 2 4 7 5
-NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),110+ REC_YDS,4.0,25,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,3/10,4/14,29,0,27.0,94 66 27 77 55 44
+NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),110+ REC_YDS,4.1,24,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,3/10,4/14,29,0,27.0,94 66 27 77 55 44
 NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),12+ REC,13.8,7,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,1/10,1/14,7,0,2.0,6 7 2 4 7 5
 NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),125+ REC_YDS,5.9,17,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,1/10,1/14,7,0,27.0,94 66 27 77 55 44
 NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),150+ REC_YDS,10.2,10,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,1/10,1/14,7,0,27.0,94 66 27 77 55 44
 NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),30+ REC_YDS,1.056,95,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),5/6,9/10,11/14,79,83,27.0,94 66 27 77 55 44
-NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),4+ REC,1.111,90,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),5/6,9/10,12/14,86,83,2.0,6 7 2 4 7 5
-NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),40+ REC_YDS,1.143,87,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),5/6,9/10,11/14,79,83,27.0,94 66 27 77 55 44
-NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),5+ REC,1.286,78,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),4/6,8/10,11/14,79,67,2.0,6 7 2 4 7 5
-NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),50+ REC_YDS,1.263,79,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),4/6,7/10,9/14,64,67,27.0,94 66 27 77 55 44
-NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),6+ REC,1.562,64,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),3/6,6/10,8/14,57,50,2.0,6 7 2 4 7 5
+NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),4+ REC,1.125,89,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),5/6,9/10,12/14,86,83,2.0,6 7 2 4 7 5
+NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),40+ REC_YDS,1.149,87,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),5/6,9/10,11/14,79,83,27.0,94 66 27 77 55 44
+NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),5+ REC,1.294,77,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),4/6,8/10,11/14,79,67,2.0,6 7 2 4 7 5
+NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),50+ REC_YDS,1.278,78,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),4/6,7/10,9/14,64,67,27.0,94 66 27 77 55 44
+NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),6+ REC,1.581,63,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),3/6,6/10,8/14,57,50,2.0,6 7 2 4 7 5
 NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),60+ REC_YDS,1.444,69,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),3/6,6/10,8/14,57,50,27.0,94 66 27 77 55 44
 NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),7+ REC,2.12,47,True,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),2/6,5/10,5/14,36,33,2.0,6 7 2 4 7 5
 NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),70+ REC_YDS,1.714,58,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),2/6,5/10,6/14,43,33,27.0,94 66 27 77 55 44
 NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),75+ REC_YDS,1.885,53,True,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),2/6,5/10,6/14,43,33,27.0,94 66 27 77 55 44
 NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),8+ REC,2.94,34,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,2/10,2/14,14,0,2.0,6 7 2 4 7 5
-NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),80+ REC_YDS,2.06,49,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),1/6,4/10,5/14,36,17,27.0,94 66 27 77 55 44
+NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),80+ REC_YDS,2.08,48,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),1/6,4/10,5/14,36,17,27.0,94 66 27 77 55 44
 NYG @ DET,Malik Nabers,NYG,WR,DET,13.5 (4),9+ REC,4.2,24,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),0/6,2/10,2/14,14,0,2.0,6 7 2 4 7 5
-NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),90+ REC_YDS,2.54,39,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),1/6,4/10,5/14,36,17,27.0,94 66 27 77 55 44
-NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),10+ REC,9.8,10,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,1.0,5 3 3 4 3 1
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),100+ REC_YDS,7.4,14,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),11+ REC,13.6,7,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,1.0,5 3 3 4 3 1
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),110+ REC_YDS,9.8,10,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),12+ REC,18.0,6,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,1.0,5 3 3 4 3 1
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),125+ REC_YDS,13.0,8,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),15+ REC_YDS,1.083,92,False,96 82 92 94 91 79,8 4 7 5 6 4,,5/6,9/10,13/14,93,83,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),2+ REC,1.063,94,False,96 82 92 94 91 79,8 4 7 5 6 4,,5/6,8/10,12/14,86,83,1.0,5 3 3 4 3 1
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),20+ REC_YDS,1.154,87,False,96 82 92 94 91 79,8 4 7 5 6 4,,4/6,7/10,11/14,79,67,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),25+ REC_YDS,1.238,81,False,96 82 92 94 91 79,8 4 7 5 6 4,,3/6,6/10,10/14,71,50,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),3+ REC,1.213,82,False,96 82 92 94 91 79,8 4 7 5 6 4,,5/6,8/10,12/14,86,83,1.0,5 3 3 4 3 1
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),30+ REC_YDS,1.323,76,False,96 82 92 94 91 79,8 4 7 5 6 4,,2/6,5/10,9/14,64,33,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),4+ REC,1.476,68,False,96 82 92 94 91 79,8 4 7 5 6 4,,2/6,4/10,7/14,50,33,1.0,5 3 3 4 3 1
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),40+ REC_YDS,1.602,62,False,96 82 92 94 91 79,8 4 7 5 6 4,,2/6,3/10,7/14,50,33,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),47+ REC_YDS,1.885,53,True,96 82 92 94 91 79,8 4 7 5 6 4,,1/6,2/10,5/14,36,17,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),5+ REC,1.943,51,True,96 82 92 94 91 79,8 4 7 5 6 4,,1/6,2/10,5/14,36,17,1.0,5 3 3 4 3 1
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),50+ REC_YDS,2.0,50,False,96 82 92 94 91 79,8 4 7 5 6 4,,1/6,2/10,4/14,29,17,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),6+ REC,2.72,37,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,2/14,14,0,1.0,5 3 3 4 3 1
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),60+ REC_YDS,2.62,38,False,96 82 92 94 91 79,8 4 7 5 6 4,,1/6,2/10,3/14,21,17,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),7+ REC,3.8,26,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,1/14,7,0,1.0,5 3 3 4 3 1
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),70+ REC_YDS,3.3,30,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,1/10,2/14,14,0,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),8+ REC,5.3,19,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,1/14,7,0,1.0,5 3 3 4 3 1
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),80+ REC_YDS,4.2,24,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,1/10,2/14,14,0,13.0,13 28 23 44 62 16
-NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),9+ REC,7.4,14,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,1.0,5 3 3 4 3 1
-NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),90+ REC_YDS,5.7,18,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,13.0,13 28 23 44 62 16
-NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,6.5 (1),1+ REC,1.222,82,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",5/6,5/9,5/9,56,83,0.0,1 1 1 2 2 0
+NYG @ DET,Malik Nabers,NYG,WR,DET,135.2 (23),90+ REC_YDS,2.58,39,False,73 80 67 77 76 80,8 9 6 6 12 7,teammates out: Darnell Mooney (WR),1/6,4/10,5/14,36,17,27.0,94 66 27 77 55 44
+NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),10+ REC,13.0,8,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,1.0,5 3 3 4 3 1
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),10+ REC_YDS,1.069,94,False,96 82 92 94 91 79,8 4 7 5 6 4,,6/6,10/10,14/14,100,100,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),100+ REC_YDS,9.5,11,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),11+ REC,18.0,6,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,1.0,5 3 3 4 3 1
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),110+ REC_YDS,12.0,8,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),125+ REC_YDS,16.0,6,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),15+ REC_YDS,1.133,88,False,96 82 92 94 91 79,8 4 7 5 6 4,,5/6,9/10,13/14,93,83,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),2+ REC,1.091,92,False,96 82 92 94 91 79,8 4 7 5 6 4,,5/6,8/10,12/14,86,83,1.0,5 3 3 4 3 1
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),20+ REC_YDS,1.222,82,False,96 82 92 94 91 79,8 4 7 5 6 4,,4/6,7/10,11/14,79,67,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),25+ REC_YDS,1.323,76,False,96 82 92 94 91 79,8 4 7 5 6 4,,3/6,6/10,10/14,71,50,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),3+ REC,1.303,77,False,96 82 92 94 91 79,8 4 7 5 6 4,,5/6,8/10,12/14,86,83,1.0,5 3 3 4 3 1
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),30+ REC_YDS,1.435,70,False,96 82 92 94 91 79,8 4 7 5 6 4,,2/6,5/10,9/14,64,33,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),4+ REC,1.676,60,True,96 82 92 94 91 79,8 4 7 5 6 4,,2/6,4/10,7/14,50,33,1.0,5 3 3 4 3 1
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),40+ REC_YDS,1.82,55,False,96 82 92 94 91 79,8 4 7 5 6 4,,2/6,3/10,7/14,50,33,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),41+ REC_YDS,1.885,53,True,96 82 92 94 91 79,8 4 7 5 6 4,,2/6,3/10,7/14,50,33,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),5+ REC,2.32,43,False,96 82 92 94 91 79,8 4 7 5 6 4,,1/6,2/10,5/14,36,17,1.0,5 3 3 4 3 1
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),50+ REC_YDS,2.36,42,False,96 82 92 94 91 79,8 4 7 5 6 4,,1/6,2/10,4/14,29,17,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),6+ REC,3.25,31,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,2/14,14,0,1.0,5 3 3 4 3 1
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),60+ REC_YDS,3.05,33,False,96 82 92 94 91 79,8 4 7 5 6 4,,1/6,2/10,3/14,21,17,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),7+ REC,4.7,21,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,1/14,7,0,1.0,5 3 3 4 3 1
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),70+ REC_YDS,4.1,24,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,1/10,2/14,14,0,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),8+ REC,6.8,15,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,1/14,7,0,1.0,5 3 3 4 3 1
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),80+ REC_YDS,5.3,19,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,1/10,2/14,14,0,13.0,13 28 23 44 62 16
+NYG @ DET,Sam LaPorta,DET,TE,NYG,5.2 (10),9+ REC,9.8,10,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,1.0,5 3 3 4 3 1
+NYG @ DET,Sam LaPorta,DET,TE,NYG,59.2 (9),90+ REC_YDS,7.3,14,False,96 82 92 94 91 79,8 4 7 5 6 4,,0/6,0/10,0/14,0,0,13.0,13 28 23 44 62 16
+NYG @ DET,Sione Vaki,DET,RB,NYG,100.8 (12),10+ RUSH_YDS,1.505,66,False,42 38 25 22 25 32,2 1 3 1 1 2,"missed last team game; carries up (4.0 to 8.0), grade on new role; 4 low snap game(s) in last 6, check before counting misses",5/6,7/10,8/13,62,83,-1.0,36 50 19 -1 28 14
+NYG @ DET,Sione Vaki,DET,RB,NYG,100.8 (12),14+ RUSH_YDS,1.885,53,True,42 38 25 22 25 32,2 1 3 1 1 2,"missed last team game; carries up (4.0 to 8.0), grade on new role; 4 low snap game(s) in last 6, check before counting misses",5/6,6/10,7/13,54,83,-1.0,36 50 19 -1 28 14
+NYG @ DET,Sione Vaki,DET,RB,NYG,100.8 (12),15+ RUSH_YDS,1.98,51,False,42 38 25 22 25 32,2 1 3 1 1 2,"missed last team game; carries up (4.0 to 8.0), grade on new role; 4 low snap game(s) in last 6, check before counting misses",4/6,5/10,6/13,46,67,-1.0,36 50 19 -1 28 14
+NYG @ DET,Sione Vaki,DET,RB,NYG,100.8 (12),20+ RUSH_YDS,2.62,38,False,42 38 25 22 25 32,2 1 3 1 1 2,"missed last team game; carries up (4.0 to 8.0), grade on new role; 4 low snap game(s) in last 6, check before counting misses",3/6,4/10,5/13,38,50,-1.0,36 50 19 -1 28 14
+NYG @ DET,Sione Vaki,DET,RB,NYG,100.8 (12),25+ RUSH_YDS,3.4,29,False,42 38 25 22 25 32,2 1 3 1 1 2,"missed last team game; carries up (4.0 to 8.0), grade on new role; 4 low snap game(s) in last 6, check before counting misses",3/6,4/10,5/13,38,50,-1.0,36 50 19 -1 28 14
+NYG @ DET,Sione Vaki,DET,RB,NYG,100.8 (12),30+ RUSH_YDS,4.5,22,False,42 38 25 22 25 32,2 1 3 1 1 2,"missed last team game; carries up (4.0 to 8.0), grade on new role; 4 low snap game(s) in last 6, check before counting misses",2/6,3/10,3/13,23,33,-1.0,36 50 19 -1 28 14
+NYG @ DET,Sione Vaki,DET,RB,NYG,100.8 (12),40+ RUSH_YDS,7.4,14,False,42 38 25 22 25 32,2 1 3 1 1 2,"missed last team game; carries up (4.0 to 8.0), grade on new role; 4 low snap game(s) in last 6, check before counting misses",1/6,2/10,2/13,15,17,-1.0,36 50 19 -1 28 14
+NYG @ DET,Sione Vaki,DET,RB,NYG,100.8 (12),5+ RUSH_YDS,1.213,82,False,42 38 25 22 25 32,2 1 3 1 1 2,"missed last team game; carries up (4.0 to 8.0), grade on new role; 4 low snap game(s) in last 6, check before counting misses",5/6,8/10,11/13,85,83,-1.0,36 50 19 -1 28 14
+NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,6.5 (1),1+ REC,1.227,81,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",5/6,5/9,5/9,56,83,0.0,1 1 1 2 2 0
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),10+ REC_YDS,2.0,50,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",2/6,2/9,2/9,22,33,0.0,9 7 2 27 25 0
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),10+ RUSH_YDS,1.213,82,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",3/6,4/9,4/9,44,50,-1.0,52 5 15 18 6 -1
-NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),15+ REC_YDS,2.72,37,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",2/6,2/9,2/9,22,33,0.0,9 7 2 27 25 0
+NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),15+ REC_YDS,2.74,36,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",2/6,2/9,2/9,22,33,0.0,9 7 2 27 25 0
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),15+ RUSH_YDS,1.4,71,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",3/6,3/9,3/9,33,50,-1.0,52 5 15 18 6 -1
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,6.5 (1),2+ REC,1.893,53,True,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",2/6,2/9,2/9,22,33,0.0,1 1 1 2 2 0
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),20+ REC_YDS,3.7,27,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",2/6,2/9,2/9,22,33,0.0,9 7 2 27 25 0
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),20+ RUSH_YDS,1.649,61,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",1/6,1/9,1/9,11,17,-1.0,52 5 15 18 6 -1
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),23+ RUSH_YDS,1.885,53,True,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",1/6,1/9,1/9,11,17,-1.0,52 5 15 18 6 -1
-NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),25+ REC_YDS,4.9,20,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",2/6,2/9,2/9,22,33,0.0,9 7 2 27 25 0
+NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),25+ REC_YDS,5.0,20,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",2/6,2/9,2/9,22,33,0.0,9 7 2 27 25 0
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),25+ RUSH_YDS,2.02,50,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",1/6,1/9,1/9,11,17,-1.0,52 5 15 18 6 -1
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,6.5 (1),3+ REC,3.7,27,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/6,0/9,0/9,0,0,0.0,1 1 1 2 2 0
-NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),30+ REC_YDS,6.2,16,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/6,0/9,0/9,0,0,0.0,9 7 2 27 25 0
-NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),30+ RUSH_YDS,2.48,40,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",1/6,1/9,1/9,11,17,-1.0,52 5 15 18 6 -1
-NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,122.3 (19),36+ RR_YDS,1.885,53,True,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",2/6,2/9,2/9,22,33,-1.0,61 12 17 45 31 -1
-NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,6.5 (1),4+ REC,7.3,14,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/6,0/9,0/9,0,0,0.0,1 1 1 2 2 0
+NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),30+ REC_YDS,6.5,15,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/6,0/9,0/9,0,0,0.0,9 7 2 27 25 0
+NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),30+ RUSH_YDS,2.54,39,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",1/6,1/9,1/9,11,17,-1.0,52 5 15 18 6 -1
+NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,122.3 (19),36+ RR_YDS,1.901,53,True,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",2/6,2/9,2/9,22,33,-1.0,61 12 17 45 31 -1
+NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,6.5 (1),4+ REC,7.4,14,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/6,0/9,0/9,0,0,0.0,1 1 1 2 2 0
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),40+ REC_YDS,9.5,11,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/6,0/9,0/9,0,0,0.0,9 7 2 27 25 0
-NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),40+ RUSH_YDS,3.7,27,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",1/6,1/9,1/9,11,17,-1.0,52 5 15 18 6 -1
-NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),5+ REC_YDS,1.465,68,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",4/6,4/9,4/9,44,67,0.0,9 7 2 27 25 0
+NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),40+ RUSH_YDS,3.8,26,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",1/6,1/9,1/9,11,17,-1.0,52 5 15 18 6 -1
+NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),5+ REC_YDS,1.476,68,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",4/6,4/9,4/9,44,67,0.0,9 7 2 27 25 0
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),5+ RUSH_YDS,1.069,94,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",5/6,6/9,6/9,67,83,-1.0,52 5 15 18 6 -1
-NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),50+ RUSH_YDS,5.3,19,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",1/6,1/9,1/9,11,17,-1.0,52 5 15 18 6 -1
-NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),60+ RUSH_YDS,7.8,13,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/6,0/9,0/9,0,0,-1.0,52 5 15 18 6 -1
+NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),50+ RUSH_YDS,5.5,18,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",1/6,1/9,1/9,11,17,-1.0,52 5 15 18 6 -1
+NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),60+ RUSH_YDS,8.0,12,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/6,0/9,0/9,0,0,-1.0,52 5 15 18 6 -1
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,63.8 (30),70+ RUSH_YDS,10.2,10,False,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",0/6,0/9,0/9,0,0,-1.0,52 5 15 18 6 -1
 NYG @ DET,Tyrone Tracy Jr.,NYG,RB,DET,58.5 (1),9+ REC_YDS,1.885,53,True,41 45 15 38 19 18,1 1 1 3 3 0,"snaps up (22% to 43%), grade on new role; carries up (4.0 to 8.0), grade on new role; 3 low snap game(s) in last 6, check before counting misses; teammates out: Darnell Mooney (WR)",3/6,3/9,3/9,33,50,0.0,9 7 2 27 25 0

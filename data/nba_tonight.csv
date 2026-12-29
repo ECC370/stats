@@ -1,9 +1,9 @@
-Team,Opp,Home,Spread,Total,Implied points,Team pace,Opp pace,Matchup pace,Fatigue,Games last 7 days,Road trip game #,Referees,Implied rank
-TOR,NO,Y,-4.5,222.5,113.5,98.9,102.9,100.9,,3,,,4.0
-NO,TOR,,4.5,222.5,109.0,102.9,98.9,100.9,,3,2,,6.0
-BOS,CLE,Y,-10.5,221.5,116.0,98.9,100.9,99.9,,2,,,2.0
-CLE,BOS,,10.5,221.5,105.5,100.9,98.9,99.9,B2B,3,1,,7.0
-PHX,GS,Y,-9.5,219.5,114.5,99.2,100.3,99.8,,3,,,3.0
-GS,PHX,,9.5,219.5,105.0,100.3,99.2,99.8,"B2B, 3 in 4, 4 in 6",4,1,,8.0
-DEN,MIN,Y,-5.5,230.5,118.0,101.2,101.6,101.4,"B2B, 3 in 4, 4 in 6",4,,,1.0
-MIN,DEN,,5.5,230.5,112.5,101.6,101.2,101.4,"B2B, 3 in 4, 4 in 6",4,2,,5.0
+Team,Opp,Home,Spread,Total,Implied points,Team pace,Opp pace,Matchup pace,Fatigue,Games last 7 days,Road trip game #,Referees,Crew FTA vs avg,Crew points vs avg,Implied rank
+TOR,NO,Y,-4.5,223.5,114.0,98.9,102.9,100.9,,3,,"James Capers, John Butler, Eric Lewis",-3.0,0.1,4.0
+NO,TOR,,4.5,223.5,109.5,102.9,98.9,100.9,,3,2,"James Capers, John Butler, Eric Lewis",-3.0,0.1,6.0
+BOS,CLE,Y,-9.5,221.5,115.5,98.9,100.9,99.9,,2,,"Mitchell Ervin, Karl Lane, Intae Hwang",-0.4,-0.9,2.0
+CLE,BOS,,9.5,221.5,106.0,100.9,98.9,99.9,B2B,3,1,"Mitchell Ervin, Karl Lane, Intae Hwang",-0.4,-0.9,7.0
+PHX,GS,Y,-9.5,220.5,115.0,99.2,100.3,99.8,,3,,,,,3.0
+GS,PHX,,9.5,220.5,105.5,100.3,99.2,99.8,"B2B, 3 in 4, 4 in 6",4,1,,,,8.0
+DEN,MIN,Y,-6.5,230.5,118.5,101.2,101.6,101.4,"B2B, 3 in 4, 4 in 6",4,,,,,1.0
+MIN,DEN,,6.5,230.5,112.0,101.6,101.2,101.4,"B2B, 3 in 4, 4 in 6",4,2,,,,5.0

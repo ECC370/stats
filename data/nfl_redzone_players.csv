@@ -143,16 +143,16 @@ DEN,Troy Franklin,WR,14,0,5,1,0,1,0,9,0,2,1,0,0
 DEN,Nate Adkins,TE,7,0,4,3,0,4,0,7,0,0,0,0,0
 DEN,Adam Trautman,TE,11,0,3,1,0,1,0,5,0,0,0,0,0
 DEN,Tyler Badie,RB,7,0,2,0,0,1,0,3,0,0,0,0,0
-DET,Jahmyr Gibbs,RB,13,65,10,17,34,2,79,13,18,1,6,12,0
+DET,Jahmyr Gibbs,RB,14,69,11,19,37,3,79,14,15,2,6,9,1
 DET,Jared Goff,QB,12,5,0,2,2,0,6,0,2,0,1,1,0
 DET,Isiah Pacheco,RB,1,5,0,0,1,0,6,0,5,0,0,1,0
-DET,Sione Vaki,RB,13,4,2,0,1,0,5,3,3,2,0,1,0
-DET,Jameson Williams,WR,14,2,13,6,1,8,2,16,2,3,2,1,2
-DET,Jacob Saylors,RB,3,1,0,0,0,0,1,0,1,0,0,0,0
-DET,Amon-Ra St. Brown,WR,14,0,25,6,0,10,0,32,0,6,1,0,3
-DET,Sam LaPorta,TE,14,0,15,3,0,10,0,19,0,2,1,0,1
-DET,Isaac TeSlaa,WR,13,0,10,1,0,5,0,13,0,3,0,0,2
-DET,Brock Wright,TE,8,0,2,0,0,1,0,3,0,1,0,0,0
+DET,Sione Vaki,RB,14,4,2,0,1,0,5,2,2,2,0,0,0
+DET,Jameson Williams,WR,15,3,13,6,1,8,3,16,3,2,2,1,1
+DET,Jacob Saylors,RB,4,1,0,0,0,0,1,0,1,0,0,0,0
+DET,Amon-Ra St. Brown,WR,15,0,25,6,0,10,0,31,0,6,1,0,3
+DET,Sam LaPorta,TE,15,0,15,3,0,10,0,19,0,1,0,0,1
+DET,Isaac TeSlaa,WR,13,0,10,1,0,5,0,12,0,3,0,0,2
+DET,Brock Wright,TE,9,0,2,0,0,1,0,2,0,1,0,0,0
 DET,Tyler Conklin,TE,7,0,1,0,0,1,0,1,0,0,0,0,0
 GB,Josh Jacobs,RB,7,24,7,4,11,3,32,10,12,2,2,4,1
 GB,MarShawn Lloyd,RB,10,13,3,3,7,2,18,4,1,0,0,0,0
@@ -318,16 +318,16 @@ NO,Noah Fant,TE,12,0,8,4,0,7,0,11,0,2,1,0,2
 NO,Jordyn Tyson,WR,8,0,6,1,0,1,0,9,0,3,1,0,0
 NO,Bryce Lance,WR,9,0,3,1,0,2,0,4,0,2,1,0,1
 NO,Oscar Delp,TE,8,0,2,0,0,1,0,3,0,2,0,0,1
-NYG,Cam Skattebo,RB,11,25,2,5,9,0,42,4,7,1,1,2,0
-NYG,Tyrone Tracy Jr.,RB,8,8,1,4,4,0,14,2,7,1,4,3,0
-NYG,Devin Singletary,RB,10,7,4,2,3,2,12,8,4,2,1,2,1
+NYG,Cam Skattebo,RB,12,25,2,5,9,0,42,4,5,0,1,1,0
+NYG,Tyrone Tracy Jr.,RB,9,8,1,4,4,0,13,2,5,0,2,2,0
+NYG,Devin Singletary,RB,11,7,4,2,3,2,12,8,4,2,1,2,1
 NYG,Jameis Winston,QB,12,7,0,4,6,0,12,0,2,0,2,2,0
 NYG,Najee Harris,RB,5,7,0,0,3,0,12,0,5,0,0,1,0
+NYG,J.J. McCarthy,QB,11,3,0,0,2,0,5,0,1,0,0,1,0
 NYG,Phil Mafah,RB,1,3,0,0,1,0,5,0,3,0,0,1,0
-NYG,J.J. McCarthy,QB,10,2,0,0,1,0,3,0,1,0,0,1,0
-NYG,Isaiah Likely,TE,14,0,17,7,0,7,0,35,0,5,2,0,3
-NYG,Malik Nabers,WR,14,0,14,3,0,5,0,29,0,2,1,0,1
-NYG,Malachi Fields,WR,14,0,6,1,0,0,0,12,0,2,0,0,0
+NYG,Isaiah Likely,TE,15,0,17,7,0,7,0,35,0,4,2,0,2
+NYG,Malik Nabers,WR,15,0,14,3,0,5,0,29,0,2,1,0,1
+NYG,Malachi Fields,WR,15,0,6,1,0,0,0,12,0,1,0,0,0
 NYG,Patrick Ricard,RB,5,0,2,0,0,1,0,4,0,2,0,0,1
 NYG,Darnell Mooney,WR,13,0,1,0,0,0,0,2,0,1,0,0,0
 NYG,Theo Johnson,TE,6,0,1,1,0,0,0,2,0,1,1,0,0

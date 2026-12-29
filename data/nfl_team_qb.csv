@@ -173,6 +173,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-06,DET,ATL,Jared Goff,30.0,100.0,,Y
 2026,14,2026-12-13,DET,TEN,Jared Goff,34.0,97.0,,Y
 2026,15,2026-12-20,DET,MIN,Jared Goff,27.0,100.0,,Y
+2026,16,2026-12-28,DET,NYG,Jared Goff,35.0,100.0,,Y
 2026,17,2027-01-03,DET,CHI,Jared Goff,,,,"listed, check news"
 2026,1,2026-09-13,GB,MIN,Jordan Love,46.0,100.0,,Y
 2026,2,2026-09-20,GB,NYJ,Jordan Love,32.0,100.0,,Y
@@ -380,6 +381,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,13,2026-12-06,NYG,SF,J.J. McCarthy,35.0,100.0,,Y
 2026,14,2026-12-13,NYG,SEA,J.J. McCarthy,35.0,97.0,,Y
 2026,15,2026-12-20,NYG,CLE,J.J. McCarthy,19.0,100.0,,Y
+2026,16,2026-12-28,NYG,DET,J.J. McCarthy,31.0,91.0,,Y
 2026,17,2027-01-03,NYG,DAL,J.J. McCarthy,,,,"listed, check news"
 2026,1,2026-09-13,NYJ,TEN,Geno Smith,24.0,100.0,,Y
 2026,2,2026-09-20,NYJ,GB,Geno Smith,44.0,100.0,,Y

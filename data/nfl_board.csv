@@ -1,69 +1,82 @@
 Game,Player,Team,Pos,Opp,"Opp allows to pos (rank, 1 = most)",Leg,Price,FD implied %,Main line,Snaps last 6,Targets last 6,Flags,L6,L10,Season,Season %,L6 %,Worst L10,Last 6
-BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),10+ REC_YDS,1.313,76,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,8/10,10/14,71,67,3.0,3 30 37 3 30 39
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),100+ RUSH_YDS,11.0,9,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,0/14,0,0,6.0,88 80 26 27 6 44
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),110+ RUSH_YDS,13.8,7,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,0/14,0,0,6.0,88 80 26 27 6 44
-BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),15+ REC_YDS,1.575,63,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,8/10,10/14,71,67,3.0,3 30 37 3 30 39
-BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),19+ REC_YDS,1.877,53,True,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,7/10,9/14,64,67,3.0,3 30 37 3 30 39
-BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),2+ REC,1.172,85,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",5/6,9/10,13/14,93,83,1.0,2 4 4 1 5 8
-BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),20+ REC_YDS,1.962,51,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,6/10,8/14,57,67,3.0,3 30 37 3 30 39
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),20+ RUSH_YDS,1.111,90,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",5/6,9/10,12/14,86,83,6.0,88 80 26 27 6 44
-BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),25+ REC_YDS,2.48,40,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,5/10,6/14,43,67,3.0,3 30 37 3 30 39
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),25+ RUSH_YDS,1.204,83,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",5/6,9/10,12/14,86,83,6.0,88 80 26 27 6 44
-BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),3+ REC,1.532,65,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,8/10,11/14,79,67,1.0,2 4 4 1 5 8
-BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),30+ REC_YDS,3.1,32,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,5/10,6/14,43,67,3.0,3 30 37 3 30 39
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),30+ RUSH_YDS,1.313,76,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",3/6,7/10,10/14,71,50,6.0,88 80 26 27 6 44
-BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),4+ REC,2.24,45,True,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,6/10,8/14,57,67,1.0,2 4 4 1 5 8
-BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),40+ REC_YDS,4.9,20,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,1/10,2/14,14,0,3.0,3 30 37 3 30 39
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),40+ RUSH_YDS,1.658,60,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",3/6,5/10,8/14,57,50,6.0,88 80 26 27 6 44
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),44+ RUSH_YDS,1.877,53,True,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",3/6,5/10,8/14,57,50,6.0,88 80 26 27 6 44
-BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),5+ REC,3.65,27,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",2/6,3/10,5/14,36,33,1.0,2 4 4 1 5 8
-BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),5+ REC_YDS,1.143,87,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,8/10,11/14,79,67,3.0,3 30 37 3 30 39
-BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),50+ REC_YDS,7.4,14,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,1/14,7,0,3.0,3 30 37 3 30 39
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),50+ RUSH_YDS,2.24,45,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",2/6,4/10,7/14,50,33,6.0,88 80 26 27 6 44
-BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),6+ REC,5.9,17,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",1/6,2/10,3/14,21,17,1.0,2 4 4 1 5 8
-BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),60+ REC_YDS,10.2,10,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,1/14,7,0,3.0,3 30 37 3 30 39
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),60+ RUSH_YDS,3.05,33,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",2/6,2/10,4/14,29,33,6.0,88 80 26 27 6 44
-BAL @ CIN,Chase Brown,CIN,RB,BAL,113.7 (25),67+ RR_YDS,1.87,53,True,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",3/6,5/10,9/14,64,50,30.0,91 110 63 30 36 83
-BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),7+ REC,9.8,10,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",1/6,2/10,3/14,21,17,1.0,2 4 4 1 5 8
-BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),70+ REC_YDS,15.0,7,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,1/14,7,0,3.0,3 30 37 3 30 39
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),70+ RUSH_YDS,4.2,24,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",2/6,2/10,3/14,21,33,6.0,88 80 26 27 6 44
-BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),8+ REC,15.0,7,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",1/6,2/10,3/14,21,17,1.0,2 4 4 1 5 8
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),80+ RUSH_YDS,6.2,16,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",2/6,2/10,3/14,21,33,6.0,88 80 26 27 6 44
-BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),90+ RUSH_YDS,8.5,12,False,71 82 64 59 59 73,3 5 5 2 8 9,"GAME STATUS: Questionable; missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,0/14,0,0,6.0,88 80 26 27 6 44
-BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),100+ RUSH_YDS,9.5,11,False,46 52 58 56 49 55,0 4 1 3 5 5,,0/6,0/10,2/15,13,0,10.0,24 40 26 83 94 10
-BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),110+ RUSH_YDS,12.0,8,False,46 52 58 56 49 55,0 4 1 3 5 5,,0/6,0/10,1/15,7,0,10.0,24 40 26 83 94 10
+BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),10+ REC_YDS,1.278,78,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,8/10,10/14,71,67,3.0,3 30 37 3 30 39
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),100+ RUSH_YDS,12.0,8,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,0/14,0,0,6.0,88 80 26 27 6 44
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),110+ RUSH_YDS,15.0,7,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,0/14,0,0,6.0,88 80 26 27 6 44
+BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),15+ REC_YDS,1.5,67,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,8/10,10/14,71,67,3.0,3 30 37 3 30 39
+BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),2+ REC,1.2,83,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",5/6,9/10,13/14,93,83,1.0,2 4 4 1 5 8
+BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),20+ REC_YDS,1.877,53,True,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,6/10,8/14,57,67,3.0,3 30 37 3 30 39
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),20+ RUSH_YDS,1.111,90,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",5/6,9/10,12/14,86,83,6.0,88 80 26 27 6 44
+BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),25+ REC_YDS,2.34,43,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,5/10,6/14,43,67,3.0,3 30 37 3 30 39
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),25+ RUSH_YDS,1.2,83,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",5/6,9/10,12/14,86,83,6.0,88 80 26 27 6 44
+BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),3+ REC,1.575,63,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,8/10,11/14,79,67,1.0,2 4 4 1 5 8
+BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),30+ REC_YDS,2.94,34,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,5/10,6/14,43,67,3.0,3 30 37 3 30 39
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),30+ RUSH_YDS,1.313,76,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",3/6,7/10,10/14,71,50,6.0,88 80 26 27 6 44
+BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),4+ REC,2.34,43,True,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,6/10,8/14,57,67,1.0,2 4 4 1 5 8
+BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),40+ REC_YDS,4.6,22,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,1/10,2/14,14,0,3.0,3 30 37 3 30 39
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),40+ RUSH_YDS,1.658,60,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",3/6,5/10,8/14,57,50,6.0,88 80 26 27 6 44
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),44+ RUSH_YDS,1.877,53,True,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",3/6,5/10,8/14,57,50,6.0,88 80 26 27 6 44
+BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),5+ REC,3.8,26,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",2/6,3/10,5/14,36,33,1.0,2 4 4 1 5 8
+BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),5+ REC_YDS,1.1,91,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",4/6,8/10,11/14,79,67,3.0,3 30 37 3 30 39
+BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),50+ REC_YDS,6.8,15,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,1/14,7,0,3.0,3 30 37 3 30 39
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),50+ RUSH_YDS,2.24,45,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",2/6,4/10,7/14,50,33,6.0,88 80 26 27 6 44
+BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),6+ REC,6.5,15,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",1/6,2/10,3/14,21,17,1.0,2 4 4 1 5 8
+BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),60+ REC_YDS,9.8,10,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,1/14,7,0,3.0,3 30 37 3 30 39
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),60+ RUSH_YDS,3.1,32,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",2/6,2/10,4/14,29,33,6.0,88 80 26 27 6 44
+BAL @ CIN,Chase Brown,CIN,RB,BAL,113.7 (25),68+ RR_YDS,1.87,53,True,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",3/6,5/10,9/14,64,50,30.0,91 110 63 30 36 83
+BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),7+ REC,10.2,10,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",1/6,2/10,3/14,21,17,1.0,2 4 4 1 5 8
+BAL @ CIN,Chase Brown,CIN,RB,BAL,30.0 (18),70+ REC_YDS,13.8,7,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,1/14,7,0,3.0,3 30 37 3 30 39
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),70+ RUSH_YDS,4.5,22,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",2/6,2/10,3/14,21,33,6.0,88 80 26 27 6 44
+BAL @ CIN,Chase Brown,CIN,RB,BAL,4.7 (5),8+ REC,16.0,6,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",1/6,2/10,3/14,21,17,1.0,2 4 4 1 5 8
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),80+ RUSH_YDS,6.5,15,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",2/6,2/10,3/14,21,33,6.0,88 80 26 27 6 44
+BAL @ CIN,Chase Brown,CIN,RB,BAL,83.7 (25),90+ RUSH_YDS,9.0,11,False,71 82 64 59 59 73,3 5 5 2 8 9,"missed last team game; carries up (8.0 to 15.0), grade on new role",0/6,0/10,0/14,0,0,6.0,88 80 26 27 6 44
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),100+ RUSH_YDS,9.8,10,False,46 52 58 56 49 55,0 4 1 3 5 5,,0/6,0/10,2/15,13,0,10.0,24 40 26 83 94 10
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),110+ RUSH_YDS,13.0,8,False,46 52 58 56 49 55,0 4 1 3 5 5,,0/6,0/10,1/15,7,0,10.0,24 40 26 83 94 10
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,3.5 (26),2+ REC,2.06,49,True,46 52 58 56 49 55,0 4 1 3 5 5,,3/6,4/10,6/15,40,50,0.0,0 3 0 1 4 5
 BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),20+ RUSH_YDS,1.071,93,False,46 52 58 56 49 55,0 4 1 3 5 5,,5/6,9/10,14/15,93,83,10.0,24 40 26 83 94 10
-BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),25+ RUSH_YDS,1.149,87,False,46 52 58 56 49 55,0 4 1 3 5 5,,4/6,8/10,13/15,87,67,10.0,24 40 26 83 94 10
-BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),30+ RUSH_YDS,1.238,81,False,46 52 58 56 49 55,0 4 1 3 5 5,,3/6,7/10,12/15,80,50,10.0,24 40 26 83 94 10
-BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),40+ RUSH_YDS,1.505,66,False,46 52 58 56 49 55,0 4 1 3 5 5,,3/6,7/10,12/15,80,50,10.0,24 40 26 83 94 10
-BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),48+ RUSH_YDS,1.877,53,True,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,5/10,10/15,67,33,10.0,24 40 26 83 94 10
-BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),50+ RUSH_YDS,1.98,51,False,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,5/10,10/15,67,33,10.0,24 40 26 83 94 10
-BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),60+ RUSH_YDS,2.68,37,False,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,2/10,7/15,47,33,10.0,24 40 26 83 94 10
-BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),70+ RUSH_YDS,3.7,27,False,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,2/10,6/15,40,33,10.0,24 40 26 83 94 10
-BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),80+ RUSH_YDS,5.0,20,False,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,2/10,5/15,33,33,10.0,24 40 26 83 94 10
-BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),90+ RUSH_YDS,6.8,15,False,46 52 58 56 49 55,0 4 1 3 5 5,,1/6,1/10,3/15,20,17,10.0,24 40 26 83 94 10
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),100+ REC_YDS,9.8,10,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),110+ REC_YDS,13.0,8,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),125+ REC_YDS,18.0,6,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),15+ REC_YDS,1.1,91,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,6/9,6/9,67,67,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),2+ REC,1.083,92,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,6/9,6/9,67,67,0.0,5 4 3 3 0 1
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),20+ REC_YDS,1.172,85,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,6/9,6/9,67,67,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),25+ REC_YDS,1.263,79,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,6/9,6/9,67,67,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),3+ REC,1.303,77,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,6/9,6/9,67,67,0.0,5 4 3 3 0 1
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),30+ REC_YDS,1.385,72,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,5/9,5/9,56,67,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),4+ REC,1.725,58,True,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",2/6,3/9,3/9,33,33,0.0,5 4 3 3 0 1
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),40+ REC_YDS,1.694,59,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,5/9,5/9,56,67,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),44+ REC_YDS,1.877,53,True,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,4/9,4/9,44,67,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),5+ REC,2.62,38,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",1/6,1/9,1/9,11,17,0.0,5 4 3 3 0 1
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),50+ REC_YDS,2.18,46,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,4/9,4/9,44,67,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),6+ REC,4.1,24,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,5 4 3 3 0 1
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),60+ REC_YDS,2.88,35,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,4/9,4/9,44,67,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),7+ REC,7.3,14,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,5 4 3 3 0 1
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),70+ REC_YDS,3.8,26,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",2/6,2/9,2/9,22,33,0.0,78 63 80 61 0 13
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),8+ REC,11.0,9,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,5 4 3 3 0 1
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),80+ REC_YDS,5.1,20,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",1/6,1/9,1/9,11,17,0.0,78 63 80 61 0 13
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),25+ RUSH_YDS,1.154,87,False,46 52 58 56 49 55,0 4 1 3 5 5,,4/6,8/10,13/15,87,67,10.0,24 40 26 83 94 10
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),30+ RUSH_YDS,1.25,80,False,46 52 58 56 49 55,0 4 1 3 5 5,,3/6,7/10,12/15,80,50,10.0,24 40 26 83 94 10
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),40+ RUSH_YDS,1.549,65,False,46 52 58 56 49 55,0 4 1 3 5 5,,3/6,7/10,12/15,80,50,10.0,24 40 26 83 94 10
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),47+ RUSH_YDS,1.877,53,True,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,5/10,10/15,67,33,10.0,24 40 26 83 94 10
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),50+ RUSH_YDS,2.06,49,False,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,5/10,10/15,67,33,10.0,24 40 26 83 94 10
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,113.8 (24),60+ RR_YDS,1.885,53,True,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,4/10,9/15,60,33,20.0,24 44 26 86 111 20
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),60+ RUSH_YDS,2.78,36,False,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,2/10,7/15,47,33,10.0,24 40 26 83 94 10
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),70+ RUSH_YDS,3.8,26,False,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,2/10,6/15,40,33,10.0,24 40 26 83 94 10
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),80+ RUSH_YDS,5.3,19,False,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,2/10,5/15,33,33,10.0,24 40 26 83 94 10
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,22.2 (27),9+ REC_YDS,1.877,53,True,46 52 58 56 49 55,0 4 1 3 5 5,,2/6,2/10,5/15,33,33,0.0,0 4 0 3 17 10
+BAL @ CIN,Derrick Henry,BAL,RB,CIN,91.7 (19),90+ RUSH_YDS,7.4,14,False,46 52 58 56 49 55,0 4 1 3 5 5,,1/6,1/10,3/15,20,17,10.0,24 40 26 83 94 10
+BAL @ CIN,Drew Sample,CIN,TE,BAL,7.0 (3),1+ REC,1.25,80,False,52 46 51 54 48 64,2 3 3 1 1 3,,6/6,10/10,10/10,100,100,1.0,2 1 2 1 1 3
+BAL @ CIN,Drew Sample,CIN,TE,BAL,68.8 (2),10+ REC_YDS,2.1,48,False,52 46 51 54 48 64,2 3 3 1 1 3,,3/6,5/10,5/10,50,50,0.0,20 4 22 2 9 15
+BAL @ CIN,Drew Sample,CIN,TE,BAL,68.8 (2),15+ REC_YDS,2.98,34,False,52 46 51 54 48 64,2 3 3 1 1 3,,3/6,5/10,5/10,50,50,0.0,20 4 22 2 9 15
+BAL @ CIN,Drew Sample,CIN,TE,BAL,7.0 (3),2+ REC,2.06,49,True,52 46 51 54 48 64,2 3 3 1 1 3,,3/6,5/10,5/10,50,50,1.0,2 1 2 1 1 3
+BAL @ CIN,Drew Sample,CIN,TE,BAL,68.8 (2),20+ REC_YDS,4.5,22,False,52 46 51 54 48 64,2 3 3 1 1 3,,2/6,3/10,3/10,30,33,0.0,20 4 22 2 9 15
+BAL @ CIN,Drew Sample,CIN,TE,BAL,68.8 (2),25+ REC_YDS,6.5,15,False,52 46 51 54 48 64,2 3 3 1 1 3,,0/6,0/10,0/10,0,0,0.0,20 4 22 2 9 15
+BAL @ CIN,Drew Sample,CIN,TE,BAL,7.0 (3),3+ REC,4.2,24,False,52 46 51 54 48 64,2 3 3 1 1 3,,1/6,2/10,2/10,20,17,1.0,2 1 2 1 1 3
+BAL @ CIN,Drew Sample,CIN,TE,BAL,68.8 (2),30+ REC_YDS,9.8,10,False,52 46 51 54 48 64,2 3 3 1 1 3,,0/6,0/10,0/10,0,0,0.0,20 4 22 2 9 15
+BAL @ CIN,Drew Sample,CIN,TE,BAL,7.0 (3),4+ REC,9.0,11,False,52 46 51 54 48 64,2 3 3 1 1 3,,0/6,0/10,0/10,0,0,1.0,2 1 2 1 1 3
+BAL @ CIN,Drew Sample,CIN,TE,BAL,68.8 (2),5+ REC_YDS,1.488,67,False,52 46 51 54 48 64,2 3 3 1 1 3,,4/6,7/10,7/10,70,67,0.0,20 4 22 2 9 15
+BAL @ CIN,Drew Sample,CIN,TE,BAL,68.8 (2),8+ REC_YDS,1.833,55,True,52 46 51 54 48 64,2 3 3 1 1 3,,4/6,6/10,6/10,60,67,0.0,20 4 22 2 9 15
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),100+ REC_YDS,8.0,12,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),110+ REC_YDS,10.2,10,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),125+ REC_YDS,15.0,7,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),15+ REC_YDS,1.083,92,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,6/9,6/9,67,67,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),2+ REC,1.069,94,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,6/9,6/9,67,67,0.0,5 4 3 3 0 1
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),20+ REC_YDS,1.149,87,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,6/9,6/9,67,67,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),25+ REC_YDS,1.227,81,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,6/9,6/9,67,67,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),3+ REC,1.286,78,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,6/9,6/9,67,67,0.0,5 4 3 3 0 1
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),30+ REC_YDS,1.323,76,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,5/9,5/9,56,67,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),4+ REC,1.714,58,True,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",2/6,3/9,3/9,33,33,0.0,5 4 3 3 0 1
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),40+ REC_YDS,1.595,63,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,5/9,5/9,56,67,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),47+ REC_YDS,1.877,53,True,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,4/9,4/9,44,67,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),5+ REC,2.58,39,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",1/6,1/9,1/9,11,17,0.0,5 4 3 3 0 1
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),50+ REC_YDS,2.02,50,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,4/9,4/9,44,67,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),6+ REC,4.0,25,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,5 4 3 3 0 1
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),60+ REC_YDS,2.58,39,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",4/6,4/9,4/9,44,67,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),7+ REC,6.8,15,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,5 4 3 3 0 1
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),70+ REC_YDS,3.3,30,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",2/6,2/9,2/9,22,33,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),8+ REC,10.2,10,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,5 4 3 3 0 1
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),80+ REC_YDS,4.5,22,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",1/6,1/9,1/9,11,17,0.0,78 63 80 61 0 13
 BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,10.5 (18),9+ REC,18.0,6,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,5 4 3 3 0 1
-BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),90+ REC_YDS,7.3,14,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,78 63 80 61 0 13
+BAL @ CIN,Ja'Kobi Lane,BAL,WR,CIN,166.0 (9),90+ REC_YDS,5.9,17,False,90 88 63 64 57 65,7 7 4 11 0 1,"snaps up (62% to 89%), grade on new role",0/6,0/9,0/9,0,0,0.0,78 63 80 61 0 13
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,12.3 (10),10+ REC,4.2,24,False,82 89 89 88 81 97,5 16 8 23 5 9,,1/6,4/10,4/15,27,17,1.0,5 9 7 12 1 5
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),100+ REC_YDS,2.48,40,False,82 89 89 88 81 97,5 16 8 23 5 9,,2/6,5/10,5/15,33,33,15.0,30 121 80 172 15 31
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,12.3 (10),11+ REC,6.5,15,False,82 89 89 88 81 97,5 16 8 23 5 9,,1/6,3/10,3/15,20,17,1.0,5 9 7 12 1 5
@@ -71,163 +84,183 @@ BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),110+ REC_YDS,3.05,33,False,82 89 8
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,12.3 (10),12+ REC,9.5,11,False,82 89 89 88 81 97,5 16 8 23 5 9,,1/6,1/10,1/15,7,17,1.0,5 9 7 12 1 5
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),125+ REC_YDS,4.2,24,False,82 89 89 88 81 97,5 16 8 23 5 9,,1/6,4/10,4/15,27,17,15.0,30 121 80 172 15 31
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,12.3 (10),13+ REC,13.0,8,False,82 89 89 88 81 97,5 16 8 23 5 9,,0/6,0/10,0/15,0,0,1.0,5 9 7 12 1 5
-BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),150+ REC_YDS,7.8,13,False,82 89 89 88 81 97,5 16 8 23 5 9,,1/6,3/10,3/15,20,17,15.0,30 121 80 172 15 31
+BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),150+ REC_YDS,8.0,12,False,82 89 89 88 81 97,5 16 8 23 5 9,,1/6,3/10,3/15,20,17,15.0,30 121 80 172 15 31
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),175+ REC_YDS,13.8,7,False,82 89 89 88 81 97,5 16 8 23 5 9,,0/6,1/10,1/15,7,0,15.0,30 121 80 172 15 31
-BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),40+ REC_YDS,1.071,93,False,82 89 89 88 81 97,5 16 8 23 5 9,,3/6,7/10,10/15,67,50,15.0,30 121 80 172 15 31
+BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),40+ REC_YDS,1.069,94,False,82 89 89 88 81 97,5 16 8 23 5 9,,3/6,7/10,10/15,67,50,15.0,30 121 80 172 15 31
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,12.3 (10),5+ REC,1.154,87,False,82 89 89 88 81 97,5 16 8 23 5 9,,5/6,9/10,12/15,80,83,1.0,5 9 7 12 1 5
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),50+ REC_YDS,1.154,87,False,82 89 89 88 81 97,5 16 8 23 5 9,,3/6,7/10,10/15,67,50,15.0,30 121 80 172 15 31
-BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,12.3 (10),6+ REC,1.323,76,False,82 89 89 88 81 97,5 16 8 23 5 9,,3/6,6/10,9/15,60,50,1.0,5 9 7 12 1 5
+BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,12.3 (10),6+ REC,1.333,75,False,82 89 89 88 81 97,5 16 8 23 5 9,,3/6,6/10,9/15,60,50,1.0,5 9 7 12 1 5
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),60+ REC_YDS,1.286,78,False,82 89 89 88 81 97,5 16 8 23 5 9,,3/6,7/10,10/15,67,50,15.0,30 121 80 172 15 31
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,12.3 (10),7+ REC,1.633,61,True,82 89 89 88 81 97,5 16 8 23 5 9,,3/6,6/10,8/15,53,50,1.0,5 9 7 12 1 5
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),70+ REC_YDS,1.444,69,False,82 89 89 88 81 97,5 16 8 23 5 9,,3/6,6/10,9/15,60,50,15.0,30 121 80 172 15 31
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,12.3 (10),8+ REC,2.16,46,False,82 89 89 88 81 97,5 16 8 23 5 9,,2/6,5/10,6/15,40,33,1.0,5 9 7 12 1 5
-BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),80+ REC_YDS,1.685,59,False,82 89 89 88 81 97,5 16 8 23 5 9,,3/6,6/10,7/15,47,50,15.0,30 121 80 172 15 31
+BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),80+ REC_YDS,1.694,59,False,82 89 89 88 81 97,5 16 8 23 5 9,,3/6,6/10,7/15,47,50,15.0,30 121 80 172 15 31
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),86+ REC_YDS,1.877,53,True,82 89 89 88 81 97,5 16 8 23 5 9,,2/6,5/10,6/15,40,33,15.0,30 121 80 172 15 31
-BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,12.3 (10),9+ REC,2.98,34,False,82 89 89 88 81 97,5 16 8 23 5 9,,2/6,5/10,6/15,40,33,1.0,5 9 7 12 1 5
+BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,12.3 (10),9+ REC,2.94,34,False,82 89 89 88 81 97,5 16 8 23 5 9,,2/6,5/10,6/15,40,33,1.0,5 9 7 12 1 5
 BAL @ CIN,Ja'Marr Chase,CIN,WR,BAL,147.2 (16),90+ REC_YDS,2.02,50,False,82 89 89 88 81 97,5 16 8 23 5 9,,2/6,5/10,6/15,40,33,15.0,30 121 80 172 15 31
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,1+ PASS_TD,1.213,82,False,99 100 100 100 100 100,0 0 0 0 0 0,,4/6,6/10,10/14,71,67,0.0,1 0 3 1 1 0
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,10+ RUSH_YDS,2.18,46,False,99 100 100 100 100 100,0 0 0 0 0 0,,1/6,3/10,5/14,36,17,-6.0,13 1 -6 4 7 2
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,15+ RUSH_YDS,3.25,31,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,2/10,3/14,21,0,-6.0,13 1 -6 4 7 2
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,150+ PASS_YDS,1.063,94,False,99 100 100 100 100 100,0 0 0 0 0 0,,6/6,9/10,12/14,86,100,119.0,217 181 303 251 276 340
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,175+ PASS_YDS,1.167,86,False,99 100 100 100 100 100,0 0 0 0 0 0,,6/6,9/10,11/14,79,100,119.0,217 181 303 251 276 340
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,2+ PASS_TD,2.18,46,True,99 100 100 100 100 100,0 0 0 0 0 0,,1/6,2/10,4/14,29,17,0.0,1 0 3 1 1 0
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,20+ RUSH_YDS,4.9,20,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,-6.0,13 1 -6 4 7 2
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,200+ PASS_YDS,1.357,74,False,99 100 100 100 100 100,0 0 0 0 0 0,,5/6,8/10,10/14,71,83,119.0,217 181 303 251 276 340
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,225+ PASS_YDS,1.649,61,False,99 100 100 100 100 100,0 0 0 0 0 0,,4/6,6/10,8/14,57,67,119.0,217 181 303 251 276 340
+BAL @ CIN,Jack Endries,CIN,TE,BAL,7.0 (3),2+ REC,1.98,51,True,39 24 32 39 41 26,2 1 2 1 3 5,"3 low snap game(s) in last 6, check before counting misses",4/6,4/9,4/9,44,67,0.0,2 0 2 1 3 4
+BAL @ CIN,Jack Endries,CIN,TE,BAL,68.8 (2),9+ REC_YDS,1.833,55,True,39 24 32 39 41 26,2 1 2 1 3 5,"3 low snap game(s) in last 6, check before counting misses",4/6,4/9,4/9,44,67,0.0,12 0 14 4 45 33
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,1+ PASS_TD,1.227,81,False,99 100 100 100 100 100,0 0 0 0 0 0,,4/6,6/10,10/14,71,67,0.0,1 0 3 1 1 0
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,10+ RUSH_YDS,2.22,45,False,99 100 100 100 100 100,0 0 0 0 0 0,,1/6,3/10,5/14,36,17,-6.0,13 1 -6 4 7 2
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,15+ RUSH_YDS,3.3,30,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,2/10,3/14,21,0,-6.0,13 1 -6 4 7 2
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,150+ PASS_YDS,1.056,95,False,99 100 100 100 100 100,0 0 0 0 0 0,,6/6,9/10,12/14,86,100,119.0,217 181 303 251 276 340
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,175+ PASS_YDS,1.154,87,False,99 100 100 100 100 100,0 0 0 0 0 0,,6/6,9/10,11/14,79,100,119.0,217 181 303 251 276 340
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,2+ PASS_TD,2.32,43,True,99 100 100 100 100 100,0 0 0 0 0 0,,1/6,2/10,4/14,29,17,0.0,1 0 3 1 1 0
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,20+ RUSH_YDS,5.0,20,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,-6.0,13 1 -6 4 7 2
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,200+ PASS_YDS,1.345,74,False,99 100 100 100 100 100,0 0 0 0 0 0,,5/6,8/10,10/14,71,83,119.0,217 181 303 251 276 340
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,225+ PASS_YDS,1.633,61,False,99 100 100 100 100 100,0 0 0 0 0 0,,4/6,6/10,8/14,57,67,119.0,217 181 303 251 276 340
 BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,237+ PASS_YDS,1.877,53,True,99 100 100 100 100 100,0 0 0 0 0 0,,4/6,6/10,8/14,57,67,119.0,217 181 303 251 276 340
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,25+ RUSH_YDS,7.3,14,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,-6.0,13 1 -6 4 7 2
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,250+ PASS_YDS,2.18,46,False,99 100 100 100 100 100,0 0 0 0 0 0,,4/6,6/10,8/14,57,67,119.0,217 181 303 251 276 340
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,275+ PASS_YDS,3.0,33,False,99 100 100 100 100 100,0 0 0 0 0 0,,3/6,4/10,6/14,43,50,119.0,217 181 303 251 276 340
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,3+ PASS_TD,5.3,19,False,99 100 100 100 100 100,0 0 0 0 0 0,,1/6,2/10,2/14,14,17,0.0,1 0 3 1 1 0
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,30+ RUSH_YDS,9.8,10,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,-6.0,13 1 -6 4 7 2
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,300+ PASS_YDS,4.6,22,False,99 100 100 100 100 100,0 0 0 0 0 0,,2/6,2/10,2/14,14,33,119.0,217 181 303 251 276 340
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,25+ RUSH_YDS,7.4,14,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,-6.0,13 1 -6 4 7 2
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,250+ PASS_YDS,2.2,45,False,99 100 100 100 100 100,0 0 0 0 0 0,,4/6,6/10,8/14,57,67,119.0,217 181 303 251 276 340
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,275+ PASS_YDS,3.05,33,False,99 100 100 100 100 100,0 0 0 0 0 0,,3/6,4/10,6/14,43,50,119.0,217 181 303 251 276 340
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,3+ PASS_TD,5.9,17,False,99 100 100 100 100 100,0 0 0 0 0 0,,1/6,2/10,2/14,14,17,0.0,1 0 3 1 1 0
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,30+ RUSH_YDS,10.2,10,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,-6.0,13 1 -6 4 7 2
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,300+ PASS_YDS,4.5,22,False,99 100 100 100 100 100,0 0 0 0 0 0,,2/6,2/10,2/14,14,33,119.0,217 181 303 251 276 340
 BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,325+ PASS_YDS,6.8,15,False,99 100 100 100 100 100,0 0 0 0 0 0,,1/6,1/10,1/14,7,17,119.0,217 181 303 251 276 340
 BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,350+ PASS_YDS,10.2,10,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,119.0,217 181 303 251 276 340
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,375+ PASS_YDS,15.0,7,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,119.0,217 181 303 251 276 340
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,4+ PASS_TD,15.0,7,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,0.0,1 0 3 1 1 0
-BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,5+ RUSH_YDS,1.505,66,False,99 100 100 100 100 100,0 0 0 0 0 0,,2/6,5/10,8/14,57,33,-6.0,13 1 -6 4 7 2
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,375+ PASS_YDS,16.0,6,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,119.0,217 181 303 251 276 340
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,4+ PASS_TD,16.0,6,False,99 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,0.0,1 0 3 1 1 0
+BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,5+ RUSH_YDS,1.5,67,False,99 100 100 100 100 100,0 0 0 0 0 0,,2/6,5/10,8/14,57,33,-6.0,13 1 -6 4 7 2
 BAL @ CIN,Jacoby Brissett,BAL,QB,CIN,,8+ RUSH_YDS,1.877,53,True,99 100 100 100 100 100,0 0 0 0 0 0,,1/6,3/10,5/14,36,17,-6.0,13 1 -6 4 7 2
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,10+ RUSH_YDS,2.36,42,False,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,4/10,7/15,47,33,-1.0,8 -1 20 0 35 -1
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,15+ RUSH_YDS,3.4,29,False,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,2/10,3/15,20,33,-1.0,8 -1 20 0 35 -1
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,2+ PASS_TD,1.25,80,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,0.0,4 2 0 0 1 2
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,20+ RUSH_YDS,5.1,20,False,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,2/10,3/15,20,33,-1.0,8 -1 20 0 35 -1
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,200+ PASS_YDS,1.111,90,False,89 90 100 92 100 100,0 0 0 0 0 0,,4/6,8/10,12/15,80,67,117.0,117 257 217 306 141 300
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,225+ PASS_YDS,1.238,81,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,117.0,117 257 217 306 141 300
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,25+ RUSH_YDS,7.8,13,False,89 90 100 92 100 100,0 0 0 0 0 0,,1/6,1/10,1/15,7,17,-1.0,8 -1 20 0 35 -1
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,250+ PASS_YDS,1.435,70,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,117.0,117 257 217 306 141 300
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,275+ PASS_YDS,1.8,56,False,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,5/10,7/15,47,33,117.0,117 257 217 306 141 300
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,278+ PASS_YDS,1.877,53,True,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,5/10,7/15,47,33,117.0,117 257 217 306 141 300
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,3+ PASS_TD,1.98,51,True,89 90 100 92 100 100,0 0 0 0 0 0,,1/6,5/10,7/15,47,17,0.0,4 2 0 0 1 2
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,30+ RUSH_YDS,10.2,10,False,89 90 100 92 100 100,0 0 0 0 0 0,,1/6,1/10,1/15,7,17,-1.0,8 -1 20 0 35 -1
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,300+ PASS_YDS,2.44,41,False,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,4/10,5/15,33,33,117.0,117 257 217 306 141 300
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,325+ PASS_YDS,3.4,29,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,2/10,3/15,20,0,117.0,117 257 217 306 141 300
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,10+ RUSH_YDS,2.1,48,False,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,4/10,7/15,47,33,-1.0,8 -1 20 0 35 -1
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,15+ RUSH_YDS,3.0,33,False,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,2/10,3/15,20,33,-1.0,8 -1 20 0 35 -1
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,2+ PASS_TD,1.204,83,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,0.0,4 2 0 0 1 2
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,20+ RUSH_YDS,4.5,22,False,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,2/10,3/15,20,33,-1.0,8 -1 20 0 35 -1
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,200+ PASS_YDS,1.091,92,False,89 90 100 92 100 100,0 0 0 0 0 0,,4/6,8/10,12/15,80,67,117.0,117 257 217 306 141 300
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,225+ PASS_YDS,1.213,82,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,117.0,117 257 217 306 141 300
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,25+ RUSH_YDS,6.5,15,False,89 90 100 92 100 100,0 0 0 0 0 0,,1/6,1/10,1/15,7,17,-1.0,8 -1 20 0 35 -1
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,250+ PASS_YDS,1.408,71,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,117.0,117 257 217 306 141 300
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,275+ PASS_YDS,1.769,57,False,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,5/10,7/15,47,33,117.0,117 257 217 306 141 300
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,280+ PASS_YDS,1.877,53,True,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,5/10,7/15,47,33,117.0,117 257 217 306 141 300
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,3+ PASS_TD,1.847,54,True,89 90 100 92 100 100,0 0 0 0 0 0,,1/6,5/10,7/15,47,17,0.0,4 2 0 0 1 2
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,30+ RUSH_YDS,9.5,11,False,89 90 100 92 100 100,0 0 0 0 0 0,,1/6,1/10,1/15,7,17,-1.0,8 -1 20 0 35 -1
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,300+ PASS_YDS,2.38,42,False,89 90 100 92 100 100,0 0 0 0 0 0,,2/6,4/10,5/15,33,33,117.0,117 257 217 306 141 300
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,325+ PASS_YDS,3.35,30,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,2/10,3/15,20,0,117.0,117 257 217 306 141 300
 BAL @ CIN,Joe Burrow,CIN,QB,BAL,,350+ PASS_YDS,5.1,20,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,2/10,3/15,20,0,117.0,117 257 217 306 141 300
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,375+ PASS_YDS,8.5,12,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,2/10,3/15,20,0,117.0,117 257 217 306 141 300
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,4+ PASS_TD,4.1,24,False,89 90 100 92 100 100,0 0 0 0 0 0,,1/6,4/10,5/15,33,17,0.0,4 2 0 0 1 2
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,400+ PASS_YDS,13.0,8,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,2/10,3/15,20,0,117.0,117 257 217 306 141 300
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,5+ PASS_TD,10.2,10,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,1/10,1/15,7,0,0.0,4 2 0 0 1 2
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,5+ RUSH_YDS,1.633,61,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,11/15,73,50,-1.0,8 -1 20 0 35 -1
-BAL @ CIN,Joe Burrow,CIN,QB,BAL,,7+ RUSH_YDS,1.877,53,True,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,-1.0,8 -1 20 0 35 -1
-BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),10+ REC_YDS,1.444,69,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,7/10,10/15,67,83,1.0,1 39 15 24 27 34
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,375+ PASS_YDS,7.8,13,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,2/10,3/15,20,0,117.0,117 257 217 306 141 300
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,4+ PASS_TD,3.8,26,False,89 90 100 92 100 100,0 0 0 0 0 0,,1/6,4/10,5/15,33,17,0.0,4 2 0 0 1 2
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,40+ RUSH_YDS,16.0,6,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,0/10,0/15,0,0,-1.0,8 -1 20 0 35 -1
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,400+ PASS_YDS,12.0,8,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,2/10,3/15,20,0,117.0,117 257 217 306 141 300
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,425+ PASS_YDS,18.0,6,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,1/10,2/15,13,0,117.0,117 257 217 306 141 300
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,5+ PASS_TD,9.8,10,False,89 90 100 92 100 100,0 0 0 0 0 0,,0/6,1/10,1/15,7,0,0.0,4 2 0 0 1 2
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,5+ RUSH_YDS,1.488,67,False,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,7/10,11/15,73,50,-1.0,8 -1 20 0 35 -1
+BAL @ CIN,Joe Burrow,CIN,QB,BAL,,8+ RUSH_YDS,1.833,55,True,89 90 100 92 100 100,0 0 0 0 0 0,,3/6,6/10,9/15,60,50,-1.0,8 -1 20 0 35 -1
+BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),10+ REC_YDS,1.385,72,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,7/10,10/15,67,83,1.0,1 39 15 24 27 34
 BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),100+ RUSH_YDS,15.0,7,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",1/6,1/10,1/15,7,17,0.0,102 31 84 41 69 4
-BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),15+ REC_YDS,1.769,57,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,7/10,8/15,53,83,1.0,1 39 15 24 27 34
-BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),15+ RUSH_YDS,1.083,92,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,7/10,10/15,67,83,0.0,102 31 84 41 69 4
-BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),16+ REC_YDS,1.877,53,True,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",4/6,6/10,7/15,47,67,1.0,1 39 15 24 27 34
-BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),2+ REC,1.345,74,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,9/10,12/15,80,83,1.0,1 6 3 2 4 5
-BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),20+ REC_YDS,2.28,44,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",4/6,6/10,7/15,47,67,1.0,1 39 15 24 27 34
-BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),20+ RUSH_YDS,1.182,85,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,6/10,8/15,53,83,0.0,102 31 84 41 69 4
-BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),25+ REC_YDS,2.88,35,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",3/6,4/10,4/15,27,50,1.0,1 39 15 24 27 34
-BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),25+ RUSH_YDS,1.303,77,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,6/10,8/15,53,83,0.0,102 31 84 41 69 4
-BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),3+ REC,2.02,50,True,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",4/6,8/10,8/15,53,67,1.0,1 6 3 2 4 5
-BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),30+ REC_YDS,3.7,27,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",2/6,2/10,2/15,13,33,1.0,1 39 15 24 27 34
-BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),30+ RUSH_YDS,1.455,69,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,6/10,8/15,53,83,0.0,102 31 84 41 69 4
-BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),38+ RUSH_YDS,1.877,53,True,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",4/6,5/10,6/15,40,67,0.0,102 31 84 41 69 4
-BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),4+ REC,3.3,30,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",3/6,4/10,4/15,27,50,1.0,1 6 3 2 4 5
-BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),40+ REC_YDS,5.9,17,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",0/6,0/10,0/15,0,0,1.0,1 39 15 24 27 34
-BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),40+ RUSH_YDS,2.0,50,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",4/6,5/10,6/15,40,67,0.0,102 31 84 41 69 4
-BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),5+ REC,5.9,17,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",2/6,2/10,2/15,13,33,1.0,1 6 3 2 4 5
-BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),5+ REC_YDS,1.2,83,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,9/10,13/15,87,83,1.0,1 39 15 24 27 34
-BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),50+ REC_YDS,9.0,11,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",0/6,0/10,0/15,0,0,1.0,1 39 15 24 27 34
-BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),50+ RUSH_YDS,2.82,35,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",3/6,4/10,5/15,33,50,0.0,102 31 84 41 69 4
-BAL @ CIN,Justice Hill,BAL,RB,CIN,113.8 (24),58+ RR_YDS,1.877,53,True,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,6/10,7/15,47,83,9.0,103 70 99 65 96 38
-BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),6+ REC,10.2,10,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",1/6,1/10,1/15,7,17,1.0,1 6 3 2 4 5
-BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),60+ REC_YDS,13.0,8,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",0/6,0/10,0/15,0,0,1.0,1 39 15 24 27 34
-BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),60+ RUSH_YDS,4.1,24,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",3/6,4/10,5/15,33,50,0.0,102 31 84 41 69 4
+BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),15+ REC_YDS,1.694,59,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,7/10,8/15,53,83,1.0,1 39 15 24 27 34
+BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),15+ RUSH_YDS,1.069,94,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,7/10,10/15,67,83,0.0,102 31 84 41 69 4
+BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),17+ REC_YDS,1.877,53,True,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",4/6,6/10,7/15,47,67,1.0,1 39 15 24 27 34
+BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),2+ REC,1.313,76,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,9/10,12/15,80,83,1.0,1 6 3 2 4 5
+BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),20+ REC_YDS,2.16,46,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",4/6,6/10,7/15,47,67,1.0,1 39 15 24 27 34
+BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),20+ RUSH_YDS,1.154,87,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,6/10,8/15,53,83,0.0,102 31 84 41 69 4
+BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),25+ REC_YDS,2.78,36,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",3/6,4/10,4/15,27,50,1.0,1 39 15 24 27 34
+BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),25+ RUSH_YDS,1.286,78,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,6/10,8/15,53,83,0.0,102 31 84 41 69 4
+BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),3+ REC,1.926,52,True,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",4/6,8/10,8/15,53,67,1.0,1 6 3 2 4 5
+BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),30+ REC_YDS,3.4,29,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",2/6,2/10,2/15,13,33,1.0,1 39 15 24 27 34
+BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),30+ RUSH_YDS,1.435,70,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,6/10,8/15,53,83,0.0,102 31 84 41 69 4
+BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),39+ RUSH_YDS,1.877,53,True,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",4/6,5/10,6/15,40,67,0.0,102 31 84 41 69 4
+BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),4+ REC,3.25,31,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",3/6,4/10,4/15,27,50,1.0,1 6 3 2 4 5
+BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),40+ REC_YDS,5.3,19,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",0/6,0/10,0/15,0,0,1.0,1 39 15 24 27 34
+BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),40+ RUSH_YDS,1.943,51,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",4/6,5/10,6/15,40,67,0.0,102 31 84 41 69 4
+BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),5+ REC,5.7,18,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",2/6,2/10,2/15,13,33,1.0,1 6 3 2 4 5
+BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),5+ REC_YDS,1.167,86,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,9/10,13/15,87,83,1.0,1 39 15 24 27 34
+BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),50+ REC_YDS,8.5,12,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",0/6,0/10,0/15,0,0,1.0,1 39 15 24 27 34
+BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),50+ RUSH_YDS,2.78,36,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",3/6,4/10,5/15,33,50,0.0,102 31 84 41 69 4
+BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),6+ REC,9.8,10,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",1/6,1/10,1/15,7,17,1.0,1 6 3 2 4 5
+BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),60+ REC_YDS,12.0,8,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",0/6,0/10,0/15,0,0,1.0,1 39 15 24 27 34
+BAL @ CIN,Justice Hill,BAL,RB,CIN,113.8 (24),60+ RR_YDS,1.877,53,True,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",5/6,6/10,7/15,47,83,9.0,103 70 99 65 96 38
+BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),60+ RUSH_YDS,4.0,25,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",3/6,4/10,5/15,33,50,0.0,102 31 84 41 69 4
 BAL @ CIN,Justice Hill,BAL,RB,CIN,3.5 (26),7+ REC,16.0,6,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",0/6,0/10,0/15,0,0,1.0,1 6 3 2 4 5
-BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),70+ REC_YDS,18.0,6,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",0/6,0/10,0/15,0,0,1.0,1 39 15 24 27 34
+BAL @ CIN,Justice Hill,BAL,RB,CIN,22.2 (27),70+ REC_YDS,16.0,6,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",0/6,0/10,0/15,0,0,1.0,1 39 15 24 27 34
 BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),70+ RUSH_YDS,5.9,17,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",2/6,3/10,4/15,27,33,0.0,102 31 84 41 69 4
 BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),80+ RUSH_YDS,8.5,12,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",2/6,3/10,3/15,20,33,0.0,102 31 84 41 69 4
 BAL @ CIN,Justice Hill,BAL,RB,CIN,91.7 (19),90+ RUSH_YDS,11.0,9,False,54 47 40 44 55 48,2 7 3 3 5 7,"carries up (5.2 to 11.5), grade on new role",1/6,1/10,1/15,7,17,0.0,102 31 84 41 69 4
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),10+ REC_YDS,1.182,85,False,65 66 58 52 62 58,6 4 2 3 3 8,,6/6,9/10,14/15,93,100,4.0,39 23 19 20 14 82
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),15+ REC_YDS,1.333,75,False,65 66 58 52 62 58,6 4 2 3 3 8,,5/6,7/10,12/15,80,83,4.0,39 23 19 20 14 82
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),2+ REC,1.154,87,False,65 66 58 52 62 58,6 4 2 3 3 8,,6/6,9/10,14/15,93,100,1.0,5 3 2 2 2 8
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),20+ REC_YDS,1.556,64,False,65 66 58 52 62 58,6 4 2 3 3 8,,4/6,5/10,10/15,67,67,4.0,39 23 19 20 14 82
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),25+ REC_YDS,1.877,53,True,65 66 58 52 62 58,6 4 2 3 3 8,,2/6,2/10,6/15,40,33,4.0,39 23 19 20 14 82
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),3+ REC,1.488,67,False,65 66 58 52 62 58,6 4 2 3 3 8,,3/6,5/10,10/15,67,50,1.0,5 3 2 2 2 8
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),30+ REC_YDS,2.3,43,False,65 66 58 52 62 58,6 4 2 3 3 8,,2/6,2/10,4/15,27,33,4.0,39 23 19 20 14 82
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),10+ REC_YDS,1.167,86,False,65 66 58 52 62 58,6 4 2 3 3 8,,6/6,9/10,14/15,93,100,4.0,39 23 19 20 14 82
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),15+ REC_YDS,1.313,76,False,65 66 58 52 62 58,6 4 2 3 3 8,,5/6,7/10,12/15,80,83,4.0,39 23 19 20 14 82
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),2+ REC,1.167,86,False,65 66 58 52 62 58,6 4 2 3 3 8,,6/6,9/10,14/15,93,100,1.0,5 3 2 2 2 8
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),20+ REC_YDS,1.505,66,False,65 66 58 52 62 58,6 4 2 3 3 8,,4/6,5/10,10/15,67,67,4.0,39 23 19 20 14 82
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),25+ REC_YDS,1.8,56,False,65 66 58 52 62 58,6 4 2 3 3 8,,2/6,2/10,6/15,40,33,4.0,39 23 19 20 14 82
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),26+ REC_YDS,1.877,53,True,65 66 58 52 62 58,6 4 2 3 3 8,,2/6,2/10,6/15,40,33,4.0,39 23 19 20 14 82
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),3+ REC,1.505,66,False,65 66 58 52 62 58,6 4 2 3 3 8,,3/6,5/10,10/15,67,50,1.0,5 3 2 2 2 8
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),30+ REC_YDS,2.22,45,False,65 66 58 52 62 58,6 4 2 3 3 8,,2/6,2/10,4/15,27,33,4.0,39 23 19 20 14 82
 BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),4+ REC,2.2,45,True,65 66 58 52 62 58,6 4 2 3 3 8,,2/6,2/10,6/15,40,33,1.0,5 3 2 2 2 8
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),40+ REC_YDS,3.5,29,False,65 66 58 52 62 58,6 4 2 3 3 8,,1/6,1/10,3/15,20,17,4.0,39 23 19 20 14 82
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),5+ REC,3.6,28,False,65 66 58 52 62 58,6 4 2 3 3 8,,2/6,2/10,4/15,27,33,1.0,5 3 2 2 2 8
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),5+ REC_YDS,1.063,94,False,65 66 58 52 62 58,6 4 2 3 3 8,,6/6,9/10,14/15,93,100,4.0,39 23 19 20 14 82
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),50+ REC_YDS,5.5,18,False,65 66 58 52 62 58,6 4 2 3 3 8,,1/6,1/10,1/15,7,17,4.0,39 23 19 20 14 82
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),6+ REC,5.9,17,False,65 66 58 52 62 58,6 4 2 3 3 8,,1/6,1/10,2/15,13,17,1.0,5 3 2 2 2 8
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),40+ REC_YDS,3.4,29,False,65 66 58 52 62 58,6 4 2 3 3 8,,1/6,1/10,3/15,20,17,4.0,39 23 19 20 14 82
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),5+ REC,3.7,27,False,65 66 58 52 62 58,6 4 2 3 3 8,,2/6,2/10,4/15,27,33,1.0,5 3 2 2 2 8
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),5+ REC_YDS,1.056,95,False,65 66 58 52 62 58,6 4 2 3 3 8,,6/6,9/10,14/15,93,100,4.0,39 23 19 20 14 82
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),50+ REC_YDS,5.3,19,False,65 66 58 52 62 58,6 4 2 3 3 8,,1/6,1/10,1/15,7,17,4.0,39 23 19 20 14 82
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),6+ REC,6.2,16,False,65 66 58 52 62 58,6 4 2 3 3 8,,1/6,1/10,2/15,13,17,1.0,5 3 2 2 2 8
 BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),60+ REC_YDS,8.5,12,False,65 66 58 52 62 58,6 4 2 3 3 8,,1/6,1/10,1/15,7,17,4.0,39 23 19 20 14 82
-BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),7+ REC,9.8,10,False,65 66 58 52 62 58,6 4 2 3 3 8,,1/6,1/10,1/15,7,17,1.0,5 3 2 2 2 8
+BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),7+ REC,10.2,10,False,65 66 58 52 62 58,6 4 2 3 3 8,,1/6,1/10,1/15,7,17,1.0,5 3 2 2 2 8
 BAL @ CIN,Mark Andrews,BAL,TE,CIN,70.3 (1),70+ REC_YDS,13.0,8,False,65 66 58 52 62 58,6 4 2 3 3 8,,1/6,1/10,1/15,7,17,4.0,39 23 19 20 14 82
 BAL @ CIN,Mark Andrews,BAL,TE,CIN,5.8 (7),8+ REC,16.0,6,False,65 66 58 52 62 58,6 4 2 3 3 8,,1/6,1/10,1/15,7,17,1.0,5 3 2 2 2 8
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),1+ REC,1.063,94,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",5/6,9/10,13/14,93,83,0.0,1 0 2 1 1 5
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),10+ REC_YDS,1.25,80,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",5/6,7/10,10/14,71,83,0.0,11 0 39 12 11 77
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),15+ REC_YDS,1.417,71,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,3/10,6/14,43,33,0.0,11 0 39 12 11 77
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),2+ REC,1.4,71,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,4/10,7/14,50,33,0.0,1 0 2 1 1 5
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),20+ REC_YDS,1.676,60,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,3/10,6/14,43,33,0.0,11 0 39 12 11 77
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),23+ REC_YDS,1.877,53,True,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,3/10,6/14,43,33,0.0,11 0 39 12 11 77
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),25+ REC_YDS,2.0,50,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,3/10,6/14,43,33,0.0,11 0 39 12 11 77
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),3+ REC,2.22,45,True,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,5/14,36,17,0.0,1 0 2 1 1 5
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),30+ REC_YDS,2.44,41,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,3/10,6/14,43,33,0.0,11 0 39 12 11 77
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),4+ REC,3.9,26,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,3/14,21,17,0.0,1 0 2 1 1 5
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),40+ REC_YDS,3.65,27,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,4/14,29,17,0.0,11 0 39 12 11 77
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),5+ REC,7.4,14,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,1/10,2/14,14,17,0.0,1 0 2 1 1 5
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),5+ REC_YDS,1.111,90,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",5/6,9/10,12/14,86,83,0.0,11 0 39 12 11 77
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),50+ REC_YDS,5.5,18,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,3/14,21,17,0.0,11 0 39 12 11 77
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),6+ REC,13.6,7,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/14,0,0,0.0,1 0 2 1 1 5
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),60+ REC_YDS,8.5,12,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,3/14,21,17,0.0,11 0 39 12 11 77
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),70+ REC_YDS,13.0,8,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,3/14,21,17,0.0,11 0 39 12 11 77
-BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),80+ REC_YDS,18.0,6,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/14,0,0,0.0,11 0 39 12 11 77
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),1+ REC,1.091,92,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",5/6,9/10,13/14,93,83,0.0,1 0 2 1 1 5
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),10+ REC_YDS,1.345,74,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",5/6,7/10,10/14,71,83,0.0,11 0 39 12 11 77
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),15+ REC_YDS,1.581,63,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,3/10,6/14,43,33,0.0,11 0 39 12 11 77
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),19+ REC_YDS,1.877,53,True,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,3/10,6/14,43,33,0.0,11 0 39 12 11 77
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),2+ REC,1.532,65,True,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,4/10,7/14,50,33,0.0,1 0 2 1 1 5
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),20+ REC_YDS,1.962,51,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,3/10,6/14,43,33,0.0,11 0 39 12 11 77
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),25+ REC_YDS,2.4,42,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,3/10,6/14,43,33,0.0,11 0 39 12 11 77
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),3+ REC,2.62,38,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,5/14,36,17,0.0,1 0 2 1 1 5
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),30+ REC_YDS,3.0,33,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",2/6,3/10,6/14,43,33,0.0,11 0 39 12 11 77
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),4+ REC,4.9,20,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,3/14,21,17,0.0,1 0 2 1 1 5
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),40+ REC_YDS,4.7,21,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,4/14,29,17,0.0,11 0 39 12 11 77
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),5+ REC,9.5,11,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,1/10,2/14,14,17,0.0,1 0 2 1 1 5
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),5+ REC_YDS,1.167,86,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",5/6,9/10,12/14,86,83,0.0,11 0 39 12 11 77
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),50+ REC_YDS,7.4,14,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,3/14,21,17,0.0,11 0 39 12 11 77
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,7.0 (3),6+ REC,16.0,6,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/14,0,0,0.0,1 0 2 1 1 5
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),60+ REC_YDS,10.2,10,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,3/14,21,17,0.0,11 0 39 12 11 77
+BAL @ CIN,Mike Gesicki,CIN,TE,BAL,68.8 (2),70+ REC_YDS,15.0,7,False,28 43 32 25 31 47,3 2 4 1 2 6,"4 low snap game(s) in last 6, check before counting misses",1/6,2/10,3/14,21,17,0.0,11 0 39 12 11 77
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,4.7 (5),1+ REC,1.182,85,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",4/6,6/10,10/15,67,67,0.0,3 2 1 0 0 4
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,30.0 (18),10+ REC_YDS,1.877,53,True,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",3/6,4/10,7/15,47,50,0.0,29 11 7 0 0 71
 BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),100+ RUSH_YDS,16.0,6,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/15,7,17,5.0,137 5 14 17 64 26
-BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),15+ RUSH_YDS,1.111,90,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",4/6,6/10,8/15,53,67,5.0,137 5 14 17 64 26
-BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),20+ RUSH_YDS,1.222,82,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",3/6,4/10,6/15,40,50,5.0,137 5 14 17 64 26
-BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),25+ RUSH_YDS,1.364,73,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",3/6,4/10,5/15,33,50,5.0,137 5 14 17 64 26
-BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),30+ RUSH_YDS,1.538,65,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,3/10,4/15,27,33,5.0,137 5 14 17 64 26
-BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),36+ RUSH_YDS,1.877,53,True,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,3/10,4/15,27,33,5.0,137 5 14 17 64 26
-BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),40+ RUSH_YDS,2.16,46,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,3/10,4/15,27,33,5.0,137 5 14 17 64 26
-BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),50+ RUSH_YDS,3.05,33,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,2/10,3/15,20,33,5.0,137 5 14 17 64 26
-BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),60+ RUSH_YDS,4.5,22,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,2/10,3/15,20,33,5.0,137 5 14 17 64 26
-BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),70+ RUSH_YDS,6.5,15,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/15,7,17,5.0,137 5 14 17 64 26
-BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),80+ RUSH_YDS,9.0,11,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/15,7,17,5.0,137 5 14 17 64 26
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,30.0 (18),15+ REC_YDS,2.62,38,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,3/10,5/15,33,33,0.0,29 11 7 0 0 71
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),15+ RUSH_YDS,1.125,89,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",4/6,6/10,8/15,53,67,5.0,137 5 14 17 64 26
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,4.7 (5),2+ REC,1.82,55,True,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",3/6,4/10,6/15,40,50,0.0,3 2 1 0 0 4
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,30.0 (18),20+ REC_YDS,3.65,27,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,3/10,4/15,27,33,0.0,29 11 7 0 0 71
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),20+ RUSH_YDS,1.238,81,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",3/6,4/10,6/15,40,50,5.0,137 5 14 17 64 26
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,30.0 (18),25+ REC_YDS,5.0,20,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,3/10,4/15,27,33,0.0,29 11 7 0 0 71
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),25+ RUSH_YDS,1.4,71,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",3/6,4/10,5/15,33,50,5.0,137 5 14 17 64 26
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,4.7 (5),3+ REC,3.4,29,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,3/10,4/15,27,33,0.0,3 2 1 0 0 4
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,30.0 (18),30+ REC_YDS,6.8,15,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",1/6,1/10,2/15,13,17,0.0,29 11 7 0 0 71
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),30+ RUSH_YDS,1.595,63,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,3/10,4/15,27,33,5.0,137 5 14 17 64 26
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),35+ RUSH_YDS,1.877,53,True,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,3/10,4/15,27,33,5.0,137 5 14 17 64 26
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,4.7 (5),4+ REC,6.8,15,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",1/6,2/10,2/15,13,17,0.0,3 2 1 0 0 4
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,30.0 (18),40+ REC_YDS,10.2,10,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/15,7,17,0.0,29 11 7 0 0 71
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),40+ RUSH_YDS,2.2,45,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,3/10,4/15,27,33,5.0,137 5 14 17 64 26
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,113.7 (25),48+ RR_YDS,1.87,53,True,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",3/6,3/10,5/15,33,50,16.0,166 16 21 17 64 97
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,4.7 (5),5+ REC,13.0,8,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/15,0,0,0.0,3 2 1 0 0 4
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,30.0 (18),5+ REC_YDS,1.385,72,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",4/6,6/10,10/15,67,67,0.0,29 11 7 0 0 71
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,30.0 (18),50+ REC_YDS,16.0,6,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/15,7,17,0.0,29 11 7 0 0 71
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),50+ RUSH_YDS,3.1,32,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,2/10,3/15,20,33,5.0,137 5 14 17 64 26
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),60+ RUSH_YDS,4.6,22,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",2/6,2/10,3/15,20,33,5.0,137 5 14 17 64 26
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),70+ RUSH_YDS,6.8,15,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/15,7,17,5.0,137 5 14 17 64 26
+BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),80+ RUSH_YDS,9.5,11,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/15,7,17,5.0,137 5 14 17 64 26
 BAL @ CIN,Samaje Perine,CIN,RB,BAL,83.7 (25),90+ RUSH_YDS,13.0,8,False,72 30 30 35 49 50,4 2 1 0 0 4,"targets up (1.2 to 3.0), grade on new role; 2 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/15,7,17,5.0,137 5 14 17 64 26
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),100+ REC_YDS,3.7,27,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,3/10,3/13,23,0,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),110+ REC_YDS,4.6,22,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,3/10,3/13,23,0,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),125+ REC_YDS,6.8,15,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,3/10,3/13,23,0,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),150+ REC_YDS,12.0,8,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,2/10,2/13,15,0,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),25+ REC_YDS,1.069,94,False,77 79 71 97 77 68,2 8 6 3 6 6,,5/6,8/10,11/13,85,83,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),3+ REC,1.143,87,False,77 79 71 97 77 68,2 8 6 3 6 6,,4/6,7/10,10/13,77,67,1.0,1 6 3 2 5 5
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),30+ REC_YDS,1.111,90,False,77 79 71 97 77 68,2 8 6 3 6 6,,5/6,8/10,11/13,85,83,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),4+ REC,1.385,72,False,77 79 71 97 77 68,2 8 6 3 6 6,,3/6,6/10,8/13,62,50,1.0,1 6 3 2 5 5
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),40+ REC_YDS,1.227,81,False,77 79 71 97 77 68,2 8 6 3 6 6,,4/6,7/10,10/13,77,67,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),5+ REC,1.877,53,True,77 79 71 97 77 68,2 8 6 3 6 6,,3/6,6/10,8/13,62,50,1.0,1 6 3 2 5 5
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),50+ REC_YDS,1.385,72,False,77 79 71 97 77 68,2 8 6 3 6 6,,2/6,5/10,8/13,62,33,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),6+ REC,2.82,35,False,77 79 71 97 77 68,2 8 6 3 6 6,,1/6,4/10,5/13,38,17,1.0,1 6 3 2 5 5
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),60+ REC_YDS,1.617,62,False,77 79 71 97 77 68,2 8 6 3 6 6,,2/6,5/10,7/13,54,33,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),68+ REC_YDS,1.877,53,True,77 79 71 97 77 68,2 8 6 3 6 6,,1/6,4/10,6/13,46,17,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),7+ REC,4.5,22,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,2/10,2/13,15,0,1.0,1 6 3 2 5 5
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),70+ REC_YDS,1.943,51,False,77 79 71 97 77 68,2 8 6 3 6 6,,1/6,4/10,6/13,46,17,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),8+ REC,7.4,14,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,2/10,2/13,15,0,1.0,1 6 3 2 5 5
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),80+ REC_YDS,2.4,42,False,77 79 71 97 77 68,2 8 6 3 6 6,,1/6,4/10,6/13,46,17,3.0,3 96 46 43 66 32
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),9+ REC,12.0,8,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,2/10,2/13,15,0,1.0,1 6 3 2 5 5
-BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),90+ REC_YDS,2.94,34,False,77 79 71 97 77 68,2 8 6 3 6 6,,1/6,4/10,6/13,46,17,3.0,3 96 46 43 66 32
-BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),10+ REC,7.3,14,False,80 89 77 84 88 88,10 10 9 7 11 7,,0/6,0/10,0/14,0,0,0.0,5 6 4 5 8 6
-BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),100+ REC_YDS,2.98,34,False,80 89 77 84 88 88,10 10 9 7 11 7,,2/6,3/10,5/14,36,33,0.0,59 44 104 110 97 74
-BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),11+ REC,10.2,10,False,80 89 77 84 88 88,10 10 9 7 11 7,,0/6,0/10,0/14,0,0,0.0,5 6 4 5 8 6
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),10+ REC,16.0,6,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,2/10,2/13,15,0,1.0,1 6 3 2 5 5
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),100+ REC_YDS,3.35,30,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,3/10,3/13,23,0,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),110+ REC_YDS,4.2,24,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,3/10,3/13,23,0,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),125+ REC_YDS,6.2,16,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,3/10,3/13,23,0,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),150+ REC_YDS,10.2,10,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,2/10,2/13,15,0,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),175+ REC_YDS,18.0,6,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,0/10,0/13,0,0,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),25+ REC_YDS,1.056,95,False,77 79 71 97 77 68,2 8 6 3 6 6,,5/6,8/10,11/13,85,83,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),3+ REC,1.118,89,False,77 79 71 97 77 68,2 8 6 3 6 6,,4/6,7/10,10/13,77,67,1.0,1 6 3 2 5 5
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),30+ REC_YDS,1.091,92,False,77 79 71 97 77 68,2 8 6 3 6 6,,5/6,8/10,11/13,85,83,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),4+ REC,1.357,74,False,77 79 71 97 77 68,2 8 6 3 6 6,,3/6,6/10,8/13,62,50,1.0,1 6 3 2 5 5
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),40+ REC_YDS,1.204,83,False,77 79 71 97 77 68,2 8 6 3 6 6,,4/6,7/10,10/13,77,67,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),5+ REC,1.781,56,True,77 79 71 97 77 68,2 8 6 3 6 6,,3/6,6/10,8/13,62,50,1.0,1 6 3 2 5 5
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),50+ REC_YDS,1.345,74,False,77 79 71 97 77 68,2 8 6 3 6 6,,2/6,5/10,8/13,62,33,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),6+ REC,2.64,38,False,77 79 71 97 77 68,2 8 6 3 6 6,,1/6,4/10,5/13,38,17,1.0,1 6 3 2 5 5
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),60+ REC_YDS,1.549,65,False,77 79 71 97 77 68,2 8 6 3 6 6,,2/6,5/10,7/13,54,33,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),7+ REC,4.1,24,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,2/10,2/13,15,0,1.0,1 6 3 2 5 5
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),70+ REC_YDS,1.833,55,False,77 79 71 97 77 68,2 8 6 3 6 6,,1/6,4/10,6/13,46,17,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),71+ REC_YDS,1.877,53,True,77 79 71 97 77 68,2 8 6 3 6 6,,1/6,4/10,6/13,46,17,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),8+ REC,6.8,15,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,2/10,2/13,15,0,1.0,1 6 3 2 5 5
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),80+ REC_YDS,2.22,45,False,77 79 71 97 77 68,2 8 6 3 6 6,,1/6,4/10,6/13,46,17,3.0,3 96 46 43 66 32
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,12.3 (10),9+ REC,10.2,10,False,77 79 71 97 77 68,2 8 6 3 6 6,,0/6,2/10,2/13,15,0,1.0,1 6 3 2 5 5
+BAL @ CIN,Tee Higgins,CIN,WR,BAL,147.2 (16),90+ REC_YDS,2.78,36,False,77 79 71 97 77 68,2 8 6 3 6 6,,1/6,4/10,6/13,46,17,3.0,3 96 46 43 66 32
+BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),10+ REC,6.8,15,False,80 89 77 84 88 88,10 10 9 7 11 7,,0/6,0/10,0/14,0,0,0.0,5 6 4 5 8 6
+BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),100+ REC_YDS,3.0,33,False,80 89 77 84 88 88,10 10 9 7 11 7,,2/6,3/10,5/14,36,33,0.0,59 44 104 110 97 74
+BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),11+ REC,9.8,10,False,80 89 77 84 88 88,10 10 9 7 11 7,,0/6,0/10,0/14,0,0,0.0,5 6 4 5 8 6
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),110+ REC_YDS,3.8,26,False,80 89 77 84 88 88,10 10 9 7 11 7,,1/6,2/10,4/14,29,17,0.0,59 44 104 110 97 74
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),12+ REC,15.0,7,False,80 89 77 84 88 88,10 10 9 7 11 7,,0/6,0/10,0/14,0,0,0.0,5 6 4 5 8 6
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),125+ REC_YDS,5.3,19,False,80 89 77 84 88 88,10 10 9 7 11 7,,0/6,1/10,2/14,14,0,0.0,59 44 104 110 97 74
@@ -235,7 +268,7 @@ BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),150+ REC_YDS,9.8,10,False,80 89 77 84
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),175+ REC_YDS,16.0,6,False,80 89 77 84 88 88,10 10 9 7 11 7,,0/6,0/10,0/14,0,0,0.0,59 44 104 110 97 74
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),30+ REC_YDS,1.056,95,False,80 89 77 84 88 88,10 10 9 7 11 7,,6/6,8/10,12/14,86,100,0.0,59 44 104 110 97 74
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),4+ REC,1.133,88,False,80 89 77 84 88 88,10 10 9 7 11 7,,6/6,8/10,12/14,86,100,0.0,5 6 4 5 8 6
-BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),40+ REC_YDS,1.143,87,False,80 89 77 84 88 88,10 10 9 7 11 7,,6/6,8/10,12/14,86,100,0.0,59 44 104 110 97 74
+BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),40+ REC_YDS,1.133,88,False,80 89 77 84 88 88,10 10 9 7 11 7,,6/6,8/10,12/14,86,100,0.0,59 44 104 110 97 74
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),5+ REC,1.313,76,False,80 89 77 84 88 88,10 10 9 7 11 7,,5/6,7/10,11/14,79,83,0.0,5 6 4 5 8 6
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),50+ REC_YDS,1.25,80,False,80 89 77 84 88 88,10 10 9 7 11 7,,5/6,7/10,11/14,79,83,0.0,59 44 104 110 97 74
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),6+ REC,1.633,61,False,80 89 77 84 88 88,10 10 9 7 11 7,,3/6,5/10,7/14,50,50,0.0,5 6 4 5 8 6
@@ -243,7 +276,496 @@ BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),60+ REC_YDS,1.408,71,False,80 89 77 8
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),7+ REC,2.2,45,True,80 89 77 84 88 88,10 10 9 7 11 7,,1/6,2/10,4/14,29,17,0.0,5 6 4 5 8 6
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),70+ REC_YDS,1.649,61,False,80 89 77 84 88 88,10 10 9 7 11 7,,4/6,5/10,8/14,57,67,0.0,59 44 104 110 97 74
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),77+ REC_YDS,1.877,53,True,80 89 77 84 88 88,10 10 9 7 11 7,,3/6,4/10,7/14,50,50,0.0,59 44 104 110 97 74
-BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),8+ REC,3.1,32,False,80 89 77 84 88 88,10 10 9 7 11 7,,1/6,2/10,4/14,29,17,0.0,5 6 4 5 8 6
+BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),8+ REC,3.05,33,False,80 89 77 84 88 88,10 10 9 7 11 7,,1/6,2/10,4/14,29,17,0.0,5 6 4 5 8 6
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),80+ REC_YDS,1.98,51,False,80 89 77 84 88 88,10 10 9 7 11 7,,3/6,4/10,7/14,50,50,0.0,59 44 104 110 97 74
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,10.5 (18),9+ REC,4.6,22,False,80 89 77 84 88 88,10 10 9 7 11 7,,0/6,0/10,0/14,0,0,0.0,5 6 4 5 8 6
 BAL @ CIN,Zay Flowers,BAL,WR,CIN,166.0 (9),90+ REC_YDS,2.44,41,False,80 89 77 84 88 88,10 10 9 7 11 7,,3/6,4/10,6/14,43,50,0.0,59 44 104 110 97 74
+KC @ LAC,Charlie Kolar,LAC,TE,KC,5.7 (8),1+ REC,1.063,94,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",5/6,9/10,11/13,85,83,0.0,3 5 1 1 0 1
+KC @ LAC,Charlie Kolar,LAC,TE,KC,59.2 (9),10+ REC_YDS,1.294,77,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",2/6,6/10,8/13,62,33,0.0,44 52 8 6 0 8
+KC @ LAC,Charlie Kolar,LAC,TE,KC,59.2 (9),15+ REC_YDS,1.5,67,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",2/6,6/10,8/13,62,33,0.0,44 52 8 6 0 8
+KC @ LAC,Charlie Kolar,LAC,TE,KC,5.7 (8),2+ REC,1.385,72,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",2/6,5/10,7/13,54,33,0.0,3 5 1 1 0 1
+KC @ LAC,Charlie Kolar,LAC,TE,KC,59.2 (9),20+ REC_YDS,1.781,56,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",2/6,5/10,7/13,54,33,0.0,44 52 8 6 0 8
+KC @ LAC,Charlie Kolar,LAC,TE,KC,59.2 (9),21+ REC_YDS,1.877,53,True,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",2/6,3/10,5/13,38,33,0.0,44 52 8 6 0 8
+KC @ LAC,Charlie Kolar,LAC,TE,KC,59.2 (9),25+ REC_YDS,2.22,45,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",2/6,3/10,4/13,31,33,0.0,44 52 8 6 0 8
+KC @ LAC,Charlie Kolar,LAC,TE,KC,5.7 (8),3+ REC,2.2,45,True,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",2/6,4/10,6/13,46,33,0.0,3 5 1 1 0 1
+KC @ LAC,Charlie Kolar,LAC,TE,KC,59.2 (9),30+ REC_YDS,2.74,36,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",2/6,3/10,4/13,31,33,0.0,44 52 8 6 0 8
+KC @ LAC,Charlie Kolar,LAC,TE,KC,5.7 (8),4+ REC,3.8,26,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",1/6,1/10,1/13,8,17,0.0,3 5 1 1 0 1
+KC @ LAC,Charlie Kolar,LAC,TE,KC,59.2 (9),40+ REC_YDS,4.2,24,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",2/6,2/10,2/13,15,33,0.0,44 52 8 6 0 8
+KC @ LAC,Charlie Kolar,LAC,TE,KC,5.7 (8),5+ REC,7.3,14,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",1/6,1/10,1/13,8,17,0.0,3 5 1 1 0 1
+KC @ LAC,Charlie Kolar,LAC,TE,KC,59.2 (9),5+ REC_YDS,1.125,89,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",5/6,9/10,11/13,85,83,0.0,44 52 8 6 0 8
+KC @ LAC,Charlie Kolar,LAC,TE,KC,59.2 (9),50+ REC_YDS,6.8,15,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",1/6,1/10,1/13,8,17,0.0,44 52 8 6 0 8
+KC @ LAC,Charlie Kolar,LAC,TE,KC,5.7 (8),6+ REC,13.0,8,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",0/6,0/10,0/13,0,0,0.0,3 5 1 1 0 1
+KC @ LAC,Charlie Kolar,LAC,TE,KC,59.2 (9),60+ REC_YDS,9.8,10,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",0/6,0/10,0/13,0,0,0.0,44 52 8 6 0 8
+KC @ LAC,Charlie Kolar,LAC,TE,KC,59.2 (9),70+ REC_YDS,13.8,7,False,59 55 52 59 67 50,4 6 2 1 1 1,"targets up (1.2 to 5.0), grade on new role",0/6,0/10,0/13,0,0,0.0,44 52 8 6 0 8
+KC @ LAC,Cyrus Allen,KC,WR,LAC,9.7 (24),1+ REC,1.238,81,False,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",6/6,9/10,10/13,77,100,0.0,1 1 1 2 1 2
+KC @ LAC,Cyrus Allen,KC,WR,LAC,139.7 (19),10+ REC_YDS,1.538,65,False,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",4/6,7/10,8/13,62,67,0.0,7 9 38 15 19 41
+KC @ LAC,Cyrus Allen,KC,WR,LAC,139.7 (19),15+ REC_YDS,1.877,53,True,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",4/6,7/10,8/13,62,67,0.0,7 9 38 15 19 41
+KC @ LAC,Cyrus Allen,KC,WR,LAC,9.7 (24),2+ REC,2.18,46,True,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",2/6,4/10,5/13,38,33,0.0,1 1 1 2 1 2
+KC @ LAC,Cyrus Allen,KC,WR,LAC,139.7 (19),20+ REC_YDS,2.3,43,False,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",2/6,4/10,5/13,38,33,0.0,7 9 38 15 19 41
+KC @ LAC,Cyrus Allen,KC,WR,LAC,139.7 (19),25+ REC_YDS,2.82,35,False,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",2/6,3/10,4/13,31,33,0.0,7 9 38 15 19 41
+KC @ LAC,Cyrus Allen,KC,WR,LAC,9.7 (24),3+ REC,4.5,22,False,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/13,0,0,0.0,1 1 1 2 1 2
+KC @ LAC,Cyrus Allen,KC,WR,LAC,139.7 (19),30+ REC_YDS,3.4,29,False,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",2/6,3/10,3/13,23,33,0.0,7 9 38 15 19 41
+KC @ LAC,Cyrus Allen,KC,WR,LAC,9.7 (24),4+ REC,9.8,10,False,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/13,0,0,0.0,1 1 1 2 1 2
+KC @ LAC,Cyrus Allen,KC,WR,LAC,139.7 (19),40+ REC_YDS,5.0,20,False,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",1/6,2/10,2/13,15,17,0.0,7 9 38 15 19 41
+KC @ LAC,Cyrus Allen,KC,WR,LAC,139.7 (19),5+ REC_YDS,1.313,76,False,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",6/6,9/10,10/13,77,100,0.0,7 9 38 15 19 41
+KC @ LAC,Cyrus Allen,KC,WR,LAC,139.7 (19),50+ REC_YDS,7.4,14,False,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/13,0,0,0.0,7 9 38 15 19 41
+KC @ LAC,Cyrus Allen,KC,WR,LAC,139.7 (19),60+ REC_YDS,10.2,10,False,46 42 52 32 43 22,2 2 3 4 1 4,"2 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/13,0,0,0.0,7 9 38 15 19 41
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),10+ REC_YDS,1.167,86,False,41 54 50 50 40 42,5 6 3 5 2 4,,5/6,6/8,6/8,75,83,0.0,21 48 24 38 0 21
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),15+ REC_YDS,1.313,76,False,41 54 50 50 40 42,5 6 3 5 2 4,,5/6,6/8,6/8,75,83,0.0,21 48 24 38 0 21
+KC @ LAC,David Njoku,LAC,TE,KC,5.7 (8),2+ REC,1.204,83,False,41 54 50 50 40 42,5 6 3 5 2 4,,5/6,6/8,6/8,75,83,0.0,2 4 2 5 0 2
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),20+ REC_YDS,1.515,66,False,41 54 50 50 40 42,5 6 3 5 2 4,,5/6,6/8,6/8,75,83,0.0,21 48 24 38 0 21
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),25+ REC_YDS,1.8,56,False,41 54 50 50 40 42,5 6 3 5 2 4,,2/6,3/8,3/8,38,33,0.0,21 48 24 38 0 21
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),26+ REC_YDS,1.877,53,True,41 54 50 50 40 42,5 6 3 5 2 4,,2/6,3/8,3/8,38,33,0.0,21 48 24 38 0 21
+KC @ LAC,David Njoku,LAC,TE,KC,5.7 (8),3+ REC,1.617,62,True,41 54 50 50 40 42,5 6 3 5 2 4,,2/6,3/8,3/8,38,33,0.0,2 4 2 5 0 2
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),30+ REC_YDS,2.18,46,False,41 54 50 50 40 42,5 6 3 5 2 4,,2/6,3/8,3/8,38,33,0.0,21 48 24 38 0 21
+KC @ LAC,David Njoku,LAC,TE,KC,5.7 (8),4+ REC,2.54,39,False,41 54 50 50 40 42,5 6 3 5 2 4,,2/6,3/8,3/8,38,33,0.0,2 4 2 5 0 2
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),40+ REC_YDS,3.25,31,False,41 54 50 50 40 42,5 6 3 5 2 4,,1/6,2/8,2/8,25,17,0.0,21 48 24 38 0 21
+KC @ LAC,David Njoku,LAC,TE,KC,5.7 (8),5+ REC,4.2,24,False,41 54 50 50 40 42,5 6 3 5 2 4,,1/6,2/8,2/8,25,17,0.0,2 4 2 5 0 2
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),5+ REC_YDS,1.063,94,False,41 54 50 50 40 42,5 6 3 5 2 4,,5/6,7/8,7/8,88,83,0.0,21 48 24 38 0 21
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),50+ REC_YDS,5.0,20,False,41 54 50 50 40 42,5 6 3 5 2 4,,0/6,1/8,1/8,12,0,0.0,21 48 24 38 0 21
+KC @ LAC,David Njoku,LAC,TE,KC,5.7 (8),6+ REC,7.4,14,False,41 54 50 50 40 42,5 6 3 5 2 4,,0/6,0/8,0/8,0,0,0.0,2 4 2 5 0 2
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),60+ REC_YDS,7.4,14,False,41 54 50 50 40 42,5 6 3 5 2 4,,0/6,0/8,0/8,0,0,0.0,21 48 24 38 0 21
+KC @ LAC,David Njoku,LAC,TE,KC,5.7 (8),7+ REC,12.0,8,False,41 54 50 50 40 42,5 6 3 5 2 4,,0/6,0/8,0/8,0,0,0.0,2 4 2 5 0 2
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),70+ REC_YDS,11.0,9,False,41 54 50 50 40 42,5 6 3 5 2 4,,0/6,0/8,0/8,0,0,0.0,21 48 24 38 0 21
+KC @ LAC,David Njoku,LAC,TE,KC,59.2 (9),80+ REC_YDS,16.0,6,False,41 54 50 50 40 42,5 6 3 5 2 4,,0/6,0/8,0/8,0,0,0.0,21 48 24 38 0 21
+KC @ LAC,Emmett Johnson,KC,RB,LAC,4.3 (11),1+ REC,1.213,82,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",4/6,7/10,11/15,73,67,0.0,2 0 0 3 4 4
+KC @ LAC,Emmett Johnson,KC,RB,LAC,40.2 (7),10+ REC_YDS,1.714,58,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",3/6,6/10,10/15,67,50,0.0,9 0 0 32 24 38
+KC @ LAC,Emmett Johnson,KC,RB,LAC,115.2 (6),10+ RUSH_YDS,1.345,74,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",4/6,7/10,10/15,67,67,-2.0,24 19 4 -2 72 105
+KC @ LAC,Emmett Johnson,KC,RB,LAC,40.2 (7),12+ REC_YDS,1.877,53,True,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",3/6,6/10,9/15,60,50,0.0,9 0 0 32 24 38
+KC @ LAC,Emmett Johnson,KC,RB,LAC,40.2 (7),15+ REC_YDS,2.2,45,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",3/6,6/10,9/15,60,50,0.0,9 0 0 32 24 38
+KC @ LAC,Emmett Johnson,KC,RB,LAC,115.2 (6),15+ RUSH_YDS,1.685,59,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",4/6,7/10,10/15,67,67,-2.0,24 19 4 -2 72 105
+KC @ LAC,Emmett Johnson,KC,RB,LAC,115.2 (6),17+ RUSH_YDS,1.877,53,True,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",4/6,6/10,8/15,53,67,-2.0,24 19 4 -2 72 105
+KC @ LAC,Emmett Johnson,KC,RB,LAC,4.3 (11),2+ REC,2.02,50,True,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",4/6,7/10,10/15,67,67,0.0,2 0 0 3 4 4
+KC @ LAC,Emmett Johnson,KC,RB,LAC,40.2 (7),20+ REC_YDS,2.78,36,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",3/6,5/10,7/15,47,50,0.0,9 0 0 32 24 38
+KC @ LAC,Emmett Johnson,KC,RB,LAC,115.2 (6),20+ RUSH_YDS,2.2,45,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",3/6,5/10,6/15,40,50,-2.0,24 19 4 -2 72 105
+KC @ LAC,Emmett Johnson,KC,RB,LAC,40.2 (7),25+ REC_YDS,3.5,29,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",2/6,4/10,5/15,33,33,0.0,9 0 0 32 24 38
+KC @ LAC,Emmett Johnson,KC,RB,LAC,115.2 (6),25+ RUSH_YDS,2.94,34,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",2/6,4/10,4/15,27,33,-2.0,24 19 4 -2 72 105
+KC @ LAC,Emmett Johnson,KC,RB,LAC,4.3 (11),3+ REC,3.7,27,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",3/6,5/10,5/15,33,50,0.0,2 0 0 3 4 4
+KC @ LAC,Emmett Johnson,KC,RB,LAC,40.2 (7),30+ REC_YDS,4.5,22,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",2/6,4/10,5/15,33,33,0.0,9 0 0 32 24 38
+KC @ LAC,Emmett Johnson,KC,RB,LAC,115.2 (6),30+ RUSH_YDS,3.8,26,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",2/6,4/10,4/15,27,33,-2.0,24 19 4 -2 72 105
+KC @ LAC,Emmett Johnson,KC,RB,LAC,155.3 (4),33+ RR_YDS,1.885,53,True,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",3/6,6/10,8/15,53,50,4.0,33 19 4 30 96 143
+KC @ LAC,Emmett Johnson,KC,RB,LAC,4.3 (11),4+ REC,7.4,14,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",2/6,4/10,4/15,27,33,0.0,2 0 0 3 4 4
+KC @ LAC,Emmett Johnson,KC,RB,LAC,40.2 (7),40+ REC_YDS,7.3,14,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",0/6,2/10,3/15,20,0,0.0,9 0 0 32 24 38
+KC @ LAC,Emmett Johnson,KC,RB,LAC,115.2 (6),40+ RUSH_YDS,6.5,15,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",2/6,3/10,3/15,20,33,-2.0,24 19 4 -2 72 105
+KC @ LAC,Emmett Johnson,KC,RB,LAC,40.2 (7),5+ REC_YDS,1.345,74,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",4/6,7/10,11/15,73,67,0.0,9 0 0 32 24 38
+KC @ LAC,Emmett Johnson,KC,RB,LAC,115.2 (6),5+ RUSH_YDS,1.125,89,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",4/6,7/10,11/15,73,67,-2.0,24 19 4 -2 72 105
+KC @ LAC,Emmett Johnson,KC,RB,LAC,40.2 (7),50+ REC_YDS,10.2,10,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",0/6,2/10,2/15,13,0,0.0,9 0 0 32 24 38
+KC @ LAC,Emmett Johnson,KC,RB,LAC,115.2 (6),50+ RUSH_YDS,10.2,10,False,34 21 19 42 96 82,2 1 0 3 4 4,"snaps down (60% to 28%); carries down (10.5 to 4.0); 3 low snap game(s) in last 6, check before counting misses",2/6,3/10,3/15,20,33,-2.0,24 19 4 -2 72 105
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),10+ REC_YDS,1.091,92,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",5/6,9/10,15/16,94,83,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),100+ REC_YDS,13.0,8,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/16,0,0,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),110+ REC_YDS,16.0,6,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/16,0,0,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),15+ REC_YDS,1.172,85,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",4/6,8/10,14/16,88,67,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,9.7 (24),2+ REC,1.154,87,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",4/6,8/10,14/16,88,67,1.0,2 1 2 8 1 4
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),20+ REC_YDS,1.286,78,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",3/6,6/10,11/16,69,50,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),25+ REC_YDS,1.408,71,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",3/6,4/10,9/16,56,50,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,9.7 (24),3+ REC,1.476,68,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",2/6,5/10,10/16,62,33,1.0,2 1 2 8 1 4
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),30+ REC_YDS,1.595,63,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",3/6,4/10,9/16,56,50,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),36+ REC_YDS,1.877,53,True,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",3/6,4/10,9/16,56,50,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,9.7 (24),4+ REC,2.3,43,True,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",2/6,4/10,7/16,44,33,1.0,2 1 2 8 1 4
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),40+ REC_YDS,2.1,48,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",3/6,4/10,8/16,50,50,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,9.7 (24),5+ REC,3.65,27,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",1/6,1/10,3/16,19,17,1.0,2 1 2 8 1 4
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),50+ REC_YDS,2.82,35,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",2/6,3/10,5/16,31,33,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,9.7 (24),6+ REC,6.5,15,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",1/6,1/10,2/16,12,17,1.0,2 1 2 8 1 4
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),60+ REC_YDS,3.8,26,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",1/6,1/10,3/16,19,17,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,9.7 (24),7+ REC,10.2,10,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",1/6,1/10,2/16,12,17,1.0,2 1 2 8 1 4
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),70+ REC_YDS,5.1,20,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",1/6,1/10,3/16,19,17,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,9.7 (24),8+ REC,18.0,6,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/16,6,17,1.0,2 1 2 8 1 4
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),80+ REC_YDS,7.4,14,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/16,6,17,6.0,42 6 17 86 13 59
+KC @ LAC,Josh Downs,KC,WR,LAC,139.7 (19),90+ REC_YDS,9.8,10,False,34 38 60 43 30 24,3 2 5 10 4 5,"targets down (6.0 to 2.5); 3 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/16,0,0,6.0,42 6 17 86 13 59
+KC @ LAC,Justin Herbert,LAC,QB,KC,,1+ PASS_TD,1.294,77,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),4/6,6/10,10/14,71,67,0.0,1 2 3 0 2 0
+KC @ LAC,Justin Herbert,LAC,QB,KC,,10+ RUSH_YDS,1.118,89,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),5/6,8/10,11/14,79,83,7.0,14 8 57 14 32 51
+KC @ LAC,Justin Herbert,LAC,QB,KC,,15+ RUSH_YDS,1.294,77,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),3/6,6/10,9/14,64,50,7.0,14 8 57 14 32 51
+KC @ LAC,Justin Herbert,LAC,QB,KC,,150+ PASS_YDS,1.091,92,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),4/6,7/10,11/14,79,67,121.0,213 291 272 189 131 129
+KC @ LAC,Justin Herbert,LAC,QB,KC,,175+ PASS_YDS,1.227,81,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),4/6,7/10,11/14,79,67,121.0,213 291 272 189 131 129
+KC @ LAC,Justin Herbert,LAC,QB,KC,,2+ PASS_TD,2.74,36,True,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),3/6,3/10,3/14,21,50,0.0,1 2 3 0 2 0
+KC @ LAC,Justin Herbert,LAC,QB,KC,,20+ RUSH_YDS,1.549,65,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),3/6,5/10,7/14,50,50,7.0,14 8 57 14 32 51
+KC @ LAC,Justin Herbert,LAC,QB,KC,,200+ PASS_YDS,1.455,69,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),3/6,5/10,7/14,50,50,121.0,213 291 272 189 131 129
+KC @ LAC,Justin Herbert,LAC,QB,KC,,224+ PASS_YDS,1.877,53,True,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),2/6,3/10,4/14,29,33,121.0,213 291 272 189 131 129
+KC @ LAC,Justin Herbert,LAC,QB,KC,,225+ PASS_YDS,1.893,53,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),2/6,3/10,4/14,29,33,121.0,213 291 272 189 131 129
+KC @ LAC,Justin Herbert,LAC,QB,KC,,24+ RUSH_YDS,1.877,53,True,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),3/6,5/10,7/14,50,50,7.0,14 8 57 14 32 51
+KC @ LAC,Justin Herbert,LAC,QB,KC,,25+ RUSH_YDS,1.962,51,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),3/6,5/10,7/14,50,50,7.0,14 8 57 14 32 51
+KC @ LAC,Justin Herbert,LAC,QB,KC,,250+ PASS_YDS,2.62,38,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),2/6,3/10,3/14,21,33,121.0,213 291 272 189 131 129
+KC @ LAC,Justin Herbert,LAC,QB,KC,,275+ PASS_YDS,3.8,26,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),1/6,1/10,1/14,7,17,121.0,213 291 272 189 131 129
+KC @ LAC,Justin Herbert,LAC,QB,KC,,3+ PASS_TD,7.8,13,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),1/6,1/10,1/14,7,17,0.0,1 2 3 0 2 0
+KC @ LAC,Justin Herbert,LAC,QB,KC,,30+ RUSH_YDS,2.58,39,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),3/6,4/10,5/14,36,50,7.0,14 8 57 14 32 51
+KC @ LAC,Justin Herbert,LAC,QB,KC,,300+ PASS_YDS,5.9,17,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),0/6,0/10,0/14,0,0,121.0,213 291 272 189 131 129
+KC @ LAC,Justin Herbert,LAC,QB,KC,,325+ PASS_YDS,9.5,11,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),0/6,0/10,0/14,0,0,121.0,213 291 272 189 131 129
+KC @ LAC,Justin Herbert,LAC,QB,KC,,350+ PASS_YDS,13.8,7,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),0/6,0/10,0/14,0,0,121.0,213 291 272 189 131 129
+KC @ LAC,Justin Herbert,LAC,QB,KC,,40+ RUSH_YDS,4.5,22,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),2/6,3/10,4/14,29,33,7.0,14 8 57 14 32 51
+KC @ LAC,Justin Herbert,LAC,QB,KC,,50+ RUSH_YDS,7.4,14,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),2/6,3/10,3/14,21,33,7.0,14 8 57 14 32 51
+KC @ LAC,Justin Herbert,LAC,QB,KC,,60+ RUSH_YDS,13.0,8,False,100 100 100 100 100 100,0 0 0 0 0 0,carries down (6.8 to 3.0),0/6,0/10,0/14,0,0,7.0,14 8 57 14 32 51
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,40.2 (7),10+ REC_YDS,1.426,70,False,70 79 81 62 65 81,4 3 4 3 4 5,,5/6,7/10,9/12,75,83,2.0,16 5 16 40 41 15
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,115.2 (6),100+ RUSH_YDS,2.74,36,False,70 79 81 62 65 81,4 3 4 3 4 5,,2/6,4/10,6/12,50,33,36.0,65 113 59 60 102 69
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,155.3 (4),104+ RR_YDS,1.877,53,True,70 79 81 62 65 81,4 3 4 3 4 5,,2/6,4/10,6/12,50,33,57.0,81 118 75 100 143 84
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,115.2 (6),110+ RUSH_YDS,3.4,29,False,70 79 81 62 65 81,4 3 4 3 4 5,,1/6,3/10,5/12,42,17,36.0,65 113 59 60 102 69
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,115.2 (6),125+ RUSH_YDS,5.1,20,False,70 79 81 62 65 81,4 3 4 3 4 5,,0/6,2/10,3/12,25,0,36.0,65 113 59 60 102 69
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,40.2 (7),15+ REC_YDS,1.781,56,False,70 79 81 62 65 81,4 3 4 3 4 5,,5/6,6/10,8/12,67,83,2.0,16 5 16 40 41 15
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,115.2 (6),150+ RUSH_YDS,9.8,10,False,70 79 81 62 65 81,4 3 4 3 4 5,,0/6,1/10,2/12,17,0,36.0,65 113 59 60 102 69
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,40.2 (7),16+ REC_YDS,1.877,53,True,70 79 81 62 65 81,4 3 4 3 4 5,,4/6,5/10,7/12,58,67,2.0,16 5 16 40 41 15
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,115.2 (6),175+ RUSH_YDS,18.0,6,False,70 79 81 62 65 81,4 3 4 3 4 5,,0/6,1/10,1/12,8,0,36.0,65 113 59 60 102 69
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,4.3 (11),2+ REC,1.294,77,False,70 79 81 62 65 81,4 3 4 3 4 5,,5/6,8/10,10/12,83,83,1.0,3 1 3 3 4 4
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,40.2 (7),20+ REC_YDS,2.3,43,False,70 79 81 62 65 81,4 3 4 3 4 5,,2/6,3/10,4/12,33,33,2.0,16 5 16 40 41 15
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,40.2 (7),25+ REC_YDS,2.94,34,False,70 79 81 62 65 81,4 3 4 3 4 5,,2/6,2/10,3/12,25,33,2.0,16 5 16 40 41 15
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,4.3 (11),3+ REC,1.893,53,True,70 79 81 62 65 81,4 3 4 3 4 5,,5/6,6/10,8/12,67,83,1.0,3 1 3 3 4 4
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,40.2 (7),30+ REC_YDS,3.8,26,False,70 79 81 62 65 81,4 3 4 3 4 5,,2/6,2/10,3/12,25,33,2.0,16 5 16 40 41 15
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,4.3 (11),4+ REC,2.98,34,False,70 79 81 62 65 81,4 3 4 3 4 5,,2/6,3/10,4/12,33,33,1.0,3 1 3 3 4 4
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,40.2 (7),40+ REC_YDS,6.2,16,False,70 79 81 62 65 81,4 3 4 3 4 5,,2/6,2/10,3/12,25,33,2.0,16 5 16 40 41 15
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,4.3 (11),5+ REC,5.1,20,False,70 79 81 62 65 81,4 3 4 3 4 5,,0/6,0/10,1/12,8,0,1.0,3 1 3 3 4 4
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,40.2 (7),5+ REC_YDS,1.182,85,False,70 79 81 62 65 81,4 3 4 3 4 5,,6/6,8/10,10/12,83,100,2.0,16 5 16 40 41 15
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,40.2 (7),50+ REC_YDS,9.5,11,False,70 79 81 62 65 81,4 3 4 3 4 5,,0/6,0/10,1/12,8,0,2.0,16 5 16 40 41 15
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,115.2 (6),50+ RUSH_YDS,1.133,88,False,70 79 81 62 65 81,4 3 4 3 4 5,,6/6,9/10,11/12,92,100,36.0,65 113 59 60 102 69
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,4.3 (11),6+ REC,9.5,11,False,70 79 81 62 65 81,4 3 4 3 4 5,,0/6,0/10,1/12,8,0,1.0,3 1 3 3 4 4
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,115.2 (6),60+ RUSH_YDS,1.256,80,False,70 79 81 62 65 81,4 3 4 3 4 5,,5/6,8/10,10/12,83,83,36.0,65 113 59 60 102 69
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,115.2 (6),70+ RUSH_YDS,1.444,69,False,70 79 81 62 65 81,4 3 4 3 4 5,,2/6,5/10,7/12,58,33,36.0,65 113 59 60 102 69
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,115.2 (6),80+ RUSH_YDS,1.725,58,False,70 79 81 62 65 81,4 3 4 3 4 5,,2/6,4/10,6/12,50,33,36.0,65 113 59 60 102 69
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,115.2 (6),84+ RUSH_YDS,1.877,53,True,70 79 81 62 65 81,4 3 4 3 4 5,,2/6,4/10,6/12,50,33,36.0,65 113 59 60 102 69
+KC @ LAC,Kenneth Walker III,KC,RB,LAC,115.2 (6),90+ RUSH_YDS,2.14,47,False,70 79 81 62 65 81,4 3 4 3 4 5,,2/6,4/10,6/12,50,33,36.0,65 113 59 60 102 69
+KC @ LAC,Ladd McConkey,LAC,WR,KC,8.2 (30),10+ REC,16.0,6,False,79 86 78 78 77 78,6 4 7 9 6 8,,0/6,0/10,0/12,0,0,0.0,5 3 6 6 2 5
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),100+ REC_YDS,5.3,19,False,79 86 78 78 77 78,6 4 7 9 6 8,,1/6,1/10,1/12,8,17,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),110+ REC_YDS,7.3,14,False,79 86 78 78 77 78,6 4 7 9 6 8,,1/6,1/10,1/12,8,17,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),125+ REC_YDS,10.2,10,False,79 86 78 78 77 78,6 4 7 9 6 8,,0/6,0/10,0/12,0,0,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),150+ REC_YDS,18.0,6,False,79 86 78 78 77 78,6 4 7 9 6 8,,0/6,0/10,0/12,0,0,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),20+ REC_YDS,1.069,94,False,79 86 78 78 77 78,6 4 7 9 6 8,,6/6,8/10,10/12,83,100,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),25+ REC_YDS,1.125,89,False,79 86 78 78 77 78,6 4 7 9 6 8,,6/6,8/10,10/12,83,100,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,8.2 (30),3+ REC,1.133,88,False,79 86 78 78 77 78,6 4 7 9 6 8,,5/6,7/10,9/12,75,83,0.0,5 3 6 6 2 5
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),30+ REC_YDS,1.2,83,False,79 86 78 78 77 78,6 4 7 9 6 8,,6/6,8/10,10/12,83,100,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,8.2 (30),4+ REC,1.364,73,False,79 86 78 78 77 78,6 4 7 9 6 8,,4/6,6/10,7/12,58,67,0.0,5 3 6 6 2 5
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),40+ REC_YDS,1.364,73,False,79 86 78 78 77 78,6 4 7 9 6 8,,3/6,5/10,6/12,50,50,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,8.2 (30),5+ REC,1.82,55,True,79 86 78 78 77 78,6 4 7 9 6 8,,4/6,4/10,5/12,42,67,0.0,5 3 6 6 2 5
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),50+ REC_YDS,1.617,62,False,79 86 78 78 77 78,6 4 7 9 6 8,,3/6,5/10,6/12,50,50,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),57+ REC_YDS,1.877,53,True,79 86 78 78 77 78,6 4 7 9 6 8,,2/6,4/10,5/12,42,33,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,8.2 (30),6+ REC,2.64,38,False,79 86 78 78 77 78,6 4 7 9 6 8,,2/6,2/10,2/12,17,33,0.0,5 3 6 6 2 5
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),60+ REC_YDS,2.0,50,False,79 86 78 78 77 78,6 4 7 9 6 8,,2/6,4/10,5/12,42,33,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,8.2 (30),7+ REC,3.9,26,False,79 86 78 78 77 78,6 4 7 9 6 8,,0/6,0/10,0/12,0,0,0.0,5 3 6 6 2 5
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),70+ REC_YDS,2.54,39,False,79 86 78 78 77 78,6 4 7 9 6 8,,1/6,2/10,3/12,25,17,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,8.2 (30),8+ REC,6.5,15,False,79 86 78 78 77 78,6 4 7 9 6 8,,0/6,0/10,0/12,0,0,0.0,5 3 6 6 2 5
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),80+ REC_YDS,3.2,31,False,79 86 78 78 77 78,6 4 7 9 6 8,,1/6,2/10,3/12,25,17,0.0,52 33 60 112 38 37
+KC @ LAC,Ladd McConkey,LAC,WR,KC,8.2 (30),9+ REC,9.8,10,False,79 86 78 78 77 78,6 4 7 9 6 8,,0/6,0/10,0/12,0,0,0.0,5 3 6 6 2 5
+KC @ LAC,Ladd McConkey,LAC,WR,KC,90.8 (32),90+ REC_YDS,4.1,24,False,79 86 78 78 77 78,6 4 7 9 6 8,,1/6,1/10,1/12,8,17,0.0,52 33 60 112 38 37
+KC @ LAC,Noah Gray,KC,TE,LAC,5.2 (10),1+ REC,1.172,85,False,66 61 48 53 58 65,1 3 2 3 3 5,,6/6,10/10,14/15,93,100,1.0,1 2 2 2 3 3
+KC @ LAC,Noah Gray,KC,TE,LAC,62.3 (7),10+ REC_YDS,1.5,67,False,66 61 48 53 58 65,1 3 2 3 3 5,,5/6,8/10,11/15,73,83,6.0,6 10 34 21 23 21
+KC @ LAC,Noah Gray,KC,TE,LAC,62.3 (7),15+ REC_YDS,1.877,53,True,66 61 48 53 58 65,1 3 2 3 3 5,,4/6,6/10,9/15,60,67,6.0,6 10 34 21 23 21
+KC @ LAC,Noah Gray,KC,TE,LAC,5.2 (10),2+ REC,1.877,53,True,66 61 48 53 58 65,1 3 2 3 3 5,,5/6,7/10,10/15,67,83,1.0,1 2 2 2 3 3
+KC @ LAC,Noah Gray,KC,TE,LAC,62.3 (7),20+ REC_YDS,2.36,42,False,66 61 48 53 58 65,1 3 2 3 3 5,,4/6,5/10,7/15,47,67,6.0,6 10 34 21 23 21
+KC @ LAC,Noah Gray,KC,TE,LAC,62.3 (7),25+ REC_YDS,3.0,33,False,66 61 48 53 58 65,1 3 2 3 3 5,,1/6,2/10,4/15,27,17,6.0,6 10 34 21 23 21
+KC @ LAC,Noah Gray,KC,TE,LAC,5.2 (10),3+ REC,3.4,29,False,66 61 48 53 58 65,1 3 2 3 3 5,,2/6,3/10,5/15,33,33,1.0,1 2 2 2 3 3
+KC @ LAC,Noah Gray,KC,TE,LAC,62.3 (7),30+ REC_YDS,3.8,26,False,66 61 48 53 58 65,1 3 2 3 3 5,,1/6,2/10,4/15,27,17,6.0,6 10 34 21 23 21
+KC @ LAC,Noah Gray,KC,TE,LAC,5.2 (10),4+ REC,7.3,14,False,66 61 48 53 58 65,1 3 2 3 3 5,,0/6,0/10,0/15,0,0,1.0,1 2 2 2 3 3
+KC @ LAC,Noah Gray,KC,TE,LAC,62.3 (7),40+ REC_YDS,6.5,15,False,66 61 48 53 58 65,1 3 2 3 3 5,,0/6,1/10,2/15,13,0,6.0,6 10 34 21 23 21
+KC @ LAC,Noah Gray,KC,TE,LAC,62.3 (7),5+ REC_YDS,1.263,79,False,66 61 48 53 58 65,1 3 2 3 3 5,,6/6,10/10,14/15,93,100,6.0,6 10 34 21 23 21
+KC @ LAC,Noah Gray,KC,TE,LAC,62.3 (7),50+ REC_YDS,9.8,10,False,66 61 48 53 58 65,1 3 2 3 3 5,,0/6,0/10,1/15,7,0,6.0,6 10 34 21 23 21
+KC @ LAC,Omarion Hampton,LAC,RB,KC,3.5 (26),1+ REC,1.143,87,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",5/6,8/10,11/15,73,83,0.0,2 4 1 0 2 1
+KC @ LAC,Omarion Hampton,LAC,RB,KC,23.5 (26),10+ REC_YDS,1.877,53,True,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",3/6,4/10,5/15,33,50,0.0,15 22 7 0 19 4
+KC @ LAC,Omarion Hampton,LAC,RB,KC,88.5 (22),100+ RUSH_YDS,6.2,16,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",1/6,2/10,2/15,13,17,18.0,73 44 52 49 100 89
+KC @ LAC,Omarion Hampton,LAC,RB,KC,88.5 (22),110+ RUSH_YDS,8.0,12,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",0/6,0/10,0/15,0,0,18.0,73 44 52 49 100 89
+KC @ LAC,Omarion Hampton,LAC,RB,KC,88.5 (22),125+ RUSH_YDS,12.0,8,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",0/6,0/10,0/15,0,0,18.0,73 44 52 49 100 89
+KC @ LAC,Omarion Hampton,LAC,RB,KC,23.5 (26),15+ REC_YDS,2.62,38,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",3/6,4/10,5/15,33,50,0.0,15 22 7 0 19 4
+KC @ LAC,Omarion Hampton,LAC,RB,KC,3.5 (26),2+ REC,1.676,60,True,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",3/6,5/10,7/15,47,50,0.0,2 4 1 0 2 1
+KC @ LAC,Omarion Hampton,LAC,RB,KC,23.5 (26),20+ REC_YDS,3.5,29,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",1/6,2/10,3/15,20,17,0.0,15 22 7 0 19 4
+KC @ LAC,Omarion Hampton,LAC,RB,KC,23.5 (26),25+ REC_YDS,4.9,20,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",0/6,0/10,0/15,0,0,0.0,15 22 7 0 19 4
+KC @ LAC,Omarion Hampton,LAC,RB,KC,3.5 (26),3+ REC,2.98,34,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",1/6,2/10,2/15,13,17,0.0,2 4 1 0 2 1
+KC @ LAC,Omarion Hampton,LAC,RB,KC,23.5 (26),30+ REC_YDS,6.5,15,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",0/6,0/10,0/15,0,0,0.0,15 22 7 0 19 4
+KC @ LAC,Omarion Hampton,LAC,RB,KC,88.5 (22),30+ RUSH_YDS,1.069,94,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",6/6,8/10,13/15,87,100,18.0,73 44 52 49 100 89
+KC @ LAC,Omarion Hampton,LAC,RB,KC,3.5 (26),4+ REC,5.9,17,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",1/6,2/10,2/15,13,17,0.0,2 4 1 0 2 1
+KC @ LAC,Omarion Hampton,LAC,RB,KC,23.5 (26),40+ REC_YDS,10.2,10,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",0/6,0/10,0/15,0,0,0.0,15 22 7 0 19 4
+KC @ LAC,Omarion Hampton,LAC,RB,KC,88.5 (22),40+ RUSH_YDS,1.213,82,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",6/6,8/10,12/15,80,100,18.0,73 44 52 49 100 89
+KC @ LAC,Omarion Hampton,LAC,RB,KC,3.5 (26),5+ REC,10.2,10,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",0/6,0/10,0/15,0,0,0.0,2 4 1 0 2 1
+KC @ LAC,Omarion Hampton,LAC,RB,KC,23.5 (26),5+ REC_YDS,1.385,72,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",4/6,6/10,9/15,60,67,0.0,15 22 7 0 19 4
+KC @ LAC,Omarion Hampton,LAC,RB,KC,88.5 (22),50+ RUSH_YDS,1.426,70,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",4/6,6/10,8/15,53,67,18.0,73 44 52 49 100 89
+KC @ LAC,Omarion Hampton,LAC,RB,KC,88.5 (22),60+ RUSH_YDS,1.8,56,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",3/6,5/10,6/15,40,50,18.0,73 44 52 49 100 89
+KC @ LAC,Omarion Hampton,LAC,RB,KC,88.5 (22),61+ RUSH_YDS,1.877,53,True,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",3/6,4/10,5/15,33,50,18.0,73 44 52 49 100 89
+KC @ LAC,Omarion Hampton,LAC,RB,KC,88.5 (22),70+ RUSH_YDS,2.4,42,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",3/6,4/10,5/15,33,50,18.0,73 44 52 49 100 89
+KC @ LAC,Omarion Hampton,LAC,RB,KC,112.0 (27),75+ RR_YDS,1.877,53,True,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",3/6,4/10,5/15,33,50,27.0,88 66 59 49 119 93
+KC @ LAC,Omarion Hampton,LAC,RB,KC,88.5 (22),80+ RUSH_YDS,3.25,31,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",2/6,3/10,4/15,27,33,18.0,73 44 52 49 100 89
+KC @ LAC,Omarion Hampton,LAC,RB,KC,88.5 (22),90+ RUSH_YDS,4.2,24,False,68 80 74 54 68 55,2 5 1 0 2 1,"targets up (1.0 to 3.5), grade on new role",1/6,2/10,3/15,20,17,18.0,73 44 52 49 100 89
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,1+ PASS_TD,1.111,90,False,100 100 100 100 100 85,0 0 0 0 0 0,,3/6,6/10,10/15,67,50,0.0,2 0 2 0 0 3
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,10+ RUSH_YDS,1.877,53,True,100 100 100 100 100 85,0 0 0 0 0 0,,3/6,5/10,8/15,53,50,0.0,0 21 22 26 2 0
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,15+ RUSH_YDS,2.68,37,False,100 100 100 100 100 85,0 0 0 0 0 0,,3/6,4/10,7/15,47,50,0.0,0 21 22 26 2 0
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,150+ PASS_YDS,1.056,95,False,100 100 100 100 100 85,0 0 0 0 0 0,,5/6,9/10,14/15,93,83,109.0,196 109 243 315 174 324
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,175+ PASS_YDS,1.143,87,False,100 100 100 100 100 85,0 0 0 0 0 0,,4/6,7/10,12/15,80,67,109.0,196 109 243 315 174 324
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,2+ PASS_TD,1.725,58,True,100 100 100 100 100 85,0 0 0 0 0 0,,3/6,6/10,10/15,67,50,0.0,2 0 2 0 0 3
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,20+ RUSH_YDS,3.8,26,False,100 100 100 100 100 85,0 0 0 0 0 0,,3/6,3/10,4/15,27,50,0.0,0 21 22 26 2 0
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,200+ PASS_YDS,1.294,77,False,100 100 100 100 100 85,0 0 0 0 0 0,,3/6,6/10,10/15,67,50,109.0,196 109 243 315 174 324
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,225+ PASS_YDS,1.556,64,False,100 100 100 100 100 85,0 0 0 0 0 0,,3/6,6/10,10/15,67,50,109.0,196 109 243 315 174 324
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,243+ PASS_YDS,1.877,53,True,100 100 100 100 100 85,0 0 0 0 0 0,,3/6,5/10,8/15,53,50,109.0,196 109 243 315 174 324
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,25+ RUSH_YDS,5.3,19,False,100 100 100 100 100 85,0 0 0 0 0 0,,1/6,1/10,1/15,7,17,0.0,0 21 22 26 2 0
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,250+ PASS_YDS,2.02,50,False,100 100 100 100 100 85,0 0 0 0 0 0,,2/6,4/10,6/15,40,33,109.0,196 109 243 315 174 324
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,275+ PASS_YDS,2.82,35,False,100 100 100 100 100 85,0 0 0 0 0 0,,2/6,4/10,5/15,33,33,109.0,196 109 243 315 174 324
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,3+ PASS_TD,3.8,26,False,100 100 100 100 100 85,0 0 0 0 0 0,,1/6,3/10,4/15,27,17,0.0,2 0 2 0 0 3
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,30+ RUSH_YDS,7.8,13,False,100 100 100 100 100 85,0 0 0 0 0 0,,0/6,0/10,0/15,0,0,0.0,0 21 22 26 2 0
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,300+ PASS_YDS,4.1,24,False,100 100 100 100 100 85,0 0 0 0 0 0,,2/6,4/10,5/15,33,33,109.0,196 109 243 315 174 324
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,325+ PASS_YDS,6.5,15,False,100 100 100 100 100 85,0 0 0 0 0 0,,0/6,1/10,2/15,13,0,109.0,196 109 243 315 174 324
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,350+ PASS_YDS,9.8,10,False,100 100 100 100 100 85,0 0 0 0 0 0,,0/6,0/10,1/15,7,0,109.0,196 109 243 315 174 324
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,375+ PASS_YDS,13.8,7,False,100 100 100 100 100 85,0 0 0 0 0 0,,0/6,0/10,1/15,7,0,109.0,196 109 243 315 174 324
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,4+ PASS_TD,9.8,10,False,100 100 100 100 100 85,0 0 0 0 0 0,,0/6,1/10,1/15,7,0,0.0,2 0 2 0 0 3
+KC @ LAC,Patrick Mahomes,KC,QB,LAC,,5+ RUSH_YDS,1.385,72,False,100 100 100 100 100 85,0 0 0 0 0 0,,3/6,7/10,10/15,67,50,0.0,0 21 22 26 2 0
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),100+ REC_YDS,7.3,14,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",1/6,1/10,1/14,7,17,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),110+ REC_YDS,9.5,11,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",1/6,1/10,1/14,7,17,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),125+ REC_YDS,13.6,7,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",1/6,1/10,1/14,7,17,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),15+ REC_YDS,1.083,92,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",5/6,8/10,11/14,79,83,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,8.2 (30),2+ REC,1.071,93,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",4/6,5/10,7/14,50,67,1.0,6 6 5 2 1 1
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),20+ REC_YDS,1.149,87,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",4/6,7/10,9/14,64,67,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),25+ REC_YDS,1.227,81,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",3/6,6/10,8/14,57,50,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,8.2 (30),3+ REC,1.294,77,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",3/6,4/10,5/14,36,50,1.0,6 6 5 2 1 1
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),30+ REC_YDS,1.323,76,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",3/6,6/10,8/14,57,50,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,8.2 (30),4+ REC,1.735,58,True,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",3/6,4/10,4/14,29,50,1.0,6 6 5 2 1 1
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),40+ REC_YDS,1.581,63,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",2/6,4/10,6/14,43,33,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),48+ REC_YDS,1.877,53,True,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",2/6,4/10,4/14,29,33,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,8.2 (30),5+ REC,2.62,38,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",3/6,3/10,3/14,21,50,1.0,6 6 5 2 1 1
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),50+ REC_YDS,1.962,51,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",2/6,4/10,4/14,29,33,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,8.2 (30),6+ REC,4.2,24,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",2/6,2/10,2/14,14,33,1.0,6 6 5 2 1 1
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),60+ REC_YDS,2.52,40,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",2/6,2/10,2/14,14,33,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,8.2 (30),7+ REC,6.8,15,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",0/6,0/10,0/14,0,0,1.0,6 6 5 2 1 1
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),70+ REC_YDS,3.25,31,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",1/6,1/10,1/14,7,17,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,8.2 (30),8+ REC,10.2,10,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",0/6,0/10,0/14,0,0,1.0,6 6 5 2 1 1
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),80+ REC_YDS,4.2,24,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",1/6,1/10,1/14,7,17,6.0,34 62 136 19 22 9
+KC @ LAC,Quentin Johnston,LAC,WR,KC,8.2 (30),9+ REC,16.0,6,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",0/6,0/10,0/14,0,0,1.0,6 6 5 2 1 1
+KC @ LAC,Quentin Johnston,LAC,WR,KC,90.8 (32),90+ REC_YDS,5.5,18,False,75 76 69 78 70 77,7 9 8 4 3 2,"targets up (4.2 to 8.0), grade on new role",1/6,1/10,1/14,7,17,6.0,34 62 136 19 22 9
+KC @ LAC,Rashee Rice,KC,WR,LAC,9.7 (24),10+ REC,16.0,6,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",0/6,0/10,0/12,0,0,2.0,8 2 3 4 2 6
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),100+ REC_YDS,9.0,11,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",0/6,0/10,0/12,0,0,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),110+ REC_YDS,12.0,8,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",0/6,0/10,0/12,0,0,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),125+ REC_YDS,18.0,6,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",0/6,0/10,0/12,0,0,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),15+ REC_YDS,1.069,94,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",5/6,9/10,11/12,92,83,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),20+ REC_YDS,1.133,88,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",4/6,8/10,9/12,75,67,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),25+ REC_YDS,1.213,82,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",4/6,8/10,9/12,75,67,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,9.7 (24),3+ REC,1.167,86,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",4/6,8/10,9/12,75,67,2.0,8 2 3 4 2 6
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),30+ REC_YDS,1.313,76,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",3/6,7/10,8/12,67,50,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,9.7 (24),4+ REC,1.435,70,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",3/6,7/10,8/12,67,50,2.0,8 2 3 4 2 6
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),40+ REC_YDS,1.595,63,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",3/6,7/10,8/12,67,50,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),47+ REC_YDS,1.877,53,True,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",3/6,7/10,8/12,67,50,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,9.7 (24),5+ REC,2.02,50,True,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",2/6,6/10,6/12,50,33,2.0,8 2 3 4 2 6
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),50+ REC_YDS,2.02,50,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",3/6,6/10,7/12,58,50,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,9.7 (24),6+ REC,2.88,35,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",2/6,4/10,4/12,33,33,2.0,8 2 3 4 2 6
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),60+ REC_YDS,2.72,37,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",0/6,2/10,3/12,25,0,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,9.7 (24),7+ REC,4.6,22,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",1/6,3/10,3/12,25,17,2.0,8 2 3 4 2 6
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),70+ REC_YDS,3.65,27,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",0/6,2/10,3/12,25,0,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,9.7 (24),8+ REC,7.4,14,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",1/6,1/10,1/12,8,17,2.0,8 2 3 4 2 6
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),80+ REC_YDS,4.9,20,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",0/6,2/10,3/12,25,0,7.0,56 7 25 52 19 53
+KC @ LAC,Rashee Rice,KC,WR,LAC,9.7 (24),9+ REC,11.0,9,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",0/6,0/10,0/12,0,0,2.0,8 2 3 4 2 6
+KC @ LAC,Rashee Rice,KC,WR,LAC,139.7 (19),90+ REC_YDS,6.8,15,False,75 89 65 74 72 44,9 4 4 7 5 6,"snaps up (64% to 82%), grade on new role",0/6,0/10,0/12,0,0,7.0,56 7 25 52 19 53
+KC @ LAC,Travis Kelce,KC,TE,LAC,5.2 (10),10+ REC,15.0,7,False,82 82 87 91 79 72,10 8 10 7 7 7,,0/6,0/10,0/15,0,0,2.0,6 5 7 3 4 6
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),100+ REC_YDS,5.5,18,False,82 82 87 91 79 72,10 8 10 7 7 7,,1/6,1/10,2/15,13,17,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),110+ REC_YDS,7.4,14,False,82 82 87 91 79 72,10 8 10 7 7 7,,0/6,0/10,0/15,0,0,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),125+ REC_YDS,10.2,10,False,82 82 87 91 79 72,10 8 10 7 7 7,,0/6,0/10,0/15,0,0,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),20+ REC_YDS,1.056,95,False,82 82 87 91 79 72,10 8 10 7 7 7,,5/6,9/10,13/15,87,83,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),25+ REC_YDS,1.1,91,False,82 82 87 91 79 72,10 8 10 7 7 7,,5/6,9/10,13/15,87,83,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,5.2 (10),3+ REC,1.125,89,False,82 82 87 91 79 72,10 8 10 7 7 7,,6/6,9/10,12/15,80,100,2.0,6 5 7 3 4 6
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),30+ REC_YDS,1.167,86,False,82 82 87 91 79 72,10 8 10 7 7 7,,5/6,9/10,13/15,87,83,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,5.2 (10),4+ REC,1.357,74,False,82 82 87 91 79 72,10 8 10 7 7 7,,5/6,8/10,10/15,67,83,2.0,6 5 7 3 4 6
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),40+ REC_YDS,1.333,75,False,82 82 87 91 79 72,10 8 10 7 7 7,,5/6,8/10,12/15,80,83,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,5.2 (10),5+ REC,1.877,53,True,82 82 87 91 79 72,10 8 10 7 7 7,,4/6,5/10,6/15,40,67,2.0,6 5 7 3 4 6
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),50+ REC_YDS,1.575,63,False,82 82 87 91 79 72,10 8 10 7 7 7,,5/6,7/10,11/15,73,83,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),58+ REC_YDS,1.877,53,True,82 82 87 91 79 72,10 8 10 7 7 7,,5/6,7/10,10/15,67,83,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,5.2 (10),6+ REC,2.58,39,False,82 82 87 91 79 72,10 8 10 7 7 7,,3/6,3/10,4/15,27,50,2.0,6 5 7 3 4 6
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),60+ REC_YDS,1.943,51,False,82 82 87 91 79 72,10 8 10 7 7 7,,5/6,7/10,9/15,60,83,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,5.2 (10),7+ REC,3.9,26,False,82 82 87 91 79 72,10 8 10 7 7 7,,1/6,1/10,2/15,13,17,2.0,6 5 7 3 4 6
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),70+ REC_YDS,2.48,40,False,82 82 87 91 79 72,10 8 10 7 7 7,,3/6,4/10,6/15,40,50,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,5.2 (10),8+ REC,6.2,16,False,82 82 87 91 79 72,10 8 10 7 7 7,,0/6,0/10,1/15,7,0,2.0,6 5 7 3 4 6
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),80+ REC_YDS,3.2,31,False,82 82 87 91 79 72,10 8 10 7 7 7,,1/6,1/10,2/15,13,17,14.0,60 62 100 14 71 74
+KC @ LAC,Travis Kelce,KC,TE,LAC,5.2 (10),9+ REC,9.8,10,False,82 82 87 91 79 72,10 8 10 7 7 7,,0/6,0/10,1/15,7,0,2.0,6 5 7 3 4 6
+KC @ LAC,Travis Kelce,KC,TE,LAC,62.3 (7),90+ REC_YDS,4.1,24,False,82 82 87 91 79 72,10 8 10 7 7 7,,1/6,1/10,2/15,13,17,14.0,60 62 100 14 71 74
+KC @ LAC,Xavier Worthy,KC,WR,LAC,9.7 (24),1+ REC,1.345,74,False,58 52 52 63 79 65,2 2 2 4 3 4,,3/6,6/10,11/15,73,50,0.0,0 1 0 3 0 2
+KC @ LAC,Xavier Worthy,KC,WR,LAC,139.7 (19),10+ REC_YDS,1.877,53,True,58 52 52 63 79 65,2 2 2 4 3 4,,3/6,6/10,11/15,73,50,0.0,0 10 0 55 0 38
+KC @ LAC,Xavier Worthy,KC,WR,LAC,139.7 (19),15+ REC_YDS,2.4,42,False,58 52 52 63 79 65,2 2 2 4 3 4,,2/6,3/10,8/15,53,33,0.0,0 10 0 55 0 38
+KC @ LAC,Xavier Worthy,KC,WR,LAC,9.7 (24),2+ REC,2.62,38,True,58 52 52 63 79 65,2 2 2 4 3 4,,2/6,5/10,10/15,67,33,0.0,0 1 0 3 0 2
+KC @ LAC,Xavier Worthy,KC,WR,LAC,139.7 (19),20+ REC_YDS,3.05,33,False,58 52 52 63 79 65,2 2 2 4 3 4,,2/6,3/10,7/15,47,33,0.0,0 10 0 55 0 38
+KC @ LAC,Xavier Worthy,KC,WR,LAC,139.7 (19),25+ REC_YDS,3.9,26,False,58 52 52 63 79 65,2 2 2 4 3 4,,2/6,3/10,6/15,40,33,0.0,0 10 0 55 0 38
+KC @ LAC,Xavier Worthy,KC,WR,LAC,9.7 (24),3+ REC,5.1,20,False,58 52 52 63 79 65,2 2 2 4 3 4,,1/6,4/10,8/15,53,17,0.0,0 1 0 3 0 2
+KC @ LAC,Xavier Worthy,KC,WR,LAC,139.7 (19),30+ REC_YDS,4.9,20,False,58 52 52 63 79 65,2 2 2 4 3 4,,2/6,3/10,5/15,33,33,0.0,0 10 0 55 0 38
+KC @ LAC,Xavier Worthy,KC,WR,LAC,9.7 (24),4+ REC,9.8,10,False,58 52 52 63 79 65,2 2 2 4 3 4,,0/6,1/10,4/15,27,0,0.0,0 1 0 3 0 2
+KC @ LAC,Xavier Worthy,KC,WR,LAC,139.7 (19),40+ REC_YDS,7.8,13,False,58 52 52 63 79 65,2 2 2 4 3 4,,1/6,2/10,4/15,27,17,0.0,0 10 0 55 0 38
+KC @ LAC,Xavier Worthy,KC,WR,LAC,139.7 (19),5+ REC_YDS,1.488,67,False,58 52 52 63 79 65,2 2 2 4 3 4,,3/6,6/10,11/15,73,50,0.0,0 10 0 55 0 38
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,14.0 (2),10+ REC,18.0,6,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),0/6,0/10,0/13,0,0,2.0,5 4 4 9 2 3
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),100+ REC_YDS,7.4,14,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),2/6,2/10,2/13,15,33,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),110+ REC_YDS,9.8,10,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),1/6,1/10,1/13,8,17,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),125+ REC_YDS,13.8,7,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),0/6,0/10,0/13,0,0,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),15+ REC_YDS,1.056,95,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),6/6,10/10,13/13,100,100,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),20+ REC_YDS,1.111,90,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),6/6,10/10,12/13,92,100,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),25+ REC_YDS,1.182,85,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),6/6,9/10,10/13,77,100,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,14.0 (2),3+ REC,1.167,86,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),5/6,9/10,11/13,85,83,2.0,5 4 4 9 2 3
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),30+ REC_YDS,1.278,78,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),5/6,8/10,9/13,69,83,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,14.0 (2),4+ REC,1.435,70,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),4/6,5/10,6/13,46,67,2.0,5 4 4 9 2 3
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),40+ REC_YDS,1.5,67,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),4/6,6/10,7/13,54,67,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,14.0 (2),5+ REC,1.98,51,True,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),2/6,3/10,3/13,23,33,2.0,5 4 4 9 2 3
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),50+ REC_YDS,1.877,53,True,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),2/6,4/10,5/13,38,33,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,14.0 (2),6+ REC,2.94,34,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),1/6,1/10,1/13,8,17,2.0,5 4 4 9 2 3
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),60+ REC_YDS,2.4,42,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),2/6,2/10,3/13,23,33,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,14.0 (2),7+ REC,4.6,22,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),1/6,1/10,1/13,8,17,2.0,5 4 4 9 2 3
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),70+ REC_YDS,3.1,32,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),2/6,2/10,2/13,15,33,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,14.0 (2),8+ REC,7.4,14,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),1/6,1/10,1/13,8,17,2.0,5 4 4 9 2 3
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),80+ REC_YDS,4.1,24,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),2/6,2/10,2/13,15,33,21.0,103 46 32 122 42 25
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,14.0 (2),9+ REC,12.0,8,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),1/6,1/10,1/13,8,17,2.0,5 4 4 9 2 3
+WAS @ JAX,Antonio Williams,WAS,WR,JAX,169.5 (5),90+ REC_YDS,5.3,19,False,79 44 70 84 86 84,6 5 4 11 2 6,snaps down (81% to 62%),2/6,2/10,2/13,15,33,21.0,103 46 32 122 42 25
+WAS @ JAX,Austin Ekeler,WAS,RB,JAX,57.5 (32),10+ RUSH_YDS,1.435,70,False,31 31 26 36 31 35,3 0 1 3 4 3,"4 low snap game(s) in last 6, check before counting misses",4/6,7/10,8/12,67,67,3.0,9 25 26 5 30 41
+WAS @ JAX,Austin Ekeler,WAS,RB,JAX,57.5 (32),15+ RUSH_YDS,1.877,53,True,31 31 26 36 31 35,3 0 1 3 4 3,"4 low snap game(s) in last 6, check before counting misses",4/6,7/10,8/12,67,67,3.0,9 25 26 5 30 41
+WAS @ JAX,Austin Ekeler,WAS,RB,JAX,57.5 (32),20+ RUSH_YDS,2.48,40,False,31 31 26 36 31 35,3 0 1 3 4 3,"4 low snap game(s) in last 6, check before counting misses",4/6,6/10,7/12,58,67,3.0,9 25 26 5 30 41
+WAS @ JAX,Austin Ekeler,WAS,RB,JAX,57.5 (32),25+ RUSH_YDS,3.35,30,False,31 31 26 36 31 35,3 0 1 3 4 3,"4 low snap game(s) in last 6, check before counting misses",4/6,6/10,7/12,58,67,3.0,9 25 26 5 30 41
+WAS @ JAX,Austin Ekeler,WAS,RB,JAX,57.5 (32),30+ RUSH_YDS,4.5,22,False,31 31 26 36 31 35,3 0 1 3 4 3,"4 low snap game(s) in last 6, check before counting misses",2/6,3/10,3/12,25,33,3.0,9 25 26 5 30 41
+WAS @ JAX,Austin Ekeler,WAS,RB,JAX,57.5 (32),40+ RUSH_YDS,7.4,14,False,31 31 26 36 31 35,3 0 1 3 4 3,"4 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/12,8,17,3.0,9 25 26 5 30 41
+WAS @ JAX,Austin Ekeler,WAS,RB,JAX,57.5 (32),5+ RUSH_YDS,1.167,86,False,31 31 26 36 31 35,3 0 1 3 4 3,"4 low snap game(s) in last 6, check before counting misses",6/6,9/10,10/12,83,100,3.0,9 25 26 5 30 41
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),100+ RUSH_YDS,8.5,12,False,40 49 58 43 70 36,0 2 1 3 4 0,,0/6,1/10,1/13,8,0,29.0,55 70 79 33 88 29
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),110+ RUSH_YDS,11.0,9,False,40 49 58 43 70 36,0 2 1 3 4 0,,0/6,0/10,0/13,0,0,29.0,55 70 79 33 88 29
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),125+ RUSH_YDS,16.0,6,False,40 49 58 43 70 36,0 2 1 3 4 0,,0/6,0/10,0/13,0,0,29.0,55 70 79 33 88 29
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),20+ RUSH_YDS,1.069,94,False,40 49 58 43 70 36,0 2 1 3 4 0,,6/6,10/10,13/13,100,100,29.0,55 70 79 33 88 29
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),25+ RUSH_YDS,1.133,88,False,40 49 58 43 70 36,0 2 1 3 4 0,,6/6,10/10,13/13,100,100,29.0,55 70 79 33 88 29
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),30+ RUSH_YDS,1.222,82,False,40 49 58 43 70 36,0 2 1 3 4 0,,5/6,9/10,12/13,92,83,29.0,55 70 79 33 88 29
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),40+ RUSH_YDS,1.455,69,False,40 49 58 43 70 36,0 2 1 3 4 0,,4/6,7/10,10/13,77,67,29.0,55 70 79 33 88 29
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),50+ RUSH_YDS,1.877,53,True,40 49 58 43 70 36,0 2 1 3 4 0,,4/6,7/10,10/13,77,67,29.0,55 70 79 33 88 29
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),60+ RUSH_YDS,2.52,40,False,40 49 58 43 70 36,0 2 1 3 4 0,,3/6,6/10,9/13,69,50,29.0,55 70 79 33 88 29
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),70+ RUSH_YDS,3.35,30,False,40 49 58 43 70 36,0 2 1 3 4 0,,3/6,6/10,7/13,54,50,29.0,55 70 79 33 88 29
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),80+ RUSH_YDS,4.6,22,False,40 49 58 43 70 36,0 2 1 3 4 0,,1/6,2/10,2/13,15,17,29.0,55 70 79 33 88 29
+WAS @ JAX,Bhayshul Tuten,JAX,RB,WAS,96.2 (17),90+ RUSH_YDS,6.5,15,False,40 49 58 43 70 36,0 2 1 3 4 0,,0/6,1/10,1/13,8,0,29.0,55 70 79 33 88 29
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),10+ REC_YDS,1.1,91,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),5/6,9/10,11/13,85,83,9.0,26 9 12 12 28 66
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),15+ REC_YDS,1.204,83,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),3/6,7/10,9/13,69,50,9.0,26 9 12 12 28 66
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,4.7 (17),2+ REC,1.125,89,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),5/6,9/10,12/13,92,83,1.0,2 1 3 2 4 4
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),20+ REC_YDS,1.345,74,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),3/6,7/10,8/13,62,50,9.0,26 9 12 12 28 66
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),25+ REC_YDS,1.515,66,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),3/6,6/10,7/13,54,50,9.0,26 9 12 12 28 66
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,4.7 (17),3+ REC,1.4,71,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),3/6,6/10,7/13,54,50,1.0,2 1 3 2 4 4
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),30+ REC_YDS,1.758,57,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),1/6,4/10,5/13,38,17,9.0,26 9 12 12 28 66
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),32+ REC_YDS,1.877,53,True,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),1/6,4/10,5/13,38,17,9.0,26 9 12 12 28 66
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,4.7 (17),4+ REC,2.04,49,True,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),2/6,5/10,6/13,46,33,1.0,2 1 3 2 4 4
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),40+ REC_YDS,2.48,40,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),1/6,3/10,4/13,31,17,9.0,26 9 12 12 28 66
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,4.7 (17),5+ REC,3.2,31,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),0/6,2/10,2/13,15,0,1.0,2 1 3 2 4 4
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),50+ REC_YDS,3.5,29,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),1/6,3/10,4/13,31,17,9.0,26 9 12 12 28 66
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,4.7 (17),6+ REC,5.1,20,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),0/6,2/10,2/13,15,0,1.0,2 1 3 2 4 4
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),60+ REC_YDS,5.1,20,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),1/6,2/10,3/13,23,17,9.0,26 9 12 12 28 66
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,4.7 (17),7+ REC,8.5,12,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),0/6,1/10,1/13,8,0,1.0,2 1 3 2 4 4
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),70+ REC_YDS,7.4,14,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),0/6,0/10,0/13,0,0,9.0,26 9 12 12 28 66
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,4.7 (17),8+ REC,13.0,8,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),0/6,0/10,0/13,0,0,1.0,2 1 3 2 4 4
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),80+ REC_YDS,10.2,10,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),0/6,0/10,0/13,0,0,9.0,26 9 12 12 28 66
+WAS @ JAX,Chig Okonkwo,WAS,TE,JAX,49.0 (19),90+ REC_YDS,13.8,7,False,60 65 68 70 74 72,2 2 6 6 7 5,targets down (6.0 to 2.0),0/6,0/10,0/13,0,0,9.0,26 9 12 12 28 66
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),10+ RUSH_YDS,1.069,94,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",5/6,9/10,12/13,92,83,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),100+ RUSH_YDS,15.0,7,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/13,0,0,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),15+ RUSH_YDS,1.154,87,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",4/6,8/10,11/13,85,67,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),20+ RUSH_YDS,1.286,78,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",3/6,7/10,10/13,77,50,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),25+ RUSH_YDS,1.435,70,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",3/6,6/10,9/13,69,50,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),30+ RUSH_YDS,1.649,61,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",3/6,6/10,9/13,69,50,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),34+ RUSH_YDS,1.877,53,True,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",3/6,6/10,9/13,69,50,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),40+ RUSH_YDS,2.26,44,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",3/6,6/10,7/13,54,50,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),50+ RUSH_YDS,3.1,32,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",2/6,3/10,3/13,23,33,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),60+ RUSH_YDS,4.2,24,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",1/6,2/10,2/13,15,17,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),70+ RUSH_YDS,6.2,16,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",1/6,1/10,1/13,8,17,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),80+ RUSH_YDS,8.5,12,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/13,0,0,0.0,79 53 47 0 18 13
+WAS @ JAX,J.K. Dobbins,JAX,RB,WAS,96.2 (17),90+ RUSH_YDS,11.0,9,False,33 32 20 1 15 21,1 1 0 0 1 0,"snaps up (14% to 32%), grade on new role; carries up (5.2 to 13.5), grade on new role; 6 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/13,0,0,0.0,79 53 47 0 18 13
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),100+ RUSH_YDS,7.4,14,False,60 42 53 57 43 41,1 0 1 1 4 3,,2/6,2/10,2/11,18,33,14.0,128 34 130 45 14 54
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),110+ RUSH_YDS,9.8,10,False,60 42 53 57 43 41,1 0 1 1 4 3,,2/6,2/10,2/11,18,33,14.0,128 34 130 45 14 54
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),125+ RUSH_YDS,13.8,7,False,60 42 53 57 43 41,1 0 1 1 4 3,,2/6,2/10,2/11,18,33,14.0,128 34 130 45 14 54
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),25+ RUSH_YDS,1.1,91,False,60 42 53 57 43 41,1 0 1 1 4 3,,5/6,8/10,9/11,82,83,14.0,128 34 130 45 14 54
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),30+ RUSH_YDS,1.172,85,False,60 42 53 57 43 41,1 0 1 1 4 3,,5/6,8/10,9/11,82,83,14.0,128 34 130 45 14 54
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),40+ RUSH_YDS,1.385,72,False,60 42 53 57 43 41,1 0 1 1 4 3,,4/6,6/10,7/11,64,67,14.0,128 34 130 45 14 54
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),50+ RUSH_YDS,1.725,58,False,60 42 53 57 43 41,1 0 1 1 4 3,,3/6,4/10,5/11,45,50,14.0,128 34 130 45 14 54
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),53+ RUSH_YDS,1.877,53,True,60 42 53 57 43 41,1 0 1 1 4 3,,3/6,4/10,5/11,45,50,14.0,128 34 130 45 14 54
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),60+ RUSH_YDS,2.24,45,False,60 42 53 57 43 41,1 0 1 1 4 3,,2/6,3/10,4/11,36,33,14.0,128 34 130 45 14 54
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),70+ RUSH_YDS,3.0,33,False,60 42 53 57 43 41,1 0 1 1 4 3,,2/6,3/10,3/11,27,33,14.0,128 34 130 45 14 54
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),80+ RUSH_YDS,4.0,25,False,60 42 53 57 43 41,1 0 1 1 4 3,,2/6,3/10,3/11,27,33,14.0,128 34 130 45 14 54
+WAS @ JAX,Jacory Croskey-Merritt,WAS,RB,JAX,57.5 (32),90+ RUSH_YDS,5.3,19,False,60 42 53 57 43 41,1 0 1 1 4 3,,2/6,2/10,2/11,18,33,14.0,128 34 130 45 14 54
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),100+ REC_YDS,8.0,12,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),0/6,0/10,0/15,0,0,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),110+ REC_YDS,10.2,10,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),0/6,0/10,0/15,0,0,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),125+ REC_YDS,13.8,7,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),0/6,0/10,0/15,0,0,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),15+ REC_YDS,1.091,92,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),5/6,9/10,14/15,93,83,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,12.8 (8),2+ REC,1.071,93,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),5/6,9/10,13/15,87,83,0.0,4 0 9 9 6 4
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),20+ REC_YDS,1.167,86,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),5/6,9/10,14/15,93,83,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),25+ REC_YDS,1.256,80,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),5/6,8/10,13/15,87,83,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,12.8 (8),3+ REC,1.286,78,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),5/6,8/10,10/15,67,83,0.0,4 0 9 9 6 4
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),30+ REC_YDS,1.37,73,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),5/6,8/10,12/15,80,83,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,12.8 (8),4+ REC,1.676,60,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),5/6,7/10,8/15,53,83,0.0,4 0 9 9 6 4
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),40+ REC_YDS,1.658,60,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),5/6,7/10,9/15,60,83,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),45+ REC_YDS,1.877,53,True,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),4/6,6/10,7/15,47,67,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,12.8 (8),5+ REC,2.44,41,True,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),3/6,4/10,5/15,33,50,0.0,4 0 9 9 6 4
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),50+ REC_YDS,2.12,47,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),4/6,6/10,7/15,47,67,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,12.8 (8),6+ REC,3.7,27,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),3/6,3/10,4/15,27,50,0.0,4 0 9 9 6 4
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),60+ REC_YDS,2.74,36,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),4/6,6/10,7/15,47,67,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,12.8 (8),7+ REC,5.7,18,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),2/6,2/10,3/15,20,33,0.0,4 0 9 9 6 4
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),70+ REC_YDS,3.5,29,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),3/6,4/10,4/15,27,50,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,12.8 (8),8+ REC,9.0,11,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),2/6,2/10,2/15,13,33,0.0,4 0 9 9 6 4
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),80+ REC_YDS,4.6,22,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),3/6,4/10,4/15,27,50,0.0,41 0 88 83 60 85
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,12.8 (8),9+ REC,13.6,7,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),2/6,2/10,2/15,13,33,0.0,4 0 9 9 6 4
+WAS @ JAX,Jakobi Meyers,JAX,WR,WAS,154.5 (11),90+ REC_YDS,6.2,16,False,68 84 78 92 88 83,4 5 12 15 8 10,targets down (11.2 to 4.5),0/6,0/10,0/15,0,0,0.0,41 0 88 83 60 85
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,1+ PASS_TD,1.357,74,True,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",3/6,7/10,9/13,69,50,0.0,1 2 1 0 0 0
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,10+ RUSH_YDS,1.056,95,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",4/6,8/10,11/13,85,67,4.0,7 21 75 4 27 55
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,125+ PASS_YDS,1.056,95,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",4/6,8/10,10/13,77,67,0.0,218 192 79 0 160 289
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,15+ RUSH_YDS,1.154,87,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",4/6,7/10,10/13,77,67,4.0,7 21 75 4 27 55
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,150+ PASS_YDS,1.167,86,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",4/6,8/10,10/13,77,67,0.0,218 192 79 0 160 289
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,175+ PASS_YDS,1.364,73,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",3/6,7/10,8/13,62,50,0.0,218 192 79 0 160 289
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,2+ PASS_TD,3.05,33,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",1/6,3/10,4/13,31,17,0.0,1 2 1 0 0 0
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,20+ RUSH_YDS,1.323,76,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",4/6,6/10,9/13,69,67,4.0,7 21 75 4 27 55
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,200+ PASS_YDS,1.725,58,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",2/6,6/10,6/13,46,33,0.0,218 192 79 0 160 289
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,207+ PASS_YDS,1.877,53,True,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",2/6,6/10,6/13,46,33,0.0,218 192 79 0 160 289
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,225+ PASS_YDS,2.4,42,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",1/6,4/10,4/13,31,17,0.0,218 192 79 0 160 289
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,25+ RUSH_YDS,1.532,65,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",3/6,4/10,7/13,54,50,4.0,7 21 75 4 27 55
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,250+ PASS_YDS,3.5,29,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",1/6,3/10,3/13,23,17,0.0,218 192 79 0 160 289
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,275+ PASS_YDS,5.3,19,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",1/6,2/10,2/13,15,17,0.0,218 192 79 0 160 289
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,3+ PASS_TD,9.5,11,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",0/6,1/10,1/13,8,0,0.0,1 2 1 0 0 0
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,30+ RUSH_YDS,1.877,53,True,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",2/6,2/10,5/13,38,33,4.0,7 21 75 4 27 55
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,300+ PASS_YDS,8.5,12,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",0/6,1/10,1/13,8,0,0.0,218 192 79 0 160 289
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,325+ PASS_YDS,13.0,8,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",0/6,0/10,0/13,0,0,0.0,218 192 79 0 160 289
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,40+ RUSH_YDS,2.94,34,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",2/6,2/10,4/13,31,33,4.0,7 21 75 4 27 55
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,50+ RUSH_YDS,4.9,20,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",2/6,2/10,4/13,31,33,4.0,7 21 75 4 27 55
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,60+ RUSH_YDS,8.0,12,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",1/6,1/10,3/13,23,17,4.0,7 21 75 4 27 55
+WAS @ JAX,Jayden Daniels,WAS,QB,JAX,,70+ RUSH_YDS,13.0,8,False,100 94 100 17 95 100,0 0 0 0 0 0,"snaps up (78% to 97%), grade on new role; 1 low snap game(s) in last 6, check before counting misses",1/6,1/10,2/13,15,17,4.0,7 21 75 4 27 55
+WAS @ JAX,Parker Washington,JAX,WR,WAS,12.8 (8),10+ REC,13.0,8,False,73 64 82 77 68 67,7 8 17 9 7 2,,0/6,0/10,0/12,0,0,1.0,1 5 8 7 2 1
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),100+ REC_YDS,3.2,31,False,73 64 82 77 68 67,7 8 17 9 7 2,,2/6,3/10,3/12,25,33,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,12.8 (8),11+ REC,18.0,6,False,73 64 82 77 68 67,7 8 17 9 7 2,,0/6,0/10,0/12,0,0,1.0,1 5 8 7 2 1
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),110+ REC_YDS,3.9,26,False,73 64 82 77 68 67,7 8 17 9 7 2,,1/6,2/10,2/12,17,17,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),125+ REC_YDS,5.3,19,False,73 64 82 77 68 67,7 8 17 9 7 2,,1/6,1/10,1/12,8,17,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),150+ REC_YDS,9.8,10,False,73 64 82 77 68 67,7 8 17 9 7 2,,1/6,1/10,1/12,8,17,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),175+ REC_YDS,16.0,6,False,73 64 82 77 68 67,7 8 17 9 7 2,,0/6,0/10,0/12,0,0,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),25+ REC_YDS,1.056,95,False,73 64 82 77 68 67,7 8 17 9 7 2,,4/6,7/10,9/12,75,67,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,12.8 (8),3+ REC,1.111,90,False,73 64 82 77 68 67,7 8 17 9 7 2,,3/6,6/10,8/12,67,50,1.0,1 5 8 7 2 1
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),30+ REC_YDS,1.091,92,False,73 64 82 77 68 67,7 8 17 9 7 2,,4/6,7/10,9/12,75,67,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,12.8 (8),4+ REC,1.313,76,False,73 64 82 77 68 67,7 8 17 9 7 2,,3/6,5/10,7/12,58,50,1.0,1 5 8 7 2 1
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),40+ REC_YDS,1.2,83,False,73 64 82 77 68 67,7 8 17 9 7 2,,3/6,6/10,8/12,67,50,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,12.8 (8),5+ REC,1.694,59,True,73 64 82 77 68 67,7 8 17 9 7 2,,3/6,4/10,6/12,50,50,1.0,1 5 8 7 2 1
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),50+ REC_YDS,1.333,75,False,73 64 82 77 68 67,7 8 17 9 7 2,,3/6,5/10,7/12,58,50,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,12.8 (8),6+ REC,2.4,42,False,73 64 82 77 68 67,7 8 17 9 7 2,,2/6,3/10,4/12,33,33,1.0,1 5 8 7 2 1
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),60+ REC_YDS,1.505,66,False,73 64 82 77 68 67,7 8 17 9 7 2,,3/6,5/10,7/12,58,50,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,12.8 (8),7+ REC,3.55,28,False,73 64 82 77 68 67,7 8 17 9 7 2,,2/6,2/10,3/12,25,33,1.0,1 5 8 7 2 1
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),70+ REC_YDS,1.769,57,False,73 64 82 77 68 67,7 8 17 9 7 2,,2/6,3/10,5/12,42,33,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),73+ REC_YDS,1.877,53,True,73 64 82 77 68 67,7 8 17 9 7 2,,2/6,3/10,5/12,42,33,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,12.8 (8),8+ REC,5.3,19,False,73 64 82 77 68 67,7 8 17 9 7 2,,1/6,1/10,1/12,8,17,1.0,1 5 8 7 2 1
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),80+ REC_YDS,2.14,47,False,73 64 82 77 68 67,7 8 17 9 7 2,,2/6,3/10,5/12,42,33,4.0,4 33 103 152 61 16
+WAS @ JAX,Parker Washington,JAX,WR,WAS,12.8 (8),9+ REC,8.5,12,False,73 64 82 77 68 67,7 8 17 9 7 2,,0/6,0/10,0/12,0,0,1.0,1 5 8 7 2 1
+WAS @ JAX,Parker Washington,JAX,WR,WAS,154.5 (11),90+ REC_YDS,2.62,38,False,73 64 82 77 68 67,7 8 17 9 7 2,,2/6,3/10,4/12,33,33,4.0,4 33 103 152 61 16
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),100+ REC_YDS,10.2,10,False,60 52 72 74 56 66,1 6 5 5 7 6,,0/6,0/10,0/14,0,0,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),110+ REC_YDS,13.8,7,False,60 52 72 74 56 66,1 6 5 5 7 6,,0/6,0/10,0/14,0,0,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),15+ REC_YDS,1.091,92,False,60 52 72 74 56 66,1 6 5 5 7 6,,5/6,9/10,13/14,93,83,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),20+ REC_YDS,1.172,85,False,60 52 72 74 56 66,1 6 5 5 7 6,,5/6,9/10,13/14,93,83,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),25+ REC_YDS,1.286,78,False,60 52 72 74 56 66,1 6 5 5 7 6,,5/6,9/10,13/14,93,83,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,14.0 (2),3+ REC,1.2,83,False,60 52 72 74 56 66,1 6 5 5 7 6,,5/6,9/10,13/14,93,83,1.0,1 5 4 3 7 4
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),30+ REC_YDS,1.408,71,False,60 52 72 74 56 66,1 6 5 5 7 6,,5/6,9/10,13/14,93,83,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,14.0 (2),4+ REC,1.5,67,False,60 52 72 74 56 66,1 6 5 5 7 6,,4/6,6/10,10/14,71,67,1.0,1 5 4 3 7 4
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),40+ REC_YDS,1.769,57,False,60 52 72 74 56 66,1 6 5 5 7 6,,4/6,7/10,9/14,64,67,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),42+ REC_YDS,1.877,53,True,60 52 72 74 56 66,1 6 5 5 7 6,,4/6,7/10,9/14,64,67,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,14.0 (2),5+ REC,2.12,47,True,60 52 72 74 56 66,1 6 5 5 7 6,,2/6,4/10,6/14,43,33,1.0,1 5 4 3 7 4
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),50+ REC_YDS,2.34,43,False,60 52 72 74 56 66,1 6 5 5 7 6,,2/6,4/10,5/14,36,33,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,14.0 (2),6+ REC,3.1,32,False,60 52 72 74 56 66,1 6 5 5 7 6,,1/6,3/10,3/14,21,17,1.0,1 5 4 3 7 4
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),60+ REC_YDS,3.1,32,False,60 52 72 74 56 66,1 6 5 5 7 6,,2/6,3/10,3/14,21,33,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,14.0 (2),7+ REC,4.9,20,False,60 52 72 74 56 66,1 6 5 5 7 6,,1/6,1/10,1/14,7,17,1.0,1 5 4 3 7 4
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),70+ REC_YDS,4.2,24,False,60 52 72 74 56 66,1 6 5 5 7 6,,1/6,2/10,2/14,14,17,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,14.0 (2),8+ REC,7.8,13,False,60 52 72 74 56 66,1 6 5 5 7 6,,0/6,0/10,0/14,0,0,1.0,1 5 4 3 7 4
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),80+ REC_YDS,5.9,17,False,60 52 72 74 56 66,1 6 5 5 7 6,,0/6,1/10,1/14,7,0,7.0,7 74 48 30 66 45
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,14.0 (2),9+ REC,12.0,8,False,60 52 72 74 56 66,1 6 5 5 7 6,,0/6,0/10,0/14,0,0,1.0,1 5 4 3 7 4
+WAS @ JAX,Stefon Diggs,WAS,WR,JAX,169.5 (5),90+ REC_YDS,7.8,13,False,60 52 72 74 56 66,1 6 5 5 7 6,,0/6,0/10,0/14,0,0,7.0,7 74 48 30 66 45
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,1+ PASS_TD,1.149,87,False,100 100 100 100 100 100,0 0 0 0 0 0,,4/6,8/10,11/14,79,67,0.0,2 1 0 0 1 3
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,10+ RUSH_YDS,1.556,64,False,100 100 100 100 100 100,0 0 0 0 0 0,,3/6,6/10,7/14,50,50,-1.0,20 2 46 1 7 27
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,13+ RUSH_YDS,1.877,53,True,100 100 100 100 100 100,0 0 0 0 0 0,,3/6,4/10,5/14,36,50,-1.0,20 2 46 1 7 27
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,15+ RUSH_YDS,2.14,47,False,100 100 100 100 100 100,0 0 0 0 0 0,,3/6,4/10,5/14,36,50,-1.0,20 2 46 1 7 27
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,150+ PASS_YDS,1.069,94,False,100 100 100 100 100 100,0 0 0 0 0 0,,4/6,8/10,12/14,86,67,141.0,141 175 149 258 301 352
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,175+ PASS_YDS,1.172,85,False,100 100 100 100 100 100,0 0 0 0 0 0,,4/6,8/10,12/14,86,67,141.0,141 175 149 258 301 352
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,2+ PASS_TD,1.962,51,True,100 100 100 100 100 100,0 0 0 0 0 0,,2/6,5/10,7/14,50,33,0.0,2 1 0 0 1 3
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,20+ RUSH_YDS,2.98,34,False,100 100 100 100 100 100,0 0 0 0 0 0,,3/6,4/10,5/14,36,50,-1.0,20 2 46 1 7 27
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,200+ PASS_YDS,1.364,73,False,100 100 100 100 100 100,0 0 0 0 0 0,,3/6,7/10,9/14,64,50,141.0,141 175 149 258 301 352
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,225+ PASS_YDS,1.685,59,False,100 100 100 100 100 100,0 0 0 0 0 0,,3/6,6/10,8/14,57,50,141.0,141 175 149 258 301 352
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,234+ PASS_YDS,1.877,53,True,100 100 100 100 100 100,0 0 0 0 0 0,,3/6,6/10,7/14,50,50,141.0,141 175 149 258 301 352
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,25+ RUSH_YDS,4.2,24,False,100 100 100 100 100 100,0 0 0 0 0 0,,2/6,3/10,4/14,29,33,-1.0,20 2 46 1 7 27
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,250+ PASS_YDS,2.3,43,False,100 100 100 100 100 100,0 0 0 0 0 0,,3/6,5/10,5/14,36,50,141.0,141 175 149 258 301 352
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,275+ PASS_YDS,3.25,31,False,100 100 100 100 100 100,0 0 0 0 0 0,,2/6,4/10,4/14,29,33,141.0,141 175 149 258 301 352
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,3+ PASS_TD,4.6,22,False,100 100 100 100 100 100,0 0 0 0 0 0,,1/6,3/10,5/14,36,17,0.0,2 1 0 0 1 3
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,30+ RUSH_YDS,5.9,17,False,100 100 100 100 100 100,0 0 0 0 0 0,,1/6,1/10,1/14,7,17,-1.0,20 2 46 1 7 27
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,300+ PASS_YDS,4.7,21,False,100 100 100 100 100 100,0 0 0 0 0 0,,2/6,4/10,4/14,29,33,141.0,141 175 149 258 301 352
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,325+ PASS_YDS,7.4,14,False,100 100 100 100 100 100,0 0 0 0 0 0,,1/6,2/10,2/14,14,17,141.0,141 175 149 258 301 352
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,350+ PASS_YDS,11.0,9,False,100 100 100 100 100 100,0 0 0 0 0 0,,1/6,1/10,1/14,7,17,141.0,141 175 149 258 301 352
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,375+ PASS_YDS,18.0,6,False,100 100 100 100 100 100,0 0 0 0 0 0,,0/6,0/10,0/14,0,0,141.0,141 175 149 258 301 352
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,4+ PASS_TD,12.0,8,False,100 100 100 100 100 100,0 0 0 0 0 0,,0/6,1/10,2/14,14,0,0.0,2 1 0 0 1 3
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,40+ RUSH_YDS,10.2,10,False,100 100 100 100 100 100,0 0 0 0 0 0,,1/6,1/10,1/14,7,17,-1.0,20 2 46 1 7 27
+WAS @ JAX,Trevor Lawrence,JAX,QB,WAS,,5+ RUSH_YDS,1.227,81,False,100 100 100 100 100 100,0 0 0 0 0 0,,4/6,7/10,9/14,64,67,-1.0,20 2 46 1 7 27

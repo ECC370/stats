@@ -1,17 +1,17 @@
 Date,Time ET,Away,Home,Stadium,Roof,Temp F,Wind mph,Gusts mph,Rain chance %,Rain inches,Snow inches,Impact
-2026-12-31,20:15,BAL,CIN,Paycor Stadium,outdoors,31.0,4.0,8.0,1.0,0.0,0.0,minimal
+2026-12-31,20:15,BAL,CIN,Paycor Stadium,outdoors,32.0,3.0,8.0,1.0,0.0,0.0,minimal
 2027-01-02,16:30,WAS,JAX,EverBank Stadium,outdoors,60.0,6.0,8.0,0.0,0.0,0.0,minimal
 2027-01-02,20:00,KC,LAC,SoFi Stadium,dome,,,,,,,"Indoors or roof, no weather"
 2027-01-03,13:00,NO,ATL,Mercedes-Benz Stadium,retractable,,,,,,,"Indoors or roof, no weather"
-2027-01-03,13:00,SEA,CAR,Bank of America Stadium,outdoors,48.0,5.0,5.0,0.0,0.0,0.0,minimal
-2027-01-03,13:00,IND,CLE,Huntington Bank Field,outdoors,40.0,9.0,11.0,0.0,0.0,0.0,minimal
+2027-01-03,13:00,SEA,CAR,Bank of America Stadium,outdoors,48.0,5.0,6.0,0.0,0.0,0.0,minimal
+2027-01-03,13:00,IND,CLE,Huntington Bank Field,outdoors,40.0,9.0,12.0,0.0,0.0,0.0,minimal
 2027-01-03,13:00,NYG,DAL,AT&T Stadium,retractable,,,,,,,"Indoors or roof, no weather"
 2027-01-03,13:00,BUF,MIA,Hard Rock Stadium,outdoors,72.0,11.0,9.0,1.0,0.0,0.0,minimal
-2027-01-03,13:00,MIN,NYJ,MetLife Stadium,outdoors,40.0,10.0,16.0,2.0,0.0,0.0,minimal
-2027-01-03,13:00,LA,TB,Raymond James Stadium,outdoors,68.0,7.0,6.0,0.0,0.0,0.0,minimal
-2027-01-03,13:00,PIT,TEN,Nissan Stadium,outdoors,52.0,7.0,8.0,5.0,0.0,0.0,minimal
+2027-01-03,13:00,MIN,NYJ,MetLife Stadium,outdoors,40.0,10.0,20.0,1.0,0.0,0.0,minimal
+2027-01-03,13:00,LA,TB,Raymond James Stadium,outdoors,68.0,7.0,8.0,0.0,0.0,0.0,minimal
+2027-01-03,13:00,PIT,TEN,Nissan Stadium,outdoors,52.0,7.0,20.0,8.0,0.0,0.0,minimal
 2027-01-03,16:05,LV,ARI,State Farm Stadium,retractable,,,,,,,"Indoors or roof, no weather"
-2027-01-03,16:25,DET,CHI,Soldier Field,outdoors,40.0,14.0,34.0,7.0,0.0,0.0,"windy, hurts passing and kicking"
-2027-01-03,16:25,PHI,SF,Levi's Stadium,outdoors,53.0,9.0,17.0,92.0,0.01,0.0,minimal
-2027-01-03,20:20,DEN,NE,Gillette Stadium,outdoors,27.0,9.0,27.0,1.0,0.0,0.0,"windy, hurts passing and kicking"
-2027-01-04,20:15,HOU,GB,Lambeau Field,outdoors,37.0,19.0,37.0,29.0,0.0,0.0,"windy, hurts passing and kicking"
+2027-01-03,16:25,DET,CHI,Soldier Field,outdoors,40.0,14.0,34.0,5.0,0.0,0.0,"windy, hurts passing and kicking"
+2027-01-03,16:25,PHI,SF,Levi's Stadium,outdoors,53.0,9.0,12.0,87.0,0.01,0.0,minimal
+2027-01-03,20:20,DEN,NE,Gillette Stadium,outdoors,27.0,9.0,25.0,1.0,0.0,0.0,minimal
+2027-01-04,20:15,HOU,GB,Lambeau Field,outdoors,37.0,19.0,36.0,29.0,0.0,0.0,"windy, hurts passing and kicking"

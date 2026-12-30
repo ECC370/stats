@@ -5,8 +5,8 @@ Amen Thompson,G,HOU,GS,,PRA,10+,116,1.0,30.2
 Amen Thompson,G,HOU,GS,,PR,10+,116,1.0,25.4
 Kevin Durant,F,HOU,GS,,PR,15+,111,1.0,29.9
 Kevin Durant,F,HOU,GS,,PA,15+,111,1.0,29.1
-Jaylen Brown,G,PHI,PHX,Questionable,PTS,5+,99,1.0,26.6
-LeBron James,F,PHI,PHX,,RA,5+,90,1.0,13.5
+Jaylen Brown,G,PHI,PHX,,PTS,5+,99,1.0,26.6
+LeBron James,F,PHI,PHX,Out,RA,5+,90,1.0,13.5
 RJ Barrett,F,TOR,WSH,,PTS,5+,87,1.0,19.9
 RJ Barrett,F,TOR,WSH,,PRA,15+,87,1.0,29.0
 RJ Barrett,F,TOR,WSH,,PR,10+,87,1.0,25.4
@@ -19,7 +19,7 @@ Tyrese Maxey,G,PHI,PHX,,PR,15+,71,1.0,28.9
 Tyrese Maxey,G,PHI,PHX,,PA,15+,71,1.0,31.0
 Scottie Barnes,F,TOR,WSH,Out,RA,5+,69,1.0,13.1
 OG Anunoby,F,NY,UTAH,,PRA,10+,67,1.0,24.7
-Joel Embiid,C,PHI,PHX,,REB,3+,66,1.0,8.2
+Joel Embiid,C,PHI,PHX,Out,REB,3+,66,1.0,8.2
 Jaren Jackson Jr.,F,UTAH,NY,,PTS,5+,59,1.0,18.3
 Jaren Jackson Jr.,F,UTAH,NY,,PRA,10+,59,1.0,25.7
 Ausar Thompson,G,DET,NO,,REB,3+,58,1.0,7.6
@@ -54,7 +54,7 @@ Jeremiah Fears,G,NO,DET,,AST,2+,32,1.0,5.5
 Karl-Anthony Towns,C,NY,UTAH,,RA,10+,32,1.0,17.0
 Ausar Thompson,G,DET,NO,,AST,2+,31,1.0,5.8
 Daniss Jenkins,G,DET,NO,,PRA,10+,31,1.0,23.4
-LeBron James,F,PHI,PHX,,PR,15+,31,1.0,25.8
+LeBron James,F,PHI,PHX,Out,PR,15+,31,1.0,25.8
 Karl-Anthony Towns,C,NY,UTAH,,PRA,25+,30,1.0,38.6
 Karl-Anthony Towns,C,NY,UTAH,,PA,15+,30,1.0,25.2
 Karl-Anthony Towns,C,NY,UTAH,,DBL_DBL,1+,30,1.0,1.0
@@ -115,8 +115,8 @@ Michael Porter Jr.,F,NO,DET,Questionable,PRA,10+,18,0.95,27.1
 Michael Porter Jr.,F,NO,DET,Questionable,PR,10+,18,0.95,24.7
 Michael Porter Jr.,F,NO,DET,Questionable,PA,10+,18,0.95,20.3
 Payton Pritchard,G,BOS,CHI,,AST,2+,18,0.95,4.6
-LeBron James,F,PHI,PHX,,PTS,10+,17,0.95,19.5
-LeBron James,F,PHI,PHX,,PRA,20+,17,0.95,32.6
+LeBron James,F,PHI,PHX,Out,PTS,10+,17,0.95,19.5
+LeBron James,F,PHI,PHX,Out,PRA,20+,17,0.95,32.6
 Marcus Smart,G,HOU,GS,,AST,2+,17,0.9,3.3
 Scottie Barnes,F,TOR,WSH,Out,PTS,15+,17,0.95,30.0
 Scottie Barnes,F,TOR,WSH,Out,PRA,20+,17,0.95,42.4
@@ -132,8 +132,8 @@ Alperen Sengun,C,HOU,GS,,RA,10+,15,0.9,16.8
 Dillon Brooks,F,PHX,PHI,Out,PTS,5+,15,0.95,20.2
 Jakob Poeltl,C,TOR,WSH,,PTS,5+,15,0.95,12.8
 Jakob Poeltl,C,TOR,WSH,,PR,10+,15,0.95,20.9
-Joel Embiid,C,PHI,PHX,,PTS,10+,15,0.95,20.9
-Joel Embiid,C,PHI,PHX,,PA,15+,15,0.95,25.1
+Joel Embiid,C,PHI,PHX,Out,PTS,10+,15,0.95,20.9
+Joel Embiid,C,PHI,PHX,Out,PA,15+,15,0.95,25.1
 Kevin Huerter,G,DET,NO,,PTS,5+,15,0.95,10.7
 Kevin Huerter,G,DET,NO,,AST,2+,15,0.9,4.0
 Kevin Huerter,G,DET,NO,,PRA,10+,15,0.95,18.3
@@ -178,9 +178,9 @@ Derrick White,G,BOS,CHI,,PR,15+,11,0.85,20.9
 Duncan Robinson,F,DET,NO,,AST,2+,11,0.85,2.9
 Gui Santos,F,GS,HOU,,AST,2+,11,0.8,3.5
 Kevin Durant,F,HOU,GS,,AST,2+,11,0.95,4.4
-Nic Claxton,C,CHI,BOS,,PTS,5+,11,0.85,10.3
-Nic Claxton,C,CHI,BOS,,PRA,10+,11,0.9,19.0
-Nic Claxton,C,CHI,BOS,,PR,10+,11,0.8,17.2
+Nic Claxton,C,CHI,BOS,Questionable,PTS,5+,11,0.85,10.3
+Nic Claxton,C,CHI,BOS,Questionable,PRA,10+,11,0.9,19.0
+Nic Claxton,C,CHI,BOS,Questionable,PR,10+,11,0.8,17.2
 Norman Powell,G,CHI,BOS,,THREES,1+,11,0.9,2.6
 Trae Young,G,WSH,TOR,,PR,15+,11,0.85,20.7
 Tre Jones,G,CHI,BOS,,PA,15+,11,0.9,19.0
@@ -195,8 +195,8 @@ De'Anthony Melton,G,GS,HOU,Out,AST,2+,10,0.85,4.4
 De'Anthony Melton,G,GS,HOU,Out,STL,1+,10,0.85,2.0
 Matas Buzelis,F,CHI,BOS,,PTS,10+,10,0.9,14.5
 Neemias Queta,C,BOS,CHI,,REB,5+,10,0.95,7.7
-Nic Claxton,C,CHI,BOS,,REB,4+,10,0.75,7.3
-Nic Claxton,C,CHI,BOS,,RA,5+,10,0.8,9.3
+Nic Claxton,C,CHI,BOS,Questionable,REB,4+,10,0.75,7.3
+Nic Claxton,C,CHI,BOS,Questionable,RA,5+,10,0.8,9.3
 Scottie Barnes,F,TOR,WSH,Out,AST,3+,10,0.95,6.4
 Cam Thomas,G,UTAH,NY,,PTS,5+,9,0.8,12.0
 Darryn Peterson,G,UTAH,NY,Out,STL,1+,9,0.85,1.4
@@ -232,7 +232,7 @@ Brandin Podziemski,G,GS,HOU,,PR,15+,8,0.9,22.9
 Brandin Podziemski,G,GS,HOU,,PA,15+,8,0.85,22.8
 Devin Booker,G,PHX,PHI,,PTS,25+,8,0.65,33.9
 Devin Booker,G,PHX,PHI,,PR,25+,8,0.8,38.0
-Gary Payton II,G,GS,HOU,,REB,2+,8,0.75,4.2
+Gary Payton II,G,GS,HOU,Questionable,REB,2+,8,0.75,4.2
 Jalen Green,G,NO,DET,,PTS,10+,8,0.85,17.1
 Jalen Green,G,NO,DET,,PRA,10+,8,0.9,23.4
 Jalen Green,G,NO,DET,,PR,10+,8,0.9,20.1
@@ -299,16 +299,16 @@ Collin Murray-Boyles,F,TOR,WSH,,RA,10+,6,0.4,13.0
 Collin Murray-Boyles,F,TOR,WSH,,STL,2+,6,0.55,3.5
 Derrick White,G,BOS,CHI,,REB,3+,6,0.75,5.5
 Derrick White,G,BOS,CHI,,RA,5+,6,0.9,11.5
-Draymond Green,F,GS,HOU,Questionable,REB,2+,6,0.9,4.3
-Draymond Green,F,GS,HOU,Questionable,AST,2+,6,0.95,5.5
+Draymond Green,F,GS,HOU,Out,REB,2+,6,0.9,4.3
+Draymond Green,F,GS,HOU,Out,AST,2+,6,0.95,5.5
 Ebuka Okorie,G,DET,NO,,PTS,5+,6,0.67,9.2
 Immanuel Quickley,G,TOR,WSH,Questionable,PTS,10+,6,0.9,23.3
 Immanuel Quickley,G,TOR,WSH,Questionable,PR,15+,6,0.9,26.3
 Jalen Duren,C,DET,NO,Out,BLK,1+,6,0.65,1.5
 Josh Hart,G,NY,UTAH,,THREES,1+,6,0.65,2.2
 Khaman Maluach,C,PHX,PHI,,BLK,1+,6,0.6,1.8
-LeBron James,F,PHI,PHX,,THREES,2+,6,0.6,3.0
-LeBron James,F,PHI,PHX,,PA,20+,6,0.85,25.8
+LeBron James,F,PHI,PHX,Out,THREES,2+,6,0.6,3.0
+LeBron James,F,PHI,PHX,Out,PA,20+,6,0.85,25.8
 Mikal Bridges,G,NY,UTAH,,STL,1+,6,0.75,1.7
 Miles Bridges,F,PHX,PHI,,STL,1+,6,0.75,1.2
 Miles McBride,G,NY,UTAH,Out,THREES,1+,6,0.9,1.5
@@ -354,14 +354,14 @@ Jalen Smith,F,CHI,BOS,Out,PR,10+,5,0.9,17.2
 Jamal Shead,G,TOR,WSH,,STL,1+,5,0.55,1.2
 Jamison Battle,F,TOR,WSH,,REB,3+,5,0.65,5.8
 Jaren Jackson Jr.,F,UTAH,NY,,REB,2+,5,0.95,5.0
-Jaxson Hayes,C,UTAH,NY,,REB,4+,5,0.75,5.6
-Jaxson Hayes,C,UTAH,NY,,RA,5+,5,0.85,7.4
-Jaylen Brown,G,PHI,PHX,Questionable,REB,3+,5,0.85,4.4
-Jaylen Brown,G,PHI,PHX,Questionable,PRA,10+,5,0.95,22.2
-Jaylen Brown,G,PHI,PHX,Questionable,RA,5+,5,0.9,7.2
+Jaxson Hayes,C,UTAH,NY,Questionable,REB,4+,5,0.75,5.6
+Jaxson Hayes,C,UTAH,NY,Questionable,RA,5+,5,0.85,7.4
+Jaylen Brown,G,PHI,PHX,,REB,3+,5,0.85,4.4
+Jaylen Brown,G,PHI,PHX,,PRA,10+,5,0.95,22.2
+Jaylen Brown,G,PHI,PHX,,RA,5+,5,0.9,7.2
 Jeremiah Fears,G,NO,DET,,PTS,10+,5,0.85,16.2
-Joel Embiid,C,PHI,PHX,,PRA,30+,5,0.65,32.6
-Joel Embiid,C,PHI,PHX,,PR,25+,5,0.7,29.6
+Joel Embiid,C,PHI,PHX,Out,PRA,30+,5,0.65,32.6
+Joel Embiid,C,PHI,PHX,Out,PR,25+,5,0.7,29.6
 Jordan Goodwin,G,PHX,PHI,,AST,2+,5,0.75,2.2
 Josh Hart,G,NY,UTAH,,REB,7+,5,0.55,8.6
 Josh Hart,G,NY,UTAH,,AST,3+,5,0.75,6.0
@@ -372,8 +372,8 @@ Kyshawn George,F,WSH,TOR,Out,PA,10+,5,0.95,22.0
 Landry Shamet,G,NY,UTAH,,STL,1+,5,0.7,1.2
 Lauri Markkanen,F,UTAH,NY,,PRA,20+,5,0.85,29.6
 Lauri Markkanen,F,UTAH,NY,,PA,15+,5,0.8,23.6
-LeBron James,F,PHI,PHX,,AST,6+,5,0.65,7.6
-LeBron James,F,PHI,PHX,,STL,1+,5,0.65,1.8
+LeBron James,F,PHI,PHX,Out,AST,6+,5,0.65,7.6
+LeBron James,F,PHI,PHX,Out,STL,1+,5,0.65,1.8
 Matas Buzelis,F,CHI,BOS,,REB,3+,5,0.9,6.4
 Matas Buzelis,F,CHI,BOS,,PR,15+,5,0.8,21.2
 Mikal Bridges,G,NY,UTAH,,PRA,10+,5,0.95,24.8

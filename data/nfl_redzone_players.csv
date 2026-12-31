@@ -75,11 +75,11 @@ CAR,Mitchell Evans,TE,14,0,5,1,0,2,0,6,0,1,1,0,1
 CAR,Brycen Tremayne,WR,10,0,1,0,0,1,0,1,0,0,0,0,0
 CAR,Xavier Legette,WR,2,0,1,0,0,0,0,1,0,1,0,0,0
 CAR,Ja'Seem Reed,WR,1,0,1,0,0,0,0,1,0,1,0,0,0
-CHI,D'Andre Swift,RB,14,46,4,13,31,3,46,7,6,1,3,4,1
+CHI,D'Andre Swift,RB,14,46,5,13,31,4,46,9,6,1,3,4,1
 CHI,Kyle Monangai,RB,10,27,1,6,19,0,27,2,8,0,2,4,0
-CHI,Roschon Johnson,RB,5,11,2,1,4,1,11,4,9,1,1,3,1
+CHI,Roschon Johnson,RB,5,11,2,1,4,1,11,3,9,1,1,3,1
 CHI,Caleb Williams,QB,11,8,0,1,5,0,8,0,2,0,0,1,0
-CHI,Luther Burden III,WR,15,4,13,3,1,5,4,23,0,2,1,0,1
+CHI,Luther Burden III,WR,15,4,13,3,1,5,4,22,0,2,1,0,1
 CHI,Tyson Bagent,QB,2,2,0,0,1,0,2,0,2,0,0,1,0
 CHI,Kalif Raymond,WR,15,1,7,0,0,1,1,12,0,1,0,0,0
 CHI,Salvon Ahmed,RB,4,1,1,0,1,0,1,2,1,1,0,1,0
@@ -257,7 +257,7 @@ LV,Ashton Jeanty,RB,15,35,14,6,19,0,51,21,8,3,2,5,0
 LV,Mike Washington Jr.,RB,15,24,0,0,12,0,35,0,6,0,0,2,0
 LV,Fernando Mendoza,QB,7,5,0,1,2,0,7,0,1,0,0,1,0
 LV,Dylan Laube,RB,4,1,0,1,1,0,1,0,1,0,1,1,0
-LV,Brock Bowers,TE,11,0,13,5,0,6,0,19,0,2,0,0,1
+LV,Brock Bowers,TE,11,0,14,5,0,7,0,21,0,2,0,0,1
 LV,Jalen Nailor,WR,11,0,8,1,0,3,0,12,0,4,0,0,2
 LV,Tre Tucker,WR,15,0,8,2,0,3,0,12,0,1,1,0,1
 LV,Cody White,WR,11,0,6,3,0,2,0,9,0,0,0,0,0
@@ -271,12 +271,13 @@ MIA,De'Von Achane,RB,3,7,0,0,3,0,12,0,7,0,0,3,0
 MIA,Jaylen Wright,RB,13,7,0,1,3,0,12,0,2,0,1,1,0
 MIA,Kaytron Allen,RB,9,7,0,1,3,0,12,0,3,0,1,1,0
 MIA,Malik Willis,QB,9,5,0,3,3,0,9,0,1,0,1,1,0
-MIA,Malik Washington,WR,11,3,4,1,2,1,5,13,0,1,0,0,0
+MIA,Malik Washington,WR,11,3,4,1,2,1,5,12,0,1,0,0,0
 MIA,Kyle McCord,QB,5,1,0,1,1,0,2,0,0,0,0,0,0
-MIA,Greg Dulcich,TE,14,0,9,1,0,2,0,29,0,3,0,0,0
-MIA,Caleb Douglas,WR,12,0,8,2,0,5,0,26,0,1,1,0,0
-MIA,Kevin Coleman Jr.,WR,14,0,5,1,0,4,0,16,0,0,0,0,0
+MIA,Greg Dulcich,TE,14,0,9,1,0,2,0,27,0,3,0,0,0
+MIA,Caleb Douglas,WR,12,0,8,2,0,5,0,24,0,1,1,0,0
+MIA,Kevin Coleman Jr.,WR,14,0,5,1,0,4,0,15,0,0,0,0,0
 MIA,Jalen Tolbert,WR,9,0,2,0,0,1,0,6,0,1,0,0,1
+MIA,Chris Bell,WR,14,0,2,0,0,1,0,6,0,0,0,0,0
 MIA,Will Kacmarek,TE,10,0,1,0,0,0,0,3,0,1,0,0,0
 MIN,Aaron Jones,RB,15,21,10,5,11,2,52,17,2,3,0,1,1
 MIN,Jordan Mason,RB,11,17,1,4,10,0,42,2,6,0,2,3,0
@@ -354,11 +355,11 @@ PHI,Jalen Hurts,QB,5,7,0,1,5,0,12,0,7,0,1,5,0
 PHI,Tank Bigsby,RB,7,7,0,2,4,0,12,0,4,0,1,3,0
 PHI,Joe Milton III,QB,6,5,0,2,1,0,9,0,3,0,2,0,0
 PHI,Elijah Mitchell,RB,3,1,1,0,0,0,2,3,1,1,0,0,0
-PHI,DeVonta Smith,WR,10,0,7,2,0,3,0,24,0,4,1,0,1
-PHI,Dontayvion Wicks,WR,6,0,4,1,0,3,0,14,0,2,0,0,2
-PHI,Darius Cooper,WR,11,0,4,3,0,3,0,14,0,0,0,0,0
+PHI,DeVonta Smith,WR,10,0,7,2,0,3,0,23,0,4,1,0,1
+PHI,Dallas Goedert,TE,10,0,4,1,0,1,0,13,0,0,0,0,0
+PHI,Dontayvion Wicks,WR,6,0,4,1,0,3,0,13,0,2,0,0,2
+PHI,Darius Cooper,WR,11,0,4,3,0,3,0,13,0,0,0,0,0
 PHI,Zach Ertz,TE,5,0,3,0,0,1,0,10,0,2,0,0,1
-PHI,Dallas Goedert,TE,10,0,3,1,0,0,0,10,0,0,0,0,0
 PHI,Makai Lemon,WR,15,0,3,1,0,1,0,10,0,0,0,0,0
 PHI,Eli Stowers,TE,7,0,2,0,0,0,0,7,0,2,0,0,0
 PHI,Britain Covey,WR,3,0,1,0,0,1,0,3,0,1,0,0,1
@@ -421,14 +422,14 @@ TEN,Cam Ward,QB,15,17,0,5,9,0,24,0,5,0,1,2,0
 TEN,Nicholas Singleton,RB,5,3,0,0,1,0,4,0,2,0,0,1,0
 TEN,Michael Carter,RB,2,2,1,0,2,0,3,2,2,1,0,2,0
 TEN,Tyjae Spears,RB,7,2,0,0,0,0,3,0,1,0,0,0,0
-TEN,Elic Ayomanor,WR,15,0,13,4,0,5,0,24,0,2,2,0,1
+TEN,Elic Ayomanor,WR,15,0,13,4,0,5,0,23,0,2,2,0,1
 TEN,Wan'Dale Robinson,WR,9,0,10,3,0,3,0,18,0,6,1,0,0
-TEN,Gunnar Helm,TE,14,0,8,1,0,3,0,15,0,5,1,0,2
+TEN,Gunnar Helm,TE,14,0,8,1,0,3,0,14,0,5,1,0,2
 TEN,Carnell Tate,WR,12,0,6,2,0,3,0,11,0,1,1,0,1
 TEN,Daniel Bellinger,TE,15,0,5,1,0,3,0,9,0,2,0,0,2
 TEN,Xavier Restrepo,WR,7,0,5,0,0,1,0,9,0,5,0,0,1
 TEN,Calvin Ridley,WR,11,0,3,1,0,0,0,5,0,0,0,0,0
-TEN,Chimere Dike,WR,8,0,2,1,0,1,0,4,0,2,1,0,1
+TEN,Chimere Dike,WR,9,0,3,1,0,2,0,5,0,2,1,0,1
 WAS,Jacory Croskey-Merritt,RB,11,27,2,6,12,1,44,5,14,1,2,7,0
 WAS,Jayden Daniels,QB,13,11,0,0,3,0,18,0,3,0,0,0,0
 WAS,Rachaad White,RB,12,8,5,3,5,3,13,13,0,1,0,0,0

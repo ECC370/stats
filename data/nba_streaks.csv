@@ -9,7 +9,7 @@ Miles Bridges,F,PHX,NY,,PRA,10+,80,1.0,24.3
 Moussa Diabate,F,CHA,SA,,REB,4+,74,1.0,9.7
 Tyler Herro,G,MIL,ATL,,PTS,5+,62,1.0,20.6
 Tyler Herro,G,MIL,ATL,,PR,10+,62,1.0,25.1
-Darius Garland,G,LAC,CLE,Out,AST,2+,57,1.0,6.8
+Darius Garland,G,LAC,CLE,,AST,2+,57,1.0,6.8
 Devin Vassell,G,SA,CHA,,PRA,10+,57,1.0,19.9
 Jaden McDaniels,F,MIN,DEN,,PTS,5+,51,1.0,17.1
 Giannis Antetokounmpo,F,MIA,OKC,,PTS,10+,50,1.0,26.6
@@ -20,14 +20,14 @@ James Harden,G,CLE,LAC,,RA,5+,50,1.0,10.7
 Domantas Sabonis,F,SAC,BKN,,RA,5+,49,1.0,16.4
 Nikola Jokic,C,DEN,MIN,,PTS,10+,48,1.0,24.2
 Nikola Jokic,C,DEN,MIN,,PR,20+,48,1.0,35.5
-Zion Williamson,F,NO,LAL,,PTS,5+,48,1.0,21.3
-Zion Williamson,F,NO,LAL,,PRA,10+,48,1.0,29.4
-Zion Williamson,F,NO,LAL,,PR,10+,48,1.0,26.6
+Zion Williamson,F,NO,LAL,Out,PTS,5+,48,1.0,21.3
+Zion Williamson,F,NO,LAL,Out,PRA,10+,48,1.0,29.4
+Zion Williamson,F,NO,LAL,Out,PR,10+,48,1.0,26.6
 Jamal Murray,G,DEN,MIN,,PR,15+,47,1.0,30.6
-Jalen Brunson,G,NY,PHX,,RA,5+,43,1.0,9.3
-OG Anunoby,F,NY,PHX,,PTS,5+,43,1.0,17.5
-OG Anunoby,F,NY,PHX,,PR,10+,43,1.0,23.3
-OG Anunoby,F,NY,PHX,,PA,10+,43,1.0,19.5
+Jalen Brunson,G,NY,PHX,Questionable,RA,5+,43,1.0,9.3
+OG Anunoby,F,NY,PHX,Out,PTS,5+,43,1.0,17.5
+OG Anunoby,F,NY,PHX,Out,PR,10+,43,1.0,23.3
+OG Anunoby,F,NY,PHX,Out,PA,10+,43,1.0,19.5
 Zach LaVine,G,SAC,BKN,,PTS,5+,43,1.0,18.9
 Zach LaVine,G,SAC,BKN,,PRA,10+,43,1.0,24.4
 Day'Ron Sharpe,C,BKN,SAC,,RA,5+,39,1.0,11.6
@@ -36,7 +36,7 @@ Moussa Diabate,F,CHA,SA,,PRA,10+,39,1.0,20.9
 Ayo Dosunmu,G,MIN,DEN,,PTS,5+,38,1.0,17.0
 Ayo Dosunmu,G,MIN,DEN,,PRA,10+,38,1.0,25.3
 Day'Ron Sharpe,C,BKN,SAC,,PR,10+,37,1.0,17.0
-Walker Kessler,C,LAL,NO,,REB,4+,37,1.0,11.3
+Walker Kessler,C,LAL,NO,Questionable,REB,4+,37,1.0,11.3
 Nikola Jokic,C,DEN,MIN,,AST,2+,36,1.0,9.0
 Wendell Carter Jr.,C,ORL,IND,,PRA,10+,36,1.0,21.9
 Miles Bridges,F,PHX,NY,,PR,10+,35,1.0,22.6
@@ -70,12 +70,12 @@ Shai Gilgeous-Alexander,G,OKC,MIA,,PRA,25+,29,1.0,41.0
 Shai Gilgeous-Alexander,G,OKC,MIA,,PR,20+,29,1.0,35.6
 Stephon Castle,G,SA,CHA,,PRA,10+,29,1.0,30.3
 Stephon Castle,G,SA,CHA,,PA,10+,29,1.0,25.3
-Walker Kessler,C,LAL,NO,,PTS,5+,29,1.0,11.6
+Walker Kessler,C,LAL,NO,Questionable,PTS,5+,29,1.0,11.6
 Davion Mitchell,G,MIA,OKC,,RA,5+,28,1.0,11.7
 Giannis Antetokounmpo,F,MIA,OKC,,PRA,25+,28,1.0,44.5
-Jalen Brunson,G,NY,PHX,,THREES,1+,28,1.0,2.5
+Jalen Brunson,G,NY,PHX,Questionable,THREES,1+,28,1.0,2.5
 Luka Doncic,G,LAL,NO,,AST,4+,28,1.0,8.0
-Zion Williamson,F,NO,LAL,,REB,3+,28,1.0,5.6
+Zion Williamson,F,NO,LAL,Out,REB,3+,28,1.0,5.6
 Jalen Suggs,G,ORL,IND,,RA,5+,27,1.0,10.3
 Wendell Carter Jr.,C,ORL,IND,,PTS,5+,27,1.0,11.4
 Andrew Nembhard,G,IND,ORL,,RA,5+,26,1.0,10.5
@@ -185,7 +185,7 @@ Isaiah Hartenstein,C,OKC,MIA,,PRA,15+,13,0.95,24.5
 James Harden,G,CLE,LAC,,REB,2+,13,0.95,4.3
 James Harden,G,CLE,LAC,,THREES,2+,13,0.95,3.1
 Jared McCain,G,OKC,MIA,,THREES,2+,13,0.8,3.4
-Keaton Wagler,G,LAC,CLE,Questionable,PRA,10+,13,0.9,18.3
+Keaton Wagler,G,LAC,CLE,,PRA,10+,13,0.9,18.3
 LaMelo Ball,G,MIN,DEN,,PTS,10+,13,0.95,20.0
 LaMelo Ball,G,MIN,DEN,,PRA,20+,13,0.95,32.2
 LaMelo Ball,G,MIN,DEN,,PR,15+,13,0.95,25.1
@@ -206,7 +206,7 @@ Jaden McDaniels,F,MIN,DEN,,REB,4+,12,0.95,6.5
 Jaden McDaniels,F,MIN,DEN,,PRA,15+,12,0.95,26.9
 Jaden McDaniels,F,MIN,DEN,,PA,10+,12,0.95,20.4
 Jamal Murray,G,DEN,MIN,,THREES,1+,12,0.9,3.5
-Keaton Wagler,G,LAC,CLE,Questionable,PTS,5+,12,0.9,13.4
+Keaton Wagler,G,LAC,CLE,,PTS,5+,12,0.9,13.4
 Matisse Thybulle,G,LAL,NO,,STL,1+,12,0.95,2.5
 Mikel Brown Jr.,G,BKN,SAC,,PTS,10+,12,0.8,18.7
 Obi Toppin,F,IND,ORL,,THREES,1+,12,0.75,2.6
@@ -249,7 +249,7 @@ Jeremiah Fears,G,NO,LAL,,RA,5+,10,0.95,8.6
 Kel'el Ware,C,MIL,ATL,,PA,10+,10,0.8,17.2
 Miles Bridges,F,PHX,NY,,REB,4+,10,0.95,5.7
 Nikola Vucevic,C,ORL,IND,,RA,5+,10,0.8,10.2
-OG Anunoby,F,NY,PHX,,REB,2+,10,0.95,6.2
+OG Anunoby,F,NY,PHX,Out,REB,2+,10,0.95,6.2
 Onyeka Okongwu,F,ATL,MIL,,REB,5+,10,0.9,8.0
 Onyeka Okongwu,F,ATL,MIL,,PRA,20+,10,0.8,30.1
 Precious Achiuwa,F,SAC,BKN,,PTS,5+,10,0.9,10.5
@@ -280,7 +280,7 @@ Jalen Green,G,NO,LAL,,PTS,10+,9,0.9,17.3
 Jalen Green,G,NO,LAL,,PRA,10+,9,0.9,23.2
 Jalen Green,G,NO,LAL,,PR,10+,9,0.9,20.2
 Jalen Green,G,NO,LAL,,PA,10+,9,0.9,20.3
-Jock Landale,C,ATL,MIL,,REB,3+,9,0.8,4.7
+Jock Landale,C,ATL,MIL,Out,REB,3+,9,0.8,4.7
 Julian Champagnie,F,SA,CHA,,PTS,5+,9,0.9,10.8
 Julian Champagnie,F,SA,CHA,,PRA,10+,9,0.9,19.0
 Julian Champagnie,F,SA,CHA,,PR,10+,9,0.85,17.2
@@ -294,7 +294,7 @@ Kingston Flemings,G,ATL,MIL,,RA,5+,9,0.85,10.0
 LaMelo Ball,G,MIN,DEN,,REB,3+,9,0.85,4.7
 LaMelo Ball,G,MIN,DEN,,AST,4+,9,0.8,8.0
 LaMelo Ball,G,MIN,DEN,,RA,10+,9,0.75,12.7
-Landry Shamet,G,NY,PHX,,REB,2+,9,0.8,3.6
+Landry Shamet,G,NY,PHX,Out,REB,2+,9,0.8,3.6
 Nikola Jokic,C,DEN,MIN,,STL,1+,9,0.85,1.8
 Nikola Vucevic,C,ORL,IND,,PRA,10+,9,0.65,19.7
 Ryan Kalkbrenner,C,CHA,SA,,REB,3+,9,0.85,6.7
@@ -302,7 +302,7 @@ Ryan Kalkbrenner,C,CHA,SA,,RA,5+,9,0.8,8.9
 Sam Merrill,G,CLE,LAC,,PTS,5+,9,0.85,11.2
 Sam Merrill,G,CLE,LAC,,AST,2+,9,0.75,2.8
 Sam Merrill,G,CLE,LAC,,PRA,10+,9,0.75,17.6
-Walker Kessler,C,LAL,NO,,BLK,2+,9,0.75,3.4
+Walker Kessler,C,LAL,NO,Questionable,BLK,2+,9,0.75,3.4
 Zuby Ejiofor,F,ATL,MIL,,PTS,5+,9,0.65,9.7
 Zuby Ejiofor,F,ATL,MIL,,PRA,10+,9,0.6,16.1
 Aaron Nesmith,G,IND,ORL,,PA,15+,8,0.65,23.1
@@ -370,8 +370,8 @@ Jamal Murray,G,DEN,MIN,,REB,3+,7,0.8,4.7
 Jamal Murray,G,DEN,MIN,,AST,3+,7,0.85,7.3
 Jamal Murray,G,DEN,MIN,,RA,5+,7,0.95,12.0
 Josh Hart,G,NY,PHX,,THREES,1+,7,0.7,2.3
-Keaton Wagler,G,LAC,CLE,Questionable,REB,3+,7,0.65,3.9
-Keaton Wagler,G,LAC,CLE,Questionable,PR,10+,7,0.8,17.7
+Keaton Wagler,G,LAC,CLE,,REB,3+,7,0.65,3.9
+Keaton Wagler,G,LAC,CLE,,PR,10+,7,0.8,17.7
 Khaman Maluach,C,PHX,NY,,BLK,1+,7,0.65,1.7
 Kris Dunn,G,DEN,MIN,,STL,1+,7,0.75,3.0
 Luka Doncic,G,LAL,NO,,REB,2+,7,0.95,6.4

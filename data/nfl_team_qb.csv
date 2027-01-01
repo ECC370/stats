@@ -46,7 +46,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,14,2026-12-13,BAL,TB,Jacoby Brissett,29.0,97.0,,Y
 2026,15,2026-12-20,BAL,PIT,Jacoby Brissett,40.0,100.0,,Y
 2026,16,2026-12-27,BAL,CLE,Jacoby Brissett,40.0,100.0,,Y
-2026,17,2026-12-31,BAL,CIN,Jacoby Brissett,,,,"listed, check news"
+2026,17,2026-12-31,BAL,CIN,Jacoby Brissett,35.0,100.0,,Y
 2026,1,2026-09-13,BUF,HOU,Josh Allen,31.0,100.0,,Y
 2026,2,2026-09-17,BUF,DET,Josh Allen,33.0,100.0,,Y
 2026,3,2026-09-27,BUF,LAC,Josh Allen,30.0,100.0,,Y
@@ -110,7 +110,7 @@ Season,Week,Date,Team,Opp,QB,Pass att,Share of team att %,Split game,Played
 2026,14,2026-12-13,CIN,KC,Joe Burrow,33.0,100.0,,Y
 2026,15,2026-12-20,CIN,CAR,Joe Burrow,38.0,93.0,,Y
 2026,16,2026-12-26,CIN,IND,Joe Burrow,24.0,96.0,,Y
-2026,17,2026-12-31,CIN,BAL,Joe Burrow,,,,"listed, check news"
+2026,17,2026-12-31,CIN,BAL,Joe Burrow,59.0,100.0,,Y
 2026,1,2026-09-13,CLE,JAX,Deshaun Watson,27.0,100.0,,Y
 2026,2,2026-09-20,CLE,TB,Deshaun Watson,32.0,100.0,,Y
 2026,3,2026-09-27,CLE,CAR,Deshaun Watson,32.0,97.0,,Y

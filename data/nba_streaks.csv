@@ -21,7 +21,7 @@ Tyler Herro,G,MIL,PHI,,PR,10+,63,1.0,25.0
 Jaren Jackson Jr.,F,UTAH,BOS,,PTS,5+,60,1.0,18.1
 Jaren Jackson Jr.,F,UTAH,BOS,,PRA,10+,60,1.0,25.5
 Ausar Thompson,G,DET,ORL,,REB,3+,59,1.0,7.6
-Darius Garland,G,LAC,TOR,,AST,2+,58,1.0,6.7
+Darius Garland,G,LAC,TOR,Out,AST,2+,58,1.0,6.7
 Devin Vassell,G,SA,WSH,,PRA,10+,58,1.0,20.0
 Jabari Smith Jr.,F,HOU,DAL,,REB,2+,58,1.0,6.6
 Jabari Smith Jr.,F,HOU,DAL,,PTS,5+,57,1.0,16.2
@@ -56,8 +56,8 @@ Ausar Thompson,G,DET,ORL,,PRA,15+,30,1.0,25.8
 Franz Wagner,F,ORL,DET,Out,REB,3+,30,1.0,6.4
 Jayson Tatum,F,BOS,UTAH,Questionable,PRA,30+,30,1.0,41.7
 Jayson Tatum,F,BOS,UTAH,Questionable,PR,25+,30,1.0,34.8
-Stephon Castle,G,SA,WSH,,PRA,10+,30,1.0,30.7
-Stephon Castle,G,SA,WSH,,PA,10+,30,1.0,25.9
+Stephon Castle,G,SA,WSH,Out,PRA,10+,30,1.0,30.7
+Stephon Castle,G,SA,WSH,Out,PA,10+,30,1.0,25.9
 AJ Dybantsa,F,WSH,SA,,REB,3+,29,1.0,7.2
 AJ Dybantsa,F,WSH,SA,,RA,5+,29,1.0,10.4
 Immanuel Quickley,G,TOR,LAC,Questionable,PA,15+,29,1.0,25.1
@@ -70,13 +70,13 @@ Allen Graves,F,TOR,LAC,,REB,2+,26,1.0,4.7
 Devin Vassell,G,SA,WSH,,PTS,5+,26,1.0,12.5
 Darryn Peterson,G,UTAH,BOS,Out,AST,2+,25,1.0,4.0
 Franz Wagner,F,ORL,DET,Out,PA,20+,25,1.0,31.6
-Julian Champagnie,F,SA,WSH,,REB,2+,25,1.0,5.6
+Julian Champagnie,F,SA,WSH,Out,REB,2+,25,1.0,5.6
 Tobias Harris,F,SA,WSH,,PTS,5+,25,1.0,14.9
 Tobias Harris,F,SA,WSH,,PR,10+,25,1.0,21.5
 Jakob Poeltl,C,TOR,LAC,Questionable,PRA,10+,24,1.0,22.2
 Kevin Durant,F,HOU,DAL,,PTS,15+,24,1.0,21.5
-Stephon Castle,G,SA,WSH,,AST,4+,24,1.0,8.0
-Stephon Castle,G,SA,WSH,,RA,5+,24,1.0,12.7
+Stephon Castle,G,SA,WSH,Out,AST,4+,24,1.0,8.0
+Stephon Castle,G,SA,WSH,Out,RA,5+,24,1.0,12.7
 Neemias Queta,C,BOS,UTAH,,PRA,10+,22,1.0,22.5
 Neemias Queta,C,BOS,UTAH,,RA,5+,22,1.0,10.6
 AJ Dybantsa,F,WSH,SA,,PTS,10+,21,1.0,18.2
@@ -102,7 +102,7 @@ Wendell Carter Jr.,C,ORL,DET,,RA,5+,19,0.95,10.3
 Caleb Martin,F,DAL,HOU,Questionable,RA,5+,18,0.9,7.4
 Fred VanVleet,G,HOU,DAL,,RA,5+,18,0.95,7.8
 Kyshawn George,F,WSH,SA,Out,REB,2+,18,0.95,4.9
-Marcus Smart,G,HOU,DAL,,AST,2+,18,0.95,3.2
+Marcus Smart,G,HOU,DAL,Questionable,AST,2+,18,0.95,3.2
 Trae Young,G,WSH,SA,,PA,20+,18,0.95,26.5
 Derrick White,G,BOS,UTAH,,THREES,1+,17,0.95,2.4
 Franz Wagner,F,ORL,DET,Out,PTS,15+,17,0.95,26.5
@@ -185,9 +185,9 @@ Jamison Battle,F,TOR,LAC,,PTS,5+,10,0.85,10.9
 Jamison Battle,F,TOR,LAC,,THREES,1+,10,0.85,2.4
 Jamison Battle,F,TOR,LAC,,PRA,10+,10,0.85,16.8
 Jamison Battle,F,TOR,LAC,,PR,10+,10,0.85,16.1
-Julian Champagnie,F,SA,WSH,,PTS,5+,10,0.9,10.8
-Julian Champagnie,F,SA,WSH,,PRA,10+,10,0.9,18.6
-Julian Champagnie,F,SA,WSH,,PR,10+,10,0.85,16.8
+Julian Champagnie,F,SA,WSH,Out,PTS,5+,10,0.9,10.8
+Julian Champagnie,F,SA,WSH,Out,PRA,10+,10,0.9,18.6
+Julian Champagnie,F,SA,WSH,Out,PR,10+,10,0.85,16.8
 Nikola Vucevic,C,ORL,DET,,PRA,10+,10,0.65,20.3
 Scottie Barnes,F,TOR,LAC,Out,AST,3+,10,0.95,6.4
 AJ Dybantsa,F,WSH,SA,,AST,2+,9,0.95,3.9
@@ -204,7 +204,7 @@ Brook Lopez,C,LAC,TOR,,BLK,1+,9,0.8,1.4
 Cooper Flagg,F,DAL,HOU,Questionable,STL,1+,9,0.8,2.1
 Darryn Peterson,G,UTAH,BOS,Out,STL,1+,9,0.85,1.4
 Jayson Tatum,F,BOS,UTAH,Questionable,AST,4+,9,0.9,7.7
-Julian Champagnie,F,SA,WSH,,THREES,2+,9,0.7,2.8
+Julian Champagnie,F,SA,WSH,Out,THREES,2+,9,0.7,2.8
 Kevin Durant,F,HOU,DAL,,PRA,20+,9,0.9,30.1
 P.J. Washington,F,DAL,HOU,Out,REB,5+,9,0.85,6.3
 P.J. Washington,F,DAL,HOU,Out,RA,5+,9,0.9,7.7
@@ -244,7 +244,7 @@ P.J. Washington,F,DAL,HOU,Out,THREES,1+,8,0.9,2.6
 Paul George,F,BOS,UTAH,,THREES,2+,8,0.75,3.8
 RJ Barrett,F,TOR,LAC,,REB,3+,8,0.95,5.9
 Ryan Rollins,G,MIL,PHI,Questionable,PTS,5+,8,0.9,16.9
-Stephon Castle,G,SA,WSH,,THREES,1+,8,0.95,2.6
+Stephon Castle,G,SA,WSH,Out,THREES,1+,8,0.95,2.6
 Tari Eason,F,HOU,DAL,Questionable,PTS,10+,8,0.7,12.9
 Tari Eason,F,HOU,DAL,Questionable,PRA,15+,8,0.75,20.2
 Tari Eason,F,HOU,DAL,Questionable,PA,10+,8,0.75,14.5
@@ -305,12 +305,12 @@ Anthony Black,G,ORL,DET,,PTS,5+,6,0.95,15.0
 Anthony Black,G,ORL,DET,,PRA,15+,6,0.8,24.8
 Anthony Black,G,ORL,DET,,PR,10+,6,0.8,20.7
 Anthony Black,G,ORL,DET,,PA,10+,6,0.85,19.2
-Baba Miller,F,LAC,TOR,Questionable,PTS,5+,6,0.5,11.5
-Baba Miller,F,LAC,TOR,Questionable,REB,5+,6,0.4,6.7
-Baba Miller,F,LAC,TOR,Questionable,PRA,15+,6,0.45,20.7
-Baba Miller,F,LAC,TOR,Questionable,PR,10+,6,0.55,18.2
-Baba Miller,F,LAC,TOR,Questionable,PA,10+,6,0.5,14.0
-Baba Miller,F,LAC,TOR,Questionable,RA,5+,6,0.4,9.2
+Baba Miller,F,LAC,TOR,Out,PTS,5+,6,0.5,11.5
+Baba Miller,F,LAC,TOR,Out,REB,5+,6,0.4,6.7
+Baba Miller,F,LAC,TOR,Out,PRA,15+,6,0.45,20.7
+Baba Miller,F,LAC,TOR,Out,PR,10+,6,0.55,18.2
+Baba Miller,F,LAC,TOR,Out,PA,10+,6,0.5,14.0
+Baba Miller,F,LAC,TOR,Out,RA,5+,6,0.4,9.2
 Immanuel Quickley,G,TOR,LAC,Questionable,PTS,10+,6,0.9,23.3
 Immanuel Quickley,G,TOR,LAC,Questionable,PR,15+,6,0.9,26.3
 Jaime Jaquez Jr.,F,MIL,PHI,Out,AST,3+,6,0.65,3.5
